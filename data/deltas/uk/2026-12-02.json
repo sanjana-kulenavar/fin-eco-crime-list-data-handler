@@ -1,0 +1,21 @@
+{
+  "source": "uk",
+  "from": "2026-11-30",
+  "to": "2026-12-02",
+  "initial_load": false,
+  "counts": {
+    "added": 0,
+    "removed": 0,
+    "amended": 1
+  },
+  "changes": [
+    {
+      "entity_key": "uk:RUS3752",
+      "change_type": "amended",
+      "changed_fields": [
+        "countries"
+      ],
+      "primary_name": "IMO 7808401 (BEBEK-E)"
+    }
+  ]
+}
