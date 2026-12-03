@@ -1,0 +1,115 @@
+{
+  "source": "uk",
+  "from": "2026-12-02",
+  "to": "2026-12-03",
+  "initial_load": false,
+  "counts": {
+    "added": 17,
+    "removed": 0,
+    "amended": 0
+  },
+  "changes": [
+    {
+      "entity_key": "uk:RUS3812",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "LIMITED LIABILITY COMPANY CNC PLUS"
+    },
+    {
+      "entity_key": "uk:RUS3813",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "LIMITED LIABILITY COMPANY ENGINEERING COMPANY WISE-TECH"
+    },
+    {
+      "entity_key": "uk:RUS3814",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "LIMITED LIABILITY COMPANY RESEARCH AND PRODUCTION ENTERPRISE UNIVERSAL PRIBOR"
+    },
+    {
+      "entity_key": "uk:RUS3815",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Maksim Vladimirovich FILCHENKOV"
+    },
+    {
+      "entity_key": "uk:RUS3816",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "JOINT STOCK COMPANY URALREDMET"
+    },
+    {
+      "entity_key": "uk:RUS3817",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "JOINT STOCK COMPANY GEOFIZIKA COSMOS"
+    },
+    {
+      "entity_key": "uk:RUS3818",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "MAISON DU COMMERCE DU TOGO"
+    },
+    {
+      "entity_key": "uk:RUS3819",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "LIMITED LIABILITY COMPANY ERSTVAK"
+    },
+    {
+      "entity_key": "uk:RUS3820",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "MAUNDER MASCHINEN LIMITED LIABILITY COMPANY"
+    },
+    {
+      "entity_key": "uk:RUS3821",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "ERSTVAK LOGISTIK LIMITED LIABILITY COMPANY"
+    },
+    {
+      "entity_key": "uk:RUS3822",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "BUREAU 1440 LIMITED LIABILITY COMPANY"
+    },
+    {
+      "entity_key": "uk:RUS3823",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "LIMITED LIABILITY COMPANY 5S GROUP"
+    },
+    {
+      "entity_key": "uk:RUS3824",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "LIMITED LIABILITY COMPANY HOLDING INTELLIGENT COMPUTER SYSTEMS"
+    },
+    {
+      "entity_key": "uk:RUS3825",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "JOINT STOCK COMPANY FAB RASSVET"
+    },
+    {
+      "entity_key": "uk:RUS3826",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "JOINT STOCK COMPANY \"VREMYA-CH\""
+    },
+    {
+      "entity_key": "uk:RUS3827",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "LIMITED LIABILITY COMPANY ENTERPRISE ELTEX"
+    },
+    {
+      "entity_key": "uk:RUS3828",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "JOINT STOCK COMPANY GAZPROM SPACE SYSTEMS"
+    }
+  ]
+}

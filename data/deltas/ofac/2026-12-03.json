@@ -1,0 +1,19 @@
+{
+  "source": "ofac",
+  "from": "2026-12-02",
+  "to": "2026-12-03",
+  "initial_load": false,
+  "counts": {
+    "added": 1,
+    "removed": 0,
+    "amended": 0
+  },
+  "changes": [
+    {
+      "entity_key": "ofac:59177",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Omer Farooq BUTT"
+    }
+  ]
+}

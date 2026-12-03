@@ -1,32 +1,956 @@
 {
- "snapshot_date": "2026-12-02",
+ "snapshot_date": "2026-12-03",
  "operations": [
   {
    "op": "upsert",
-   "entity_key": "uk:RUS3752",
-   "change": "amended",
+   "entity_key": "ofac:59177",
+   "change": "added",
    "entity": {
-    "entity_key": "uk:RUS3752",
+    "entity_key": "ofac:59177",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Omer Farooq BUTT",
+    "programmes": [
+     "IRAN-EO13902"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Omer Farooq BUTT",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Umar Farooq BUTT",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "17 Mar 1977",
+      "from": "1977-03-17",
+      "to": "1977-03-17",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [
+     {
+      "type": "passport",
+      "number": "AH3493624",
+      "country": "PK"
+     }
+    ],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "PK"
+     },
+     {
+      "role": "nationality",
+      "iso2": "PK"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:RUS3812",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:RUS3812",
     "list_source": "uk",
-    "entity_type": "vessel",
-    "primary_name": "IMO 7808401 (BEBEK-E)",
+    "entity_type": "organisation",
+    "primary_name": "LIMITED LIABILITY COMPANY CNC PLUS",
     "programmes": [
      "The Russia (Sanctions) (EU Exit) Regulations 2019"
     ],
-    "listed_on": "2026-10-02",
+    "listed_on": "2026-12-02",
     "names": [
      {
-      "name": "IMO 7808401 (BEBEK-E)",
+      "name": "LIMITED LIABILITY COMPANY CNC PLUS",
       "type": "primary",
       "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "CNCPLUS LIMITED LIABILITY COMPANY",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "LLC CNC PLUS",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Общество с ограниченной ответственностью “СИЭНСИ ПЛЮС”",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "INN:6671270119",
+      "country": null
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:RUS3813",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:RUS3813",
+    "list_source": "uk",
+    "entity_type": "organisation",
+    "primary_name": "LIMITED LIABILITY COMPANY ENGINEERING COMPANY WISE-TECH",
+    "programmes": [
+     "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-02",
+    "names": [
+     {
+      "name": "LIMITED LIABILITY COMPANY ENGINEERING COMPANY WISE-TECH",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "IC WISE-TECH LLC",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Limited Liability Company ELCOM Engineering Company",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Limited Liability Company Engineering Company Elkom",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "LLC ELCOM Engineering Company",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "LLC IK ELKOM",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "LLC IK VAIZ-TECH",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "ООО \"ИНЖИНИРИНГОВАЯ КОМПАНИЯ \"ВАЙЗ-ТЕХ\"",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "INN:7733336533",
+      "country": null
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:RUS3814",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:RUS3814",
+    "list_source": "uk",
+    "entity_type": "organisation",
+    "primary_name": "LIMITED LIABILITY COMPANY RESEARCH AND PRODUCTION ENTERPRISE UNIVERSAL PRIBOR",
+    "programmes": [
+     "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-02",
+    "names": [
+     {
+      "name": "LIMITED LIABILITY COMPANY RESEARCH AND PRODUCTION ENTERPRISE UNIVERSAL PRIBOR",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "LIMITED LIABILITY COMPANY SCIENTIFIC AND PRODUCTION ENTERPRISE UNIVERSAL PRIBOR",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "LLC NPP UNIVERSAL PRIBOR",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "NPP UNIVERSAL PRIBOR LLC",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "SCIENTIFIC AND PRODUCTION ENTERPRISE UNIVERSAL PRIBOR",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "UNIVERSAL PRIBOR, OOO NPP",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ НАУЧНО-ПРОИЗВОДСТВЕННОЕ ПРЕДПРИЯТИЕ \"УНИВЕРСАЛ ПРИБОР\"",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "INN:7801063703",
+      "country": null
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:RUS3815",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:RUS3815",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "Maksim Vladimirovich FILCHENKOV",
+    "programmes": [
+     "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-02",
+    "names": [
+     {
+      "name": "Maksim Vladimirovich FILCHENKOV",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Максим Владимирович ФИЛЬЧЕНКОВ",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "17/10/1976",
+      "from": "1976-10-17",
+      "to": "1976-10-17",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [
+     {
+      "type": "national_id",
+      "number": "INN:673007530451",
+      "country": null
+     },
+     {
+      "type": "passport",
+      "number": "4521587774",
+      "country": null
+     },
+     {
+      "type": "passport",
+      "number": "530534812",
+      "country": null
+     },
+     {
+      "type": "passport",
+      "number": "5539996602",
+      "country": null
+     },
+     {
+      "type": "passport",
+      "number": "6602553999",
+      "country": null
+     }
+    ],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "RU"
+     },
+     {
+      "role": "nationality",
+      "iso2": "RU"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:RUS3816",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:RUS3816",
+    "list_source": "uk",
+    "entity_type": "organisation",
+    "primary_name": "JOINT STOCK COMPANY URALREDMET",
+    "programmes": [
+     "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-02",
+    "names": [
+     {
+      "name": "JOINT STOCK COMPANY URALREDMET",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "АКЦИОНЕРНОЕ ОБЩЕСТВО УРАЛРЕДМЕТ",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "RUSSIAINN6606002529RUSSIAOGRN1026600726701",
+      "country": null
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:RUS3817",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:RUS3817",
+    "list_source": "uk",
+    "entity_type": "organisation",
+    "primary_name": "JOINT STOCK COMPANY GEOFIZIKA COSMOS",
+    "programmes": [
+     "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-02",
+    "names": [
+     {
+      "name": "JOINT STOCK COMPANY GEOFIZIKA COSMOS",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "AKTSIONERNOE OBSHCHESTVO NAUCHNO PROIZVODSTVENNOE PREDPRIIATIE GEOFIZIKA KOSMOS",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "АКЦИОНЕРНОЕ ОБЩЕСТВО 'ГЕОФИЗИКА КОСМОС'",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     },
+     {
+      "name": "НПО ГЕОФИЗИКА-КОСМОС",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     },
+     {
+      "name": "AO NPP GEOFIZIKA KOSMOS",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "GEOFIZIKA",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "JOINT STOCK COMPANY 'GEOFISIKA KOSMOS'",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "NPP GEOPHYSICS-COSMOS",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"НАУЧНО-ПРОИЗВОДСТВЕННОЕ ПРЕДПРИЯТИЕ \"ГЕОФИЗИКА-КОСМОС\"",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     },
+     {
+      "name": "АО НПП ГЕОФИЗИКА КОСМОС",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     },
+     {
+      "name": "ГЕОФИЗИКА",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "RUSSIAINN7718649612",
+      "country": null
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:RUS3818",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:RUS3818",
+    "list_source": "uk",
+    "entity_type": "organisation",
+    "primary_name": "MAISON DU COMMERCE DU TOGO",
+    "programmes": [
+     "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-02",
+    "names": [
+     {
+      "name": "MAISON DU COMMERCE DU TOGO",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "AMANI AI",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "MCT",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "TOGO TRADE HOUSE",
+      "type": "alias",
+      "strength": null,
       "script": "latin"
      }
     ],
     "dobs": [],
     "identifiers": [
      {
-      "type": "imo",
-      "number": "IMO7808401",
+      "type": "company_reg",
+      "number": "CFENUMBER00944PM2026",
+      "country": null
+     },
+     {
+      "type": "company_reg",
+      "number": "REGISTRATIONNUMBERTGLFW012026B1400001",
+      "country": null
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:RUS3819",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:RUS3819",
+    "list_source": "uk",
+    "entity_type": "organisation",
+    "primary_name": "LIMITED LIABILITY COMPANY ERSTVAK",
+    "programmes": [
+     "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-02",
+    "names": [
+     {
+      "name": "LIMITED LIABILITY COMPANY ERSTVAK",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "ERSTEVAK LIMITED COMPANY",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "ERSTVAK",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "ERSTVAK LIMITED LIABILITY COMPANY",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"ЭРСТВАК\"",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     },
+     {
+      "name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ERSTEVAK",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     },
+     {
+      "name": "ЭРСТВАК",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     },
+     {
+      "name": "ООО \"ЭРСТВАК\"",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "RUSSIAINN:7717740996",
+      "country": null
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:RUS3820",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:RUS3820",
+    "list_source": "uk",
+    "entity_type": "organisation",
+    "primary_name": "MAUNDER MASCHINEN LIMITED LIABILITY COMPANY",
+    "programmes": [
+     "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-02",
+    "names": [
+     {
+      "name": "MAUNDER MASCHINEN LIMITED LIABILITY COMPANY",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "МАУНДЕР МАШИНЕН ООО",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "RUSSIAINN9721137470",
+      "country": null
+     },
+     {
+      "type": "company_reg",
+      "number": "RUSSIAOGRN1217700353991",
+      "country": null
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:RUS3821",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:RUS3821",
+    "list_source": "uk",
+    "entity_type": "organisation",
+    "primary_name": "ERSTVAK LOGISTIK LIMITED LIABILITY COMPANY",
+    "programmes": [
+     "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-02",
+    "names": [
+     {
+      "name": "ERSTVAK LOGISTIK LIMITED LIABILITY COMPANY",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"ЭРСТВАК ЛОГИСТИК\"",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "1157746057853",
+      "country": null
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:RUS3822",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:RUS3822",
+    "list_source": "uk",
+    "entity_type": "organisation",
+    "primary_name": "BUREAU 1440 LIMITED LIABILITY COMPANY",
+    "programmes": [
+     "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-02",
+    "names": [
+     {
+      "name": "BUREAU 1440 LIMITED LIABILITY COMPANY",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"БЮРО 1440\"",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "1207700466588",
+      "country": null
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:RUS3823",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:RUS3823",
+    "list_source": "uk",
+    "entity_type": "organisation",
+    "primary_name": "LIMITED LIABILITY COMPANY 5S GROUP",
+    "programmes": [
+     "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-02",
+    "names": [
+     {
+      "name": "LIMITED LIABILITY COMPANY 5S GROUP",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Limited Liability Company \"5c Group\"",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "ООО \"5С ГРУПП\"",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "INN7722784854",
+      "country": null
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:RUS3824",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:RUS3824",
+    "list_source": "uk",
+    "entity_type": "organisation",
+    "primary_name": "LIMITED LIABILITY COMPANY HOLDING INTELLIGENT COMPUTER SYSTEMS",
+    "programmes": [
+     "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-02",
+    "names": [
+     {
+      "name": "LIMITED LIABILITY COMPANY HOLDING INTELLIGENT COMPUTER SYSTEMS",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "ICS Holding",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Limited Liability Company \"IKS Holding\"",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Limited Liability Company \"IX Holding\"",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "X Holding",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Общество С Ограниченной Ответственностью Холдинг Интеллектуальные Компьютерные Системы",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "INN9701124836",
+      "country": null
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:RUS3825",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:RUS3825",
+    "list_source": "uk",
+    "entity_type": "organisation",
+    "primary_name": "JOINT STOCK COMPANY FAB RASSVET",
+    "programmes": [
+     "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-02",
+    "names": [
+     {
+      "name": "JOINT STOCK COMPANY FAB RASSVET",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ФАБ РАССВЕТ\"",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "INN5010061227",
+      "country": null
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:RUS3826",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:RUS3826",
+    "list_source": "uk",
+    "entity_type": "organisation",
+    "primary_name": "JOINT STOCK COMPANY \"VREMYA-CH\"",
+    "programmes": [
+     "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-02",
+    "names": [
+     {
+      "name": "JOINT STOCK COMPANY \"VREMYA-CH\"",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ВРЕМЯ-Ч\"",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "1025203723478",
+      "country": null
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:RUS3827",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:RUS3827",
+    "list_source": "uk",
+    "entity_type": "organisation",
+    "primary_name": "LIMITED LIABILITY COMPANY ENTERPRISE ELTEX",
+    "programmes": [
+     "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-02",
+    "names": [
+     {
+      "name": "LIMITED LIABILITY COMPANY ENTERPRISE ELTEX",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "ООО \"ПРЕДПРИЯТИЕ \"ЭЛТЕКС\"",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "INN5410108110",
+      "country": null
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:RUS3828",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:RUS3828",
+    "list_source": "uk",
+    "entity_type": "organisation",
+    "primary_name": "JOINT STOCK COMPANY GAZPROM SPACE SYSTEMS",
+    "programmes": [
+     "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-02",
+    "names": [
+     {
+      "name": "JOINT STOCK COMPANY GAZPROM SPACE SYSTEMS",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ГАЗПРОМ КОСМИЧЕСКИЕ СИСТЕМЫ\"",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "1025002045177",
       "country": null
      }
     ],
