@@ -1,0 +1,450 @@
+{
+  "source": "ofac",
+  "from": "2026-12-06",
+  "to": "2026-12-07",
+  "initial_load": false,
+  "counts": {
+    "added": 0,
+    "removed": 63,
+    "amended": 6
+  },
+  "changes": [
+    {
+      "entity_key": "ofac:10001",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "INVERSIONES MACARNIC PATINO Y CIA S.C.S."
+    },
+    {
+      "entity_key": "ofac:10003",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "GOMEZ MARIN LTDA."
+    },
+    {
+      "entity_key": "ofac:10004",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "GAVIOTAS LTDA."
+    },
+    {
+      "entity_key": "ofac:10369",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "AZZA AIR TRANSPORT COMPANY LTD."
+    },
+    {
+      "entity_key": "ofac:10899",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Marcos Arturo BELTRAN LEYVA"
+    },
+    {
+      "entity_key": "ofac:11530",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Ezequiel CARDENAS GUILLEN"
+    },
+    {
+      "entity_key": "ofac:11700",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Hector CONTRERAS NOVOA"
+    },
+    {
+      "entity_key": "ofac:11726",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Hector BELTRAN LEYVA"
+    },
+    {
+      "entity_key": "ofac:11833",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Pedro Oliveiro GUERRERO CASTILLO"
+    },
+    {
+      "entity_key": "ofac:11868",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "EJERCITO REVOLUCIONARIO POPULAR ANTITERRORISTA DE COLOMBIA"
+    },
+    {
+      "entity_key": "ofac:11920",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Sergio PENA MENDOZA"
+    },
+    {
+      "entity_key": "ofac:11926",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Victor Nazario CASTREJON PENA"
+    },
+    {
+      "entity_key": "ofac:11948",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Luis REYES ENRIQUEZ"
+    },
+    {
+      "entity_key": "ofac:12309",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Alfredo ALVAREZ ZEPEDA"
+    },
+    {
+      "entity_key": "ofac:12416",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Deysi Yamile MOLANO TORRES"
+    },
+    {
+      "entity_key": "ofac:12423",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Danit Dario DORIA CASTILLO"
+    },
+    {
+      "entity_key": "ofac:12440",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "INVERSIONES MINERAS H.D. EMPRESA UNIPERSONAL"
+    },
+    {
+      "entity_key": "ofac:12487",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Miguel RODRIGUEZ OLIVERA"
+    },
+    {
+      "entity_key": "ofac:12751",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Manuel TORRES FELIX"
+    },
+    {
+      "entity_key": "ofac:13367",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Suhayl Salim ABD EL-RAHMAN"
+    },
+    {
+      "entity_key": "ofac:25355",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "KHURAN"
+    },
+    {
+      "entity_key": "ofac:29670",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Paul Herbert OQUIST KELLEY"
+    },
+    {
+      "entity_key": "ofac:50101",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "DIVINE POWER"
+    },
+    {
+      "entity_key": "ofac:53889",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "GLOBAL STAR"
+    },
+    {
+      "entity_key": "ofac:54799",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "URANUS"
+    },
+    {
+      "entity_key": "ofac:56549",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "KURDOS"
+    },
+    {
+      "entity_key": "ofac:56644",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "DIANA"
+    },
+    {
+      "entity_key": "ofac:56839",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "AL DIAB II"
+    },
+    {
+      "entity_key": "ofac:57016",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "FELICITA"
+    },
+    {
+      "entity_key": "ofac:7283",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "AGRICOLA DOIMA DEL NORTE DEL VALLE LTDA."
+    },
+    {
+      "entity_key": "ofac:7284",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "AGROPECUARIA MIRALINDO S.A."
+    },
+    {
+      "entity_key": "ofac:7286",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "GANADERIA EL VERGEL LTDA."
+    },
+    {
+      "entity_key": "ofac:7287",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "GANADERIAS BILBAO LTDA."
+    },
+    {
+      "entity_key": "ofac:7288",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "INMOBILIARIA EL ESCORIAL LTDA."
+    },
+    {
+      "entity_key": "ofac:7289",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "INMOBILIARIA LINARES LTDA."
+    },
+    {
+      "entity_key": "ofac:7290",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "INMOBILIARIA PASADENA LTDA."
+    },
+    {
+      "entity_key": "ofac:7291",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "INVERSIONES LA QUINTA Y CIA. LTDA."
+    },
+    {
+      "entity_key": "ofac:7292",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "LADRILLERA LA CANDELARIA LTDA."
+    },
+    {
+      "entity_key": "ofac:7293",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "MONTOYA LUNA E HIJOS Y CIA. S.C.S."
+    },
+    {
+      "entity_key": "ofac:7294",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "ORGANIZACION LUIS HERNANDO GOMEZ BUSTAMANTE Y CIA S.C.S."
+    },
+    {
+      "entity_key": "ofac:7295",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "VISCAYA LTDA."
+    },
+    {
+      "entity_key": "ofac:7302",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Laura Victoria GOMEZ APONTE"
+    },
+    {
+      "entity_key": "ofac:7308",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Jairo Jose HURTADO ROMERO"
+    },
+    {
+      "entity_key": "ofac:7316",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Maria Helena RUIZ CASTANO"
+    },
+    {
+      "entity_key": "ofac:7576",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "BANANERA AGRICOLA S.A."
+    },
+    {
+      "entity_key": "ofac:7580",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "COMPANIA DE FOMENTO MERCANTIL S.A."
+    },
+    {
+      "entity_key": "ofac:7581",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "CONSTRUCCIONES PROGRESO DEL PUERTO S.A."
+    },
+    {
+      "entity_key": "ofac:7583",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "CREDISA S.A."
+    },
+    {
+      "entity_key": "ofac:7584",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "CRIADERO LA LUISA E.U."
+    },
+    {
+      "entity_key": "ofac:7585",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "DRAGADOS Y MUELLES GAVIOTA LTDA."
+    },
+    {
+      "entity_key": "ofac:7593",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "MIRA E.U."
+    },
+    {
+      "entity_key": "ofac:7595",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "OCCIDENTAL DE PAPELES LTDA."
+    },
+    {
+      "entity_key": "ofac:7600",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "UNIDAS S.A."
+    },
+    {
+      "entity_key": "ofac:7631",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "TODOBOLSAS Y COLSOBRES"
+    },
+    {
+      "entity_key": "ofac:7665",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Radoslav BRDJANIN"
+    },
+    {
+      "entity_key": "ofac:7688",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Enver HADZIHASANOVIC"
+    },
+    {
+      "entity_key": "ofac:7745",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Xhavit MORINA"
+    },
+    {
+      "entity_key": "ofac:7753",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Mladen NALETILIC"
+    },
+    {
+      "entity_key": "ofac:7766",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Nebojsa PAVKOVIC"
+    },
+    {
+      "entity_key": "ofac:7814",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Simo ZARIC"
+    },
+    {
+      "entity_key": "ofac:7819",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Leonardo DIAS DE MENDONCA"
+    },
+    {
+      "entity_key": "ofac:8118",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Predrag KUJUNDZIC"
+    },
+    {
+      "entity_key": "ofac:9993",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "Yolanda Sofia CANO ALZATE"
+    },
+    {
+      "entity_key": "ofac:7303",
+      "change_type": "amended",
+      "changed_fields": [
+        "countries",
+        "addresses"
+      ],
+      "primary_name": "Viviana GOMEZ GOMEZ"
+    },
+    {
+      "entity_key": "ofac:7304",
+      "change_type": "amended",
+      "changed_fields": [
+        "identifiers",
+        "countries",
+        "addresses"
+      ],
+      "primary_name": "Olga Cecilia GOMEZ JARAMILLO"
+    },
+    {
+      "entity_key": "ofac:7313",
+      "change_type": "amended",
+      "changed_fields": [
+        "identifiers",
+        "countries",
+        "addresses"
+      ],
+      "primary_name": "Eugenio MONTOYA SANCHEZ"
+    },
+    {
+      "entity_key": "ofac:7314",
+      "change_type": "amended",
+      "changed_fields": [
+        "identifiers",
+        "countries",
+        "addresses"
+      ],
+      "primary_name": "Juan Carlos MONTOYA SANCHEZ"
+    },
+    {
+      "entity_key": "ofac:9990",
+      "change_type": "amended",
+      "changed_fields": [
+        "identifiers",
+        "countries",
+        "addresses"
+      ],
+      "primary_name": "Wilmer de Jesus GOMEZ BUSTAMANTE"
+    },
+    {
+      "entity_key": "ofac:9996",
+      "change_type": "amended",
+      "changed_fields": [
+        "identifiers",
+        "countries",
+        "addresses"
+      ],
+      "primary_name": "Luis Alfonso GOMEZ BUSTAMANTE"
+    }
+  ]
+}

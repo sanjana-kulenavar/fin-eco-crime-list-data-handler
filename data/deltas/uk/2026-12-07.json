@@ -1,0 +1,34 @@
+{
+  "source": "uk",
+  "from": "2026-12-06",
+  "to": "2026-12-07",
+  "initial_load": false,
+  "counts": {
+    "added": 0,
+    "removed": 0,
+    "amended": 3
+  },
+  "changes": [
+    {
+      "entity_key": "uk:GHR0205",
+      "change_type": "amended",
+      "changed_fields": [
+        "names",
+        "identifiers"
+      ],
+      "primary_name": "AMI GVIRTZMAN ARCHITECTS 2021 LTD"
+    },
+    {
+      "entity_key": "uk:RUS3817",
+      "change_type": "amended",
+      "changed_fields": [],
+      "primary_name": "JOINT STOCK COMPANY GEOFIZIKA COSMOS"
+    },
+    {
+      "entity_key": "uk:RUS3818",
+      "change_type": "amended",
+      "changed_fields": [],
+      "primary_name": "MAISON DU COMMERCE DU TOGO"
+    }
+  ]
+}

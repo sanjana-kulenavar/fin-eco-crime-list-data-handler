@@ -1,0 +1,6 @@
+cust_id,entity_key,source,perturbation,listed_name,customer_name,best_true_score
+C003120,ofac:56484,ofac,drop_middle,Efrain Antonio CAMPO FLORES,Efrain Flores,
+C006675,eu:133415,eu,drop_middle,U Aung Saw Win,U Win,
+C009335,eu:149583,eu,drop_middle,Andrey Alexandrovich SPIVAK,Andrey Spivak,76.57
+C014834,uk:RUS1691,uk,drop_middle,Oleg Yurievich TSOKOV,Oleg Tsokov,76.75
+C019847,nl:nl-dnst-84aed152d37272725617fbbb993f3eb566107fee,nl,typo,Ridvan Öz,Rdvan Öz,

@@ -1,7 +1,7 @@
 {
   "system": "customer_screening",
-  "snapshot_date": "2026-12-06",
-  "file": "2026-12-06.jsonl",
+  "snapshot_date": "2026-12-07",
+  "file": "2026-12-07.jsonl",
   "sources": [
     "eu",
     "un",
@@ -11,9 +11,9 @@
     "internal"
   ],
   "blocked_sources": {},
-  "record_count": 33535,
-  "sha256": "a176b9ba12bfaf3d433aa6869d7163f91256674484a96cb7d44e27b57b7a4905",
-  "generated_at": "2026-12-06T15:52:14Z",
+  "record_count": 33616,
+  "sha256": "f9dce88a0f7e59161f67b6994ae751c1069ca9b69909c6bfd140f6f892f5e26f",
+  "generated_at": "2026-12-07T20:00:56Z",
   "dq_gate_passed": true,
   "variant": "clean"
 }
