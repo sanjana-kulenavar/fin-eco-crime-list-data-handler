@@ -1,0 +1,235 @@
+{
+  "source": "ofac",
+  "from": "2026-12-07",
+  "to": "2026-12-08",
+  "initial_load": false,
+  "counts": {
+    "added": 35,
+    "removed": 2,
+    "amended": 0
+  },
+  "changes": [
+    {
+      "entity_key": "ofac:59310",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "SAPPHIRE MARITIME LTD"
+    },
+    {
+      "entity_key": "ofac:59311",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Mykhailo IVANOV"
+    },
+    {
+      "entity_key": "ofac:59312",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "HAO FAN"
+    },
+    {
+      "entity_key": "ofac:59314",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "POWERFUL SUPER LIMITED"
+    },
+    {
+      "entity_key": "ofac:59315",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "ZINGER SHIPPING LLC FZ"
+    },
+    {
+      "entity_key": "ofac:59316",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "SALUTE LEGEND"
+    },
+    {
+      "entity_key": "ofac:59317",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "ALLIED CHARTERING S.A."
+    },
+    {
+      "entity_key": "ofac:59318",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Oleksii KUZNETSOV"
+    },
+    {
+      "entity_key": "ofac:59322",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Ludmila ROMANOVSCAIA"
+    },
+    {
+      "entity_key": "ofac:59325",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "MRK SHIPMANAGEMENT SRL"
+    },
+    {
+      "entity_key": "ofac:59326",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Viktor BARANSKYI"
+    },
+    {
+      "entity_key": "ofac:59328",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "EQUUS MARE SHIPPING AND TRADING CO. PTE. LTD."
+    },
+    {
+      "entity_key": "ofac:59329",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Alexandros STERGIOPOULOS"
+    },
+    {
+      "entity_key": "ofac:59330",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "ZOLOS SHIPPING SRL"
+    },
+    {
+      "entity_key": "ofac:59332",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Alina SAMSON"
+    },
+    {
+      "entity_key": "ofac:59334",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "OCEAN WIND SHIPPING LTD"
+    },
+    {
+      "entity_key": "ofac:59335",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Ioannis FLOURIS"
+    },
+    {
+      "entity_key": "ofac:59338",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Karim Mohamed Osman HAMED"
+    },
+    {
+      "entity_key": "ofac:59339",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Labrini CHRISTOFORIDI"
+    },
+    {
+      "entity_key": "ofac:59340",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "ARADAS ENERGY FZCO"
+    },
+    {
+      "entity_key": "ofac:59341",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "AMSTRAD MARITIME LP"
+    },
+    {
+      "entity_key": "ofac:59342",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Ariadne IALAIA"
+    },
+    {
+      "entity_key": "ofac:59343",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "DOMINION SHIP SERVICES LP"
+    },
+    {
+      "entity_key": "ofac:59344",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "EVERLOADING LP"
+    },
+    {
+      "entity_key": "ofac:59345",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "OLIMA SHIP SERVICES LP"
+    },
+    {
+      "entity_key": "ofac:59346",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Kirill Vladimirovich AVERIN"
+    },
+    {
+      "entity_key": "ofac:59347",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "PORTO SHIPPING LP"
+    },
+    {
+      "entity_key": "ofac:59348",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "PROGRESSIVE TANKERS LP"
+    },
+    {
+      "entity_key": "ofac:59350",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "SELMA SHIPPING LP"
+    },
+    {
+      "entity_key": "ofac:59351",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "NAEMA TRADING LP"
+    },
+    {
+      "entity_key": "ofac:59354",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "VICTORIA SHIPPING VENTURES LLC FZ"
+    },
+    {
+      "entity_key": "ofac:59355",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "AMSTRAD MARITIME CO., LIMITED"
+    },
+    {
+      "entity_key": "ofac:59356",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "SYNC SOLUTION, SRL"
+    },
+    {
+      "entity_key": "ofac:59357",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "BUREVESTMARIN LLC"
+    },
+    {
+      "entity_key": "ofac:59359",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "LAKAN PRISON"
+    },
+    {
+      "entity_key": "ofac:49498",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "3NOD DIGITAL HONG KONG LIMITED"
+    },
+    {
+      "entity_key": "ofac:58739",
+      "change_type": "removed",
+      "changed_fields": [],
+      "primary_name": "DISTRIBUIDORA Y COMERCIALIZADORA ATAF"
+    }
+  ]
+}

@@ -1,72 +1,60 @@
 {
- "snapshot_date": "2026-12-07",
+ "snapshot_date": "2026-12-08",
  "operations": [
   {
    "op": "upsert",
-   "entity_key": "eu:204186",
+   "entity_key": "ofac:59310",
    "change": "added",
    "entity": {
-    "entity_key": "eu:204186",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Oksana Viktorovna VYUNIK",
+    "entity_key": "ofac:59310",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "SAPPHIRE MARITIME LTD",
     "programmes": [
-     "UKR"
+     "IRAN-EO13902"
     ],
-    "listed_on": "2026-06-15",
+    "listed_on": null,
     "names": [
      {
-      "name": "Oksana Viktorovna VYUNIK",
+      "name": "SAPPHIRE MARITIME LTD",
       "type": "primary",
       "strength": "strong",
       "script": "latin"
-     },
-     {
-      "name": "Оксана Викторовна ВЬЮНИК",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
      }
     ],
-    "dobs": [
+    "dobs": [],
+    "identifiers": [
      {
-      "raw": "1978-05-24",
-      "from": "1978-05-24",
-      "to": "1978-05-24",
-      "precision": "day"
+      "type": "national_id",
+      "number": "IMO0049662",
+      "country": null
      }
     ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     }
-    ]
+    "countries": []
    }
   },
   {
    "op": "upsert",
-   "entity_key": "eu:204196",
+   "entity_key": "ofac:59311",
    "change": "added",
    "entity": {
-    "entity_key": "eu:204196",
-    "list_source": "eu",
+    "entity_key": "ofac:59311",
+    "list_source": "ofac",
     "entity_type": "person",
-    "primary_name": "Оксана Геннадьевна ДОБРОРЕЗ",
+    "primary_name": "Mykhailo IVANOV",
     "programmes": [
-     "UKR"
+     "IRAN-EO13902"
     ],
-    "listed_on": "2026-06-15",
+    "listed_on": null,
     "names": [
      {
-      "name": "Оксана Геннадьевна ДОБРОРЕЗ",
+      "name": "Mykhailo IVANOV",
       "type": "primary",
       "strength": "strong",
-      "script": "cyrillic"
+      "script": "latin"
      },
      {
-      "name": "Oksana Gennadyevna DOBROREZ",
+      "name": "Mykhailo Igorevich IVANOV",
       "type": "alias",
       "strength": "strong",
       "script": "latin"
@@ -74,57 +62,9 @@
     ],
     "dobs": [
      {
-      "raw": "1978-01-20",
-      "from": "1978-01-20",
-      "to": "1978-01-20",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "RU"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204207",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204207",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Alexandr Sergeevich GRIDENKO",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Alexandr Sergeevich GRIDENKO",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Александр Сергеевич ГРИДЕНКО",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1987-07-22",
-      "from": "1987-07-22",
-      "to": "1987-07-22",
+      "raw": "05 Jun 1977",
+      "from": "1977-06-05",
+      "to": "1977-06-05",
       "precision": "day"
      }
     ],
@@ -135,520 +75,226 @@
       "iso2": "UA"
      },
      {
-      "role": "citizenship",
-      "iso2": "RU"
+      "role": "nationality",
+      "iso2": "UA"
      }
     ]
    }
   },
   {
    "op": "upsert",
-   "entity_key": "eu:204219",
+   "entity_key": "ofac:59312",
    "change": "added",
    "entity": {
-    "entity_key": "eu:204219",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Aleksandr Gaennadyevich KOMBAROV",
+    "entity_key": "ofac:59312",
+    "list_source": "ofac",
+    "entity_type": "vessel",
+    "primary_name": "HAO FAN",
     "programmes": [
-     "UKR"
+     "IRAN-EO13902"
     ],
-    "listed_on": "2026-06-15",
+    "listed_on": null,
     "names": [
      {
-      "name": "Aleksandr Gaennadyevich KOMBAROV",
+      "name": "HAO FAN",
       "type": "primary",
       "strength": "strong",
       "script": "latin"
-     },
-     {
-      "name": "Александр Геннадьевич КОМБАРОВ",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Aleksandr Gennadyevich KOMBAROV",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
      }
     ],
-    "dobs": [
+    "dobs": [],
+    "identifiers": [
      {
-      "raw": "1989-10-26",
-      "from": "1989-10-26",
-      "to": "1989-10-26",
-      "precision": "day"
+      "type": "imo",
+      "number": "IMO9258167",
+      "country": null
      }
     ],
-    "identifiers": [],
     "countries": [
      {
-      "role": "birth",
-      "iso2": "RU"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
+      "role": "registration",
+      "iso2": "NI"
      }
     ]
    }
   },
   {
    "op": "upsert",
-   "entity_key": "eu:204230",
+   "entity_key": "ofac:59314",
    "change": "added",
    "entity": {
-    "entity_key": "eu:204230",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Анатолий Мканович АВИДЗБА",
+    "entity_key": "ofac:59314",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "POWERFUL SUPER LIMITED",
     "programmes": [
-     "UKR"
+     "IRAN-EO13902"
     ],
-    "listed_on": "2026-06-15",
+    "listed_on": null,
     "names": [
      {
-      "name": "Анатолий Мканович АВИДЗБА",
+      "name": "POWERFUL SUPER LIMITED",
       "type": "primary",
       "strength": "strong",
-      "script": "cyrillic"
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "72306220",
+      "country": "HK"
      },
      {
-      "name": "Anatoly Mkanovich AVIDZBA",
-      "type": "alias",
+      "type": "company_reg",
+      "number": "F0028620",
+      "country": "HK"
+     },
+     {
+      "type": "national_id",
+      "number": "IMO6191449",
+      "country": null
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59315",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59315",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "ZINGER SHIPPING LLC FZ",
+    "programmes": [
+     "IRAN-EO13902"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "ZINGER SHIPPING LLC FZ",
+      "type": "primary",
       "strength": "strong",
       "script": "latin"
      }
     ],
     "dobs": [],
     "identifiers": [],
-    "countries": [
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
+    "countries": []
    }
   },
   {
    "op": "upsert",
-   "entity_key": "eu:204239",
+   "entity_key": "ofac:59316",
    "change": "added",
    "entity": {
-    "entity_key": "eu:204239",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Andrei Aleksandrovich KOSITCHENKOV",
+    "entity_key": "ofac:59316",
+    "list_source": "ofac",
+    "entity_type": "vessel",
+    "primary_name": "SALUTE LEGEND",
     "programmes": [
-     "UKR"
+     "IRAN-EO13902"
     ],
-    "listed_on": "2026-06-15",
+    "listed_on": null,
     "names": [
      {
-      "name": "Andrei Aleksandrovich KOSITCHENKOV",
+      "name": "SALUTE LEGEND",
       "type": "primary",
       "strength": "strong",
       "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1977-11-20",
-      "from": "1977-11-20",
-      "to": "1977-11-20",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "RU"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204249",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204249",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Андрей Анатольевич КОВГАНКО",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Андрей Анатольевич КОВГАНКО",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Andrey Anatolyevich KOVGANKO",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1970-07-13",
-      "from": "1970-07-13",
-      "to": "1970-07-13",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204259",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204259",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Anna Igorevna EREMENKO",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Anna Igorevna EREMENKO",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Анна Игоревна ЕРЕМЕНКО",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1987-09-02",
-      "from": "1987-09-02",
-      "to": "1987-09-02",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204269",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204269",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Sergei Sergeevich DOBROVOLSKY",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Sergei Sergeevich DOBROVOLSKY",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Сергей Сергеевич ДОБРОВОЛЬСКИЙ",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1994-03-05",
-      "from": "1994-03-05",
-      "to": "1994-03-05",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204279",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204279",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Roman Alexandrovich CHESTNY",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Roman Alexandrovich CHESTNY",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Роман Александрович ЧЕСТНЫЙ",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
      }
     ],
     "dobs": [],
-    "identifiers": [],
+    "identifiers": [
+     {
+      "type": "imo",
+      "number": "IMO9174622",
+      "country": null
+     }
+    ],
     "countries": [
      {
-      "role": "citizenship",
-      "iso2": "RU"
+      "role": "registration",
+      "iso2": "HK"
      }
     ]
    }
   },
   {
    "op": "upsert",
-   "entity_key": "eu:204288",
+   "entity_key": "ofac:59317",
    "change": "added",
    "entity": {
-    "entity_key": "eu:204288",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Andrey Andreevich BONDARENKO",
+    "entity_key": "ofac:59317",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "ALLIED CHARTERING S.A.",
     "programmes": [
-     "UKR"
+     "IFSR",
+     "SDGT"
     ],
-    "listed_on": "2026-06-15",
+    "listed_on": null,
     "names": [
      {
-      "name": "Andrey Andreevich BONDARENKO",
+      "name": "ALLIED CHARTERING S.A.",
       "type": "primary",
       "strength": "strong",
       "script": "latin"
-     },
-     {
-      "name": "Андрей Андреевич БОНДАРЕНКО",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
      }
     ],
     "dobs": [],
-    "identifiers": [],
-    "countries": [
+    "identifiers": [
      {
-      "role": "citizenship",
-      "iso2": "RU"
+      "type": "company_reg",
+      "number": "17561",
+      "country": "MH"
      }
-    ]
+    ],
+    "countries": []
    }
   },
   {
    "op": "upsert",
-   "entity_key": "eu:204300",
+   "entity_key": "ofac:59318",
    "change": "added",
    "entity": {
-    "entity_key": "eu:204300",
-    "list_source": "eu",
+    "entity_key": "ofac:59318",
+    "list_source": "ofac",
     "entity_type": "person",
-    "primary_name": "Polina Igorevna TSVETKOVA",
+    "primary_name": "Oleksii KUZNETSOV",
     "programmes": [
-     "UKR"
+     "IRAN-EO13902"
     ],
-    "listed_on": "2026-06-15",
+    "listed_on": null,
     "names": [
      {
-      "name": "Polina Igorevna TSVETKOVA",
+      "name": "Oleksii KUZNETSOV",
       "type": "primary",
       "strength": "strong",
       "script": "latin"
-     },
-     {
-      "name": "Полина Игоревна ЦВЕТКОВА",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Поліна Iгорівна ЦВЄТКОВА",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
      }
     ],
     "dobs": [
      {
-      "raw": "1993-01-03",
-      "from": "1993-01-03",
-      "to": "1993-01-03",
+      "raw": "27 Feb 2001",
+      "from": "2001-02-27",
+      "to": "2001-02-27",
       "precision": "day"
      }
     ],
     "identifiers": [
      {
-      "type": "tax_id",
-      "number": "773613373917",
-      "country": "RU"
+      "type": "passport",
+      "number": "FL578155",
+      "country": "UA"
      }
     ],
     "countries": [
      {
-      "role": "birth",
-      "iso2": "RU"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204315",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204315",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Пётр Владимирович ПЯТИБРАТОВ",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Пётр Владимирович ПЯТИБРАТОВ",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Petr Vladimirovich PYATIBRATOV",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Pyotr Vladimirovich PYATIBRATOV",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1986-10-14",
-      "from": "1986-10-14",
-      "to": "1986-10-14",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "RU"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204329",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204329",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Тарас Сергійович ГЕНОВ",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Тарас Сергійович ГЕНОВ",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Тарас Сергеевич ГЕНОВ",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Taras Sergeyevich GENOV",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Taras Sergeevich GENOV",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1976-01-11",
-      "from": "1976-01-11",
-      "to": "1976-01-11",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
+      "role": "nationality",
       "iso2": "UA"
      }
     ]
@@ -656,76 +302,112 @@
   },
   {
    "op": "upsert",
-   "entity_key": "eu:204341",
+   "entity_key": "ofac:59322",
    "change": "added",
    "entity": {
-    "entity_key": "eu:204341",
-    "list_source": "eu",
+    "entity_key": "ofac:59322",
+    "list_source": "ofac",
     "entity_type": "person",
-    "primary_name": "Svetlana Vasilievna ZAPOROZHSKAYA",
+    "primary_name": "Ludmila ROMANOVSCAIA",
     "programmes": [
-     "UKR"
+     "IRAN-EO13902"
     ],
-    "listed_on": "2026-06-15",
+    "listed_on": null,
     "names": [
      {
-      "name": "Svetlana Vasilievna ZAPOROZHSKAYA",
+      "name": "Ludmila ROMANOVSCAIA",
       "type": "primary",
       "strength": "strong",
       "script": "latin"
-     },
-     {
-      "name": "Светлана Васильевна ЗАПОРОЖСКАЯ",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
      }
     ],
     "dobs": [
      {
-      "raw": "1985-03-30",
-      "from": "1985-03-30",
-      "to": "1985-03-30",
+      "raw": "07 Jan 1958",
+      "from": "1958-01-07",
+      "to": "1958-01-07",
       "precision": "day"
      }
     ],
     "identifiers": [
      {
-      "type": "tax_id",
-      "number": "91023839355509",
-      "country": "RU"
+      "type": "passport",
+      "number": "AB2234795",
+      "country": "MD"
      }
     ],
     "countries": [
      {
       "role": "birth",
-      "iso2": "UA"
+      "iso2": "MD"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MD"
      }
     ]
    }
   },
   {
    "op": "upsert",
-   "entity_key": "eu:204352",
+   "entity_key": "ofac:59325",
    "change": "added",
    "entity": {
-    "entity_key": "eu:204352",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Александр Николаевич БЕБЕШКО",
+    "entity_key": "ofac:59325",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "MRK SHIPMANAGEMENT SRL",
     "programmes": [
-     "UKR"
+     "IRAN-EO13902"
     ],
-    "listed_on": "2026-06-15",
+    "listed_on": null,
     "names": [
      {
-      "name": "Александр Николаевич БЕБЕШКО",
+      "name": "MRK SHIPMANAGEMENT SRL",
       "type": "primary",
       "strength": "strong",
-      "script": "cyrillic"
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "national_id",
+      "number": "1022600029578",
+      "country": "MD"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59326",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59326",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Viktor BARANSKYI",
+    "programmes": [
+     "IRAN-EO13902"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Viktor BARANSKYI",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
      },
      {
-      "name": "Aleksandr Nikoaevich BEBESHKO",
+      "name": "Viktor Sergeevich BARANSKY",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Victor Sergeevich BARANSKY",
       "type": "alias",
       "strength": "strong",
       "script": "latin"
@@ -733,9 +415,643 @@
     ],
     "dobs": [
      {
-      "raw": "1971-05-14",
-      "from": "1971-05-14",
-      "to": "1971-05-14",
+      "raw": "07 May 1985",
+      "from": "1985-05-07",
+      "to": "1985-05-07",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [
+     {
+      "type": "passport",
+      "number": "FV584034",
+      "country": "UA"
+     }
+    ],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "UA"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MD"
+     },
+     {
+      "role": "nationality",
+      "iso2": "RO"
+     },
+     {
+      "role": "nationality",
+      "iso2": "RU"
+     },
+     {
+      "role": "nationality",
+      "iso2": "UA"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59328",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59328",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "EQUUS MARE SHIPPING AND TRADING CO. PTE. LTD.",
+    "programmes": [
+     "IRAN-EO13902"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "EQUUS MARE SHIPPING AND TRADING CO. PTE. LTD.",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "national_id",
+      "number": "202125157E",
+      "country": "SG"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59329",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59329",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Alexandros STERGIOPOULOS",
+    "programmes": [
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Alexandros STERGIOPOULOS",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "04 Nov 1980",
+      "from": "1980-11-04",
+      "to": "1980-11-04",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [
+     {
+      "type": "national_id",
+      "number": "S084132",
+      "country": "GR"
+     }
+    ],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "GR"
+     },
+     {
+      "role": "nationality",
+      "iso2": "GR"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59330",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59330",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "ZOLOS SHIPPING SRL",
+    "programmes": [
+     "IRAN-EO13902"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "ZOLOS SHIPPING SRL",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "ZOLOS MARITIME",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "1023600020550",
+      "country": "MD"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59332",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59332",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Alina SAMSON",
+    "programmes": [
+     "IRAN-EO13902"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Alina SAMSON",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Alina ROMANOVSCAIA",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "13 Jul 1979",
+      "from": "1979-07-13",
+      "to": "1979-07-13",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [
+     {
+      "type": "passport",
+      "number": "AB1181027",
+      "country": "MD"
+     }
+    ],
+    "countries": [
+     {
+      "role": "nationality",
+      "iso2": "MD"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59334",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59334",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "OCEAN WIND SHIPPING LTD",
+    "programmes": [
+     "IRAN-EO13902"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "OCEAN WIND SHIPPING LTD",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "130710",
+      "country": "MH"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59335",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59335",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Ioannis FLOURIS",
+    "programmes": [
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Ioannis FLOURIS",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "FLOURIS, John",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "09 Mar 1987",
+      "from": "1987-03-09",
+      "to": "1987-03-09",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [
+     {
+      "type": "passport",
+      "number": "AN3918068",
+      "country": "GR"
+     }
+    ],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "GR"
+     },
+     {
+      "role": "nationality",
+      "iso2": "GR"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59338",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59338",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Karim Mohamed Osman HAMED",
+    "programmes": [
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Karim Mohamed Osman HAMED",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Karim Muhammad Uthman HAMID",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "13 Feb 1982",
+      "from": "1982-02-13",
+      "to": "1982-02-13",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [
+     {
+      "type": "passport",
+      "number": "A41077016",
+      "country": "EG"
+     }
+    ],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "EG"
+     },
+     {
+      "role": "nationality",
+      "iso2": "EG"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59339",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59339",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Labrini CHRISTOFORIDI",
+    "programmes": [
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Labrini CHRISTOFORIDI",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Lamprini CHRISTOFORIDI",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "04 Aug 1998",
+      "from": "1998-08-04",
+      "to": "1998-08-04",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [
+     {
+      "type": "passport",
+      "number": "BA1038697",
+      "country": "GR"
+     }
+    ],
+    "countries": [
+     {
+      "role": "nationality",
+      "iso2": "GR"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59340",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59340",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "ARADAS ENERGY FZCO",
+    "programmes": [
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "ARADAS ENERGY FZCO",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "ARADAS ENERGY DMCC",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "DMCC196297",
+      "country": "AE"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59341",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59341",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "AMSTRAD MARITIME LP",
+    "programmes": [
+     "IRAN-EO13902"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "AMSTRAD MARITIME LP",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "SL031187",
+      "country": "GB"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59342",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59342",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Ariadne IALAIA",
+    "programmes": [
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Ariadne IALAIA",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Arina IALAIA",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "02 Dec 1997",
+      "from": "1997-12-02",
+      "to": "1997-12-02",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [
+     {
+      "type": "passport",
+      "number": "AT5659979",
+      "country": "GR"
+     }
+    ],
+    "countries": [
+     {
+      "role": "nationality",
+      "iso2": "GR"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59343",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59343",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "DOMINION SHIP SERVICES LP",
+    "programmes": [
+     "IRAN-EO13902"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "DOMINION SHIP SERVICES LP",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "SL031221",
+      "country": "GB"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59344",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59344",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "EVERLOADING LP",
+    "programmes": [
+     "IRAN-EO13902"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "EVERLOADING LP",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "SL031217",
+      "country": "GB"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59345",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59345",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "OLIMA SHIP SERVICES LP",
+    "programmes": [
+     "IRAN-EO13902"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "OLIMA SHIP SERVICES LP",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "SL031220",
+      "country": "GB"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59346",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59346",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Kirill Vladimirovich AVERIN",
+    "programmes": [
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Kirill Vladimirovich AVERIN",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "29 May 1992",
+      "from": "1992-05-29",
+      "to": "1992-05-29",
       "precision": "day"
      }
     ],
@@ -743,10 +1059,10 @@
     "countries": [
      {
       "role": "birth",
-      "iso2": "UA"
+      "iso2": "RU"
      },
      {
-      "role": "citizenship",
+      "role": "nationality",
       "iso2": "RU"
      }
     ]
@@ -754,98 +1070,287 @@
   },
   {
    "op": "upsert",
-   "entity_key": "eu:204365",
+   "entity_key": "ofac:59347",
    "change": "added",
    "entity": {
-    "entity_key": "eu:204365",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Сергій Геннадійович АРБУЗОВ",
+    "entity_key": "ofac:59347",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "PORTO SHIPPING LP",
     "programmes": [
-     "UKR"
+     "IRAN-EO13902"
     ],
-    "listed_on": "2026-06-15",
+    "listed_on": null,
     "names": [
      {
-      "name": "Сергій Геннадійович АРБУЗОВ",
+      "name": "PORTO SHIPPING LP",
       "type": "primary",
       "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Сергей Геннадьевич АРБУЗОВ",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Sergey Gennadyievich ARBUZOV",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Serhiy Hennadiyovych ARBUZOV",
-      "type": "alias",
-      "strength": "strong",
       "script": "latin"
      }
     ],
-    "dobs": [
+    "dobs": [],
+    "identifiers": [
      {
-      "raw": "1976-02-24",
-      "from": "1976-02-24",
-      "to": "1976-02-24",
-      "precision": "day"
+      "type": "company_reg",
+      "number": "SL031188",
+      "country": "GB"
      }
     ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "UA"
-     }
-    ]
+    "countries": []
    }
   },
   {
    "op": "upsert",
-   "entity_key": "eu:204379",
+   "entity_key": "ofac:59348",
    "change": "added",
    "entity": {
-    "entity_key": "eu:204379",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Сергей Юрьевич БЕЗПЯТОВ",
+    "entity_key": "ofac:59348",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "PROGRESSIVE TANKERS LP",
     "programmes": [
-     "UKR"
+     "IRAN-EO13902"
     ],
-    "listed_on": "2026-06-15",
+    "listed_on": null,
     "names": [
      {
-      "name": "Сергей Юрьевич БЕЗПЯТОВ",
+      "name": "PROGRESSIVE TANKERS LP",
       "type": "primary",
       "strength": "strong",
-      "script": "cyrillic"
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "SL031218",
+      "country": "GB"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59350",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59350",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "SELMA SHIPPING LP",
+    "programmes": [
+     "IRAN-EO13902"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "SELMA SHIPPING LP",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "SL031189",
+      "country": "GB"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59351",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59351",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "NAEMA TRADING LP",
+    "programmes": [
+     "IRAN-EO13902"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "NAEMA TRADING LP",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "SL032131",
+      "country": "GB"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59354",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59354",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "VICTORIA SHIPPING VENTURES LLC FZ",
+    "programmes": [
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "VICTORIA SHIPPING VENTURES LLC FZ",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59355",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59355",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "AMSTRAD MARITIME CO., LIMITED",
+    "programmes": [
+     "IRAN-EO13902"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "AMSTRAD MARITIME CO., LIMITED",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "74918481",
+      "country": "HK"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59356",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59356",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "SYNC SOLUTION, SRL",
+    "programmes": [
+     "IRAN-EO13902"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "SYNC SOLUTION, SRL",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "national_id",
+      "number": "1026600002656",
+      "country": "MD"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59357",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59357",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "BUREVESTMARIN LLC",
+    "programmes": [
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "BUREVESTMARIN LLC",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "1256200004697",
+      "country": "RU"
      },
      {
-      "name": "Sergey Yuryevich BEZPYATOV",
+      "type": "tax_id",
+      "number": "6200015453",
+      "country": "RU"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59359",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59359",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "LAKAN PRISON",
+    "programmes": [
+     "CAATSA - IRAN"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "LAKAN PRISON",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "RASHT CENTRAL PRISON",
       "type": "alias",
       "strength": "strong",
       "script": "latin"
      },
      {
-      "name": "Sergei Yuryevich BEZPYATOV",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Serhiy Yuryevich BEZPYATOV",
+      "name": "LAKAN RASHT PRISON",
       "type": "alias",
       "strength": "strong",
       "script": "latin"
@@ -853,1533 +1358,16 @@
     ],
     "dobs": [],
     "identifiers": [],
-    "countries": [
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
+    "countries": []
    }
   },
   {
-   "op": "upsert",
-   "entity_key": "eu:204392",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204392",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Sergei Vasilievich BOGATYRENKO",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Sergei Vasilievich BOGATYRENKO",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Сергей Васильевич БОГАТЫРЕНКО",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Sergey Vasilievich BOGATYRENKO",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1978-10-07",
-      "from": "1978-10-07",
-      "to": "1978-10-07",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
+   "op": "delete",
+   "entity_key": "ofac:49498"
   },
   {
-   "op": "upsert",
-   "entity_key": "eu:204404",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204404",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Darya Vitalyevna KRIVOPALOVA",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Darya Vitalyevna KRIVOPALOVA",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Дарья Витальевна КРИВОПАЛОВА",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1992-04-26",
-      "from": "1992-04-26",
-      "to": "1992-04-26",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204415",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204415",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Антон Игоревич СТАРОСТИН",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Антон Игоревич СТАРОСТИН",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Anton Igorevich STAROSTIN",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1995-10-20",
-      "from": "1995-10-20",
-      "to": "1995-10-20",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "RU"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204426",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204426",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Yuriy Ivanovich KOVALEV",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Yuriy Ivanovich KOVALEV",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Юрий Иванович КОВАЛЕВ",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1979-11-23",
-      "from": "1979-11-23",
-      "to": "1979-11-23",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204438",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204438",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Віктор Вікторович НIКОЛАЄНКО",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Віктор Вікторович НIКОЛАЄНКО",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Виктор Викторович НИКОЛАЕНКО",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Viktor Viktorovich NIKOLAENKO",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1977-12-25",
-      "from": "1977-12-25",
-      "to": "1977-12-25",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204450",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204450",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Александр Павлович БАРАНОВ",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Александр Павлович БАРАНОВ",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Aleksandr Pavlovich BARANOV",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1980-05-22",
-      "from": "1980-05-22",
-      "to": "1980-05-22",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204461",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204461",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Aleksandr Vladimirovich BUYANOV",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Aleksandr Vladimirovich BUYANOV",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Александр Владимирович БУЯНОВ",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1981-05-18",
-      "from": "1981-05-18",
-      "to": "1981-05-18",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204483",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204483",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Alyona Valeryevna BULGAKOVA",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Alyona Valeryevna BULGAKOVA",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Алёна Валерьевна БУЛГАКОВА",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1994-09-19",
-      "from": "1994-09-19",
-      "to": "1994-09-19",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "RU"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204494",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204494",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Anatoly Vladimirovich SYSOYEV",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Anatoly Vladimirovich SYSOYEV",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Анатолий Владимирович СЫСОЕВ",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1976-10-11",
-      "from": "1976-10-11",
-      "to": "1976-10-11",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "RU"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204505",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204505",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Андрей Николаевич ШЕКУН",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Андрей Николаевич ШЕКУН",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Andrei Nikolaevich SHEKUN",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1963-05-09",
-      "from": "1963-05-09",
-      "to": "1963-05-09",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204516",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204516",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Пётр Николаевич ДАНИЛИН",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Пётр Николаевич ДАНИЛИН",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Pyotr Nikolaevich DANILIN",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1984-09-21",
-      "from": "1984-09-21",
-      "to": "1984-09-21",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204527",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204527",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Сергей Анатольевич АГЕЕВ",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Сергей Анатольевич АГЕЕВ",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Sergei Anatolyevich AGEEV",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1983-09-10",
-      "from": "1983-09-10",
-      "to": "1983-09-10",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204538",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204538",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Vasilina Vasilyevna KULIYEVA",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Vasilina Vasilyevna KULIYEVA",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Василина Васильевна КУЛИЕВА",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1981-11-20",
-      "from": "1981-11-20",
-      "to": "1981-11-20",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "RU"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204549",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204549",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Владислав Владимирович ЖУКОВ",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Владислав Владимирович ЖУКОВ",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Vladislav Vladimirovich ZHUKOV",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1973-03-11",
-      "from": "1973-03-11",
-      "to": "1973-03-11",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "RU"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204560",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204560",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Алексей Николаевич ТИХОМИРОВ",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Алексей Николаевич ТИХОМИРОВ",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Aleksei Nikolaevich TIKHOMIROV",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1968-05-11",
-      "from": "1968-05-11",
-      "to": "1968-05-11",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "KZ"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204571",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204571",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Andrei Petrovich KRAMAR",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Andrei Petrovich KRAMAR",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Андрей Петрович КРАМАР",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1981-11-04",
-      "from": "1981-11-04",
-      "to": "1981-11-04",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "RU"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204582",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204582",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Andrei Vladimirovich BOROVSKIKH",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Andrei Vladimirovich BOROVSKIKH",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Андрей Владимирович БОРОВСКИХ",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1989-02-04",
-      "from": "1989-02-04",
-      "to": "1989-02-04",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204593",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204593",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Артур Вадимович МАКИЕНКО",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Артур Вадимович МАКИЕНКО",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Artur Vadimovich MAKIENKO",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "2001-03-15",
-      "from": "2001-03-15",
-      "to": "2001-03-15",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204604",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204604",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Artyom Aleksandrovich GORDIENKO",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Artyom Aleksandrovich GORDIENKO",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Артём Александрович ГОРДИЕНКО",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1980-05-09",
-      "from": "1980-05-09",
-      "to": "1980-05-09",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204615",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204615",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Даниил Сергеевич ШУПЕНЯ",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Даниил Сергеевич ШУПЕНЯ",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Daniil Sergeevich SHUPENYA",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1998-03-26",
-      "from": "1998-03-26",
-      "to": "1998-03-26",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204626",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204626",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Georgii Konstantinovich SELEZNYOV",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Georgii Konstantinovich SELEZNYOV",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Георгий Константинович СЕЛЕЗНЁВ",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1984-04-11",
-      "from": "1984-04-11",
-      "to": "1984-04-11",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204638",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204638",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Irina Yulyevna KUKSENKOVA (born SOKIRKO)",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Irina Yulyevna KUKSENKOVA (born SOKIRKO)",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Ирина Юлиевна КУКСЕНКОВА, born СОКИРКО",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Iрина Юліївна КУКСЕНКОВА born СОКИРКО",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1984-09-24",
-      "from": "1984-09-24",
-      "to": "1984-09-24",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204650",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204650",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Dmitrii Aleksandrovich VASILIKHIN",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Dmitrii Aleksandrovich VASILIKHIN",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Дмитрий Александрович ВАСИЛИХИН",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1982-10-21",
-      "from": "1982-10-21",
-      "to": "1982-10-21",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204661",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204661",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Yurii Yuryevich YURYEV",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Yurii Yuryevich YURYEV",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Юрий Юрьевич ЮРЬЕВ",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1980-03-14",
-      "from": "1980-03-14",
-      "to": "1980-03-14",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204673",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204673",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Юрій Юрійович НЕСТЄРЕНКО",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Юрій Юрійович НЕСТЄРЕНКО",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Yurii Yuryevich NESTERENKO",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Юрий Юрьевич НЕСТЕРЕНКО",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1981-03-24",
-      "from": "1981-03-24",
-      "to": "1981-03-24",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204685",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204685",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Yurii Petrovich ONISHCHUK",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Yurii Petrovich ONISHCHUK",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Юрий Петрович ОНИЩУК",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1961-01-17",
-      "from": "1961-01-17",
-      "to": "1961-01-17",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204697",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204697",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Елена Леонидовна ДМИТРУК",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Елена Леонидовна ДМИТРУК",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Олена Леонідівна ДМИТРУК",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Yelena Leonidovna DMITRUK",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1972-01-15",
-      "from": "1972-01-15",
-      "to": "1972-01-15",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204710",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204710",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Яніна Петрівна ПАВЛЕНКО",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Яніна Петрівна ПАВЛЕНКО",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Yanina Petrovna PAVLENKO",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Янина Петровна ПАВЛЕНКО",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1976-02-19",
-      "from": "1976-02-19",
-      "to": "1976-02-19",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204722",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204722",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Vladimir Viktorovich ZHUK",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Vladimir Viktorovich ZHUK",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Владимир Викторович ЖУК",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1989-04-17",
-      "from": "1989-04-17",
-      "to": "1989-04-17",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204733",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204733",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Denis Evgenyevich KARAYANI",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Denis Evgenyevich KARAYANI",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Денис Евгеньевич КАРАЯНИ",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1981-10-19",
-      "from": "1981-10-19",
-      "to": "1981-10-19",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204744",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204744",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Galina Aleksandrovna DUBROVA",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Galina Aleksandrovna DUBROVA",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Галина Александровна ДУБРОВА",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1987-10-25",
-      "from": "1987-10-25",
-      "to": "1987-10-25",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:204755",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:204755",
-    "list_source": "eu",
-    "entity_type": "person",
-    "primary_name": "Геннадий Викторович ТАРАКАНОВ",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Геннадий Викторович ТАРАКАНОВ",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Gennadii Viktorovich TARAKANOV",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "1973-06-26",
-      "from": "1973-06-26",
-      "to": "1973-06-26",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     },
-     {
-      "role": "citizenship",
-      "iso2": "RU"
-     }
-    ]
-   }
+   "op": "delete",
+   "entity_key": "ofac:58739"
   }
  ]
 }

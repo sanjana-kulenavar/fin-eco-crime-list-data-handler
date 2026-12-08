@@ -1,0 +1,8 @@
+cust_id,entity_key,source,perturbation,listed_name,customer_name,best_true_score
+C001824,nl:Q23920818,nl,typo,Musa Aşoğlu,Muas Aşğolu,
+C008586,nl:nl-dnst-9410439c036439824cf5824b9fed77847aa5e230,nl,drop_middle,Mandy Helena Johanna Spijk,Mandy Spijk,
+C009696,uk:RUS1047,uk,drop_middle,Igor Anatolyevich KOMAROV,Igor Komarov,77.44
+C011023,un:111115,un,drop_middle,MOHAMMAD MOSLIM HAQQANI MUHAMMADI GUL,Mohammad Gul,
+C012519,ofac:22752,ofac,drop_middle,Jesus Rafael SUAREZ CHOURIO,Jesus Chourio,
+C018577,eu:204894,eu,drop_middle,Pyotr Vladimirovich VAKULENKO,Pyotr Vakulenko,84.57
+C019847,nl:nl-dnst-84aed152d37272725617fbbb993f3eb566107fee,nl,typo,Ridvan Öz,Rdvan Öz,
