@@ -1,0 +1,19 @@
+{
+  "source": "uk",
+  "from": "2026-12-08",
+  "to": "2026-12-09",
+  "initial_load": false,
+  "counts": {
+    "added": 0,
+    "removed": 0,
+    "amended": 1
+  },
+  "changes": [
+    {
+      "entity_key": "uk:RUS3751",
+      "change_type": "amended",
+      "changed_fields": [],
+      "primary_name": "IMO 9344411 (\"GALLE ENERGY\")"
+    }
+  ]
+}

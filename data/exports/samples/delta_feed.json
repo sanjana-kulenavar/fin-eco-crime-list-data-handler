@@ -1,70 +1,33 @@
 {
- "snapshot_date": "2026-12-08",
+ "snapshot_date": "2026-12-09",
  "operations": [
   {
    "op": "upsert",
-   "entity_key": "ofac:59310",
+   "entity_key": "ofac:58877",
    "change": "added",
    "entity": {
-    "entity_key": "ofac:59310",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "SAPPHIRE MARITIME LTD",
-    "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "SAPPHIRE MARITIME LTD",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "national_id",
-      "number": "IMO0049662",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59311",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59311",
+    "entity_key": "ofac:58877",
     "list_source": "ofac",
     "entity_type": "person",
-    "primary_name": "Mykhailo IVANOV",
+    "primary_name": "Susana GUTIERREZ AGUIRRE",
     "programmes": [
-     "IRAN-EO13902"
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
     ],
     "listed_on": null,
     "names": [
      {
-      "name": "Mykhailo IVANOV",
+      "name": "Susana GUTIERREZ AGUIRRE",
       "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Mykhailo Igorevich IVANOV",
-      "type": "alias",
       "strength": "strong",
       "script": "latin"
      }
     ],
     "dobs": [
      {
-      "raw": "05 Jun 1977",
-      "from": "1977-06-05",
-      "to": "1977-06-05",
+      "raw": "19 May 1987",
+      "from": "1987-05-19",
+      "to": "1987-05-19",
       "precision": "day"
      }
     ],
@@ -72,111 +35,45 @@
     "countries": [
      {
       "role": "birth",
-      "iso2": "UA"
+      "iso2": "MX"
      },
      {
       "role": "nationality",
-      "iso2": "UA"
+      "iso2": "MX"
      }
     ]
    }
   },
   {
    "op": "upsert",
-   "entity_key": "ofac:59312",
+   "entity_key": "ofac:58878",
    "change": "added",
    "entity": {
-    "entity_key": "ofac:59312",
+    "entity_key": "ofac:58878",
     "list_source": "ofac",
-    "entity_type": "vessel",
-    "primary_name": "HAO FAN",
+    "entity_type": "organisation",
+    "primary_name": "RANCHO ELIZABETH",
     "programmes": [
-     "IRAN-EO13902"
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
     ],
     "listed_on": null,
     "names": [
      {
-      "name": "HAO FAN",
+      "name": "RANCHO ELIZABETH",
       "type": "primary",
       "strength": "strong",
       "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
+     },
      {
-      "type": "imo",
-      "number": "IMO9258167",
-      "country": null
-     }
-    ],
-    "countries": [
-     {
-      "role": "registration",
-      "iso2": "NI"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59314",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59314",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "POWERFUL SUPER LIMITED",
-    "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "POWERFUL SUPER LIMITED",
-      "type": "primary",
+      "name": "RANCHO ELIZABETH ASADERO CAMPESTRE Y MARISCOS",
+      "type": "alias",
       "strength": "strong",
       "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "72306220",
-      "country": "HK"
      },
      {
-      "type": "company_reg",
-      "number": "F0028620",
-      "country": "HK"
-     },
-     {
-      "type": "national_id",
-      "number": "IMO6191449",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59315",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59315",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "ZINGER SHIPPING LLC FZ",
-    "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "ZINGER SHIPPING LLC FZ",
-      "type": "primary",
+      "name": "ASADERO RANCHO ELIZABETH",
+      "type": "alias",
       "strength": "strong",
       "script": "latin"
      }
@@ -188,90 +85,21 @@
   },
   {
    "op": "upsert",
-   "entity_key": "ofac:59316",
+   "entity_key": "ofac:58994",
    "change": "added",
    "entity": {
-    "entity_key": "ofac:59316",
+    "entity_key": "ofac:58994",
     "list_source": "ofac",
-    "entity_type": "vessel",
-    "primary_name": "SALUTE LEGEND",
+    "entity_type": "person",
+    "primary_name": "Edgar Ruben BERRELLEZ PELAYO",
     "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "SALUTE LEGEND",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "IMO9174622",
-      "country": null
-     }
-    ],
-    "countries": [
-     {
-      "role": "registration",
-      "iso2": "HK"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59317",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59317",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "ALLIED CHARTERING S.A.",
-    "programmes": [
-     "IFSR",
+     "ILLICIT-DRUGS-EO14059",
      "SDGT"
     ],
     "listed_on": null,
     "names": [
      {
-      "name": "ALLIED CHARTERING S.A.",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "17561",
-      "country": "MH"
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59318",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59318",
-    "list_source": "ofac",
-    "entity_type": "person",
-    "primary_name": "Oleksii KUZNETSOV",
-    "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "Oleksii KUZNETSOV",
+      "name": "Edgar Ruben BERRELLEZ PELAYO",
       "type": "primary",
       "strength": "strong",
       "script": "latin"
@@ -279,227 +107,42 @@
     ],
     "dobs": [
      {
-      "raw": "27 Feb 2001",
-      "from": "2001-02-27",
-      "to": "2001-02-27",
+      "raw": "30 Jan 1991",
+      "from": "1991-01-30",
+      "to": "1991-01-30",
       "precision": "day"
      }
     ],
-    "identifiers": [
-     {
-      "type": "passport",
-      "number": "FL578155",
-      "country": "UA"
-     }
-    ],
-    "countries": [
-     {
-      "role": "nationality",
-      "iso2": "UA"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59322",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59322",
-    "list_source": "ofac",
-    "entity_type": "person",
-    "primary_name": "Ludmila ROMANOVSCAIA",
-    "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "Ludmila ROMANOVSCAIA",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "07 Jan 1958",
-      "from": "1958-01-07",
-      "to": "1958-01-07",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [
-     {
-      "type": "passport",
-      "number": "AB2234795",
-      "country": "MD"
-     }
-    ],
+    "identifiers": [],
     "countries": [
      {
       "role": "birth",
-      "iso2": "MD"
+      "iso2": "MX"
      },
      {
       "role": "nationality",
-      "iso2": "MD"
+      "iso2": "MX"
      }
     ]
    }
   },
   {
    "op": "upsert",
-   "entity_key": "ofac:59325",
+   "entity_key": "ofac:58995",
    "change": "added",
    "entity": {
-    "entity_key": "ofac:59325",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "MRK SHIPMANAGEMENT SRL",
-    "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "MRK SHIPMANAGEMENT SRL",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "national_id",
-      "number": "1022600029578",
-      "country": "MD"
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59326",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59326",
+    "entity_key": "ofac:58995",
     "list_source": "ofac",
     "entity_type": "person",
-    "primary_name": "Viktor BARANSKYI",
+    "primary_name": "Alberto CABALLERO BROUSSET",
     "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "Viktor BARANSKYI",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Viktor Sergeevich BARANSKY",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Victor Sergeevich BARANSKY",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "07 May 1985",
-      "from": "1985-05-07",
-      "to": "1985-05-07",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [
-     {
-      "type": "passport",
-      "number": "FV584034",
-      "country": "UA"
-     }
-    ],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "UA"
-     },
-     {
-      "role": "nationality",
-      "iso2": "MD"
-     },
-     {
-      "role": "nationality",
-      "iso2": "RO"
-     },
-     {
-      "role": "nationality",
-      "iso2": "RU"
-     },
-     {
-      "role": "nationality",
-      "iso2": "UA"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59328",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59328",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "EQUUS MARE SHIPPING AND TRADING CO. PTE. LTD.",
-    "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "EQUUS MARE SHIPPING AND TRADING CO. PTE. LTD.",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "national_id",
-      "number": "202125157E",
-      "country": "SG"
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59329",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59329",
-    "list_source": "ofac",
-    "entity_type": "person",
-    "primary_name": "Alexandros STERGIOPOULOS",
-    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
      "SDGT"
     ],
     "listed_on": null,
     "names": [
      {
-      "name": "Alexandros STERGIOPOULOS",
+      "name": "Alberto CABALLERO BROUSSET",
       "type": "primary",
       "strength": "strong",
       "script": "latin"
@@ -507,173 +150,269 @@
     ],
     "dobs": [
      {
-      "raw": "04 Nov 1980",
-      "from": "1980-11-04",
-      "to": "1980-11-04",
+      "raw": "18 Feb 1962",
+      "from": "1962-02-18",
+      "to": "1962-02-18",
       "precision": "day"
      }
     ],
-    "identifiers": [
-     {
-      "type": "national_id",
-      "number": "S084132",
-      "country": "GR"
-     }
-    ],
+    "identifiers": [],
     "countries": [
      {
       "role": "birth",
-      "iso2": "GR"
+      "iso2": "MX"
      },
      {
       "role": "nationality",
-      "iso2": "GR"
+      "iso2": "MX"
      }
     ]
    }
   },
   {
    "op": "upsert",
-   "entity_key": "ofac:59330",
+   "entity_key": "ofac:58996",
    "change": "added",
    "entity": {
-    "entity_key": "ofac:59330",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "ZOLOS SHIPPING SRL",
-    "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "ZOLOS SHIPPING SRL",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "ZOLOS MARITIME",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "1023600020550",
-      "country": "MD"
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59332",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59332",
+    "entity_key": "ofac:58996",
     "list_source": "ofac",
     "entity_type": "person",
-    "primary_name": "Alina SAMSON",
+    "primary_name": "Daniel ESPERON OTERO",
     "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "Alina SAMSON",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Alina ROMANOVSCAIA",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "13 Jul 1979",
-      "from": "1979-07-13",
-      "to": "1979-07-13",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [
-     {
-      "type": "passport",
-      "number": "AB1181027",
-      "country": "MD"
-     }
-    ],
-    "countries": [
-     {
-      "role": "nationality",
-      "iso2": "MD"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59334",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59334",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "OCEAN WIND SHIPPING LTD",
-    "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "OCEAN WIND SHIPPING LTD",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "130710",
-      "country": "MH"
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59335",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59335",
-    "list_source": "ofac",
-    "entity_type": "person",
-    "primary_name": "Ioannis FLOURIS",
-    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
      "SDGT"
     ],
     "listed_on": null,
     "names": [
      {
-      "name": "Ioannis FLOURIS",
+      "name": "Daniel ESPERON OTERO",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "16 Mar 1983",
+      "from": "1983-03-16",
+      "to": "1983-03-16",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "CU"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:58998",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:58998",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "CUSTODIA REVENUE",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "CUSTODIA REVENUE",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59000",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59000",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "HOSPEDAJE MXMAR, S.A. DE C.V.",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "HOSPEDAJE MXMAR, S.A. DE C.V.",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59001",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59001",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "KVY LA CRUZ, S.A. DE C.V.",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "KVY LA CRUZ, S.A. DE C.V.",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59002",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59002",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "SERVICIOS DLMAR, S.A. DE C.V.",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "SERVICIOS DLMAR, S.A. DE C.V.",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59003",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59003",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "VACACIONES VG, S.A. DE C.V.",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "VACACIONES VG, S.A. DE C.V.",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59190",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59190",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Roberto MEDRANO PALOMERA",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Roberto MEDRANO PALOMERA",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "08 Jun 1968",
+      "from": "1968-06-08",
+      "to": "1968-06-08",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59191",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59191",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Gabriel CUEVA COVARRUBIAS",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Gabriel CUEVA COVARRUBIAS",
       "type": "primary",
       "strength": "strong",
       "script": "latin"
      },
      {
-      "name": "FLOURIS, John",
+      "name": "Gorilla",
       "type": "alias",
       "strength": "weak",
       "script": "latin"
@@ -681,377 +420,9 @@
     ],
     "dobs": [
      {
-      "raw": "09 Mar 1987",
-      "from": "1987-03-09",
-      "to": "1987-03-09",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [
-     {
-      "type": "passport",
-      "number": "AN3918068",
-      "country": "GR"
-     }
-    ],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "GR"
-     },
-     {
-      "role": "nationality",
-      "iso2": "GR"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59338",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59338",
-    "list_source": "ofac",
-    "entity_type": "person",
-    "primary_name": "Karim Mohamed Osman HAMED",
-    "programmes": [
-     "SDGT"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "Karim Mohamed Osman HAMED",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Karim Muhammad Uthman HAMID",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "13 Feb 1982",
-      "from": "1982-02-13",
-      "to": "1982-02-13",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [
-     {
-      "type": "passport",
-      "number": "A41077016",
-      "country": "EG"
-     }
-    ],
-    "countries": [
-     {
-      "role": "birth",
-      "iso2": "EG"
-     },
-     {
-      "role": "nationality",
-      "iso2": "EG"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59339",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59339",
-    "list_source": "ofac",
-    "entity_type": "person",
-    "primary_name": "Labrini CHRISTOFORIDI",
-    "programmes": [
-     "SDGT"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "Labrini CHRISTOFORIDI",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Lamprini CHRISTOFORIDI",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "04 Aug 1998",
-      "from": "1998-08-04",
-      "to": "1998-08-04",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [
-     {
-      "type": "passport",
-      "number": "BA1038697",
-      "country": "GR"
-     }
-    ],
-    "countries": [
-     {
-      "role": "nationality",
-      "iso2": "GR"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59340",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59340",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "ARADAS ENERGY FZCO",
-    "programmes": [
-     "SDGT"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "ARADAS ENERGY FZCO",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "ARADAS ENERGY DMCC",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "DMCC196297",
-      "country": "AE"
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59341",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59341",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "AMSTRAD MARITIME LP",
-    "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "AMSTRAD MARITIME LP",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "SL031187",
-      "country": "GB"
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59342",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59342",
-    "list_source": "ofac",
-    "entity_type": "person",
-    "primary_name": "Ariadne IALAIA",
-    "programmes": [
-     "SDGT"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "Ariadne IALAIA",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Arina IALAIA",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "02 Dec 1997",
-      "from": "1997-12-02",
-      "to": "1997-12-02",
-      "precision": "day"
-     }
-    ],
-    "identifiers": [
-     {
-      "type": "passport",
-      "number": "AT5659979",
-      "country": "GR"
-     }
-    ],
-    "countries": [
-     {
-      "role": "nationality",
-      "iso2": "GR"
-     }
-    ]
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59343",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59343",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "DOMINION SHIP SERVICES LP",
-    "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "DOMINION SHIP SERVICES LP",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "SL031221",
-      "country": "GB"
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59344",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59344",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "EVERLOADING LP",
-    "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "EVERLOADING LP",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "SL031217",
-      "country": "GB"
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59345",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59345",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "OLIMA SHIP SERVICES LP",
-    "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "OLIMA SHIP SERVICES LP",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "SL031220",
-      "country": "GB"
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59346",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59346",
-    "list_source": "ofac",
-    "entity_type": "person",
-    "primary_name": "Kirill Vladimirovich AVERIN",
-    "programmes": [
-     "SDGT"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "Kirill Vladimirovich AVERIN",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [
-     {
-      "raw": "29 May 1992",
-      "from": "1992-05-29",
-      "to": "1992-05-29",
+      "raw": "09 Apr 1986",
+      "from": "1986-04-09",
+      "to": "1986-04-09",
       "precision": "day"
      }
     ],
@@ -1059,159 +430,65 @@
     "countries": [
      {
       "role": "birth",
-      "iso2": "RU"
+      "iso2": "MX"
      },
      {
       "role": "nationality",
-      "iso2": "RU"
+      "iso2": "MX"
      }
     ]
    }
   },
   {
    "op": "upsert",
-   "entity_key": "ofac:59347",
+   "entity_key": "ofac:59192",
    "change": "added",
    "entity": {
-    "entity_key": "ofac:59347",
+    "entity_key": "ofac:59192",
     "list_source": "ofac",
     "entity_type": "organisation",
-    "primary_name": "PORTO SHIPPING LP",
+    "primary_name": "CENTRO CAMBIARIO TIO SAM S.A. DE C.V.",
     "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "PORTO SHIPPING LP",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "SL031188",
-      "country": "GB"
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59348",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59348",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "PROGRESSIVE TANKERS LP",
-    "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "PROGRESSIVE TANKERS LP",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "SL031218",
-      "country": "GB"
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59350",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59350",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "SELMA SHIPPING LP",
-    "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "SELMA SHIPPING LP",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "SL031189",
-      "country": "GB"
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59351",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59351",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "NAEMA TRADING LP",
-    "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "NAEMA TRADING LP",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "SL032131",
-      "country": "GB"
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59354",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59354",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "VICTORIA SHIPPING VENTURES LLC FZ",
-    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
      "SDGT"
     ],
     "listed_on": null,
     "names": [
      {
-      "name": "VICTORIA SHIPPING VENTURES LLC FZ",
+      "name": "CENTRO CAMBIARIO TIO SAM S.A. DE C.V.",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "DOLARES BARATOS GDL",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59193",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59193",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "SIDERCO S.A. DE C.V.",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "SIDERCO S.A. DE C.V.",
       "type": "primary",
       "strength": "strong",
       "script": "latin"
@@ -1224,133 +501,27 @@
   },
   {
    "op": "upsert",
-   "entity_key": "ofac:59355",
+   "entity_key": "ofac:59194",
    "change": "added",
    "entity": {
-    "entity_key": "ofac:59355",
+    "entity_key": "ofac:59194",
     "list_source": "ofac",
     "entity_type": "organisation",
-    "primary_name": "AMSTRAD MARITIME CO., LIMITED",
+    "primary_name": "GRUPO EMPRESARIAL GORILLA CROWN S.A. DE C.V.",
     "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "AMSTRAD MARITIME CO., LIMITED",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "74918481",
-      "country": "HK"
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59356",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59356",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "SYNC SOLUTION, SRL",
-    "programmes": [
-     "IRAN-EO13902"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "SYNC SOLUTION, SRL",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "national_id",
-      "number": "1026600002656",
-      "country": "MD"
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59357",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59357",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "BUREVESTMARIN LLC",
-    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
      "SDGT"
     ],
     "listed_on": null,
     "names": [
      {
-      "name": "BUREVESTMARIN LLC",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "1256200004697",
-      "country": "RU"
-     },
-     {
-      "type": "tax_id",
-      "number": "6200015453",
-      "country": "RU"
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "ofac:59359",
-   "change": "added",
-   "entity": {
-    "entity_key": "ofac:59359",
-    "list_source": "ofac",
-    "entity_type": "organisation",
-    "primary_name": "LAKAN PRISON",
-    "programmes": [
-     "CAATSA - IRAN"
-    ],
-    "listed_on": null,
-    "names": [
-     {
-      "name": "LAKAN PRISON",
+      "name": "GRUPO EMPRESARIAL GORILLA CROWN S.A. DE C.V.",
       "type": "primary",
       "strength": "strong",
       "script": "latin"
      },
      {
-      "name": "RASHT CENTRAL PRISON",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "LAKAN RASHT PRISON",
+      "name": "GORILLA CROWN",
       "type": "alias",
       "strength": "strong",
       "script": "latin"
@@ -1362,12 +533,914 @@
    }
   },
   {
-   "op": "delete",
-   "entity_key": "ofac:49498"
+   "op": "upsert",
+   "entity_key": "ofac:59195",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59195",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "MARANATHA RANCHO LOS CUEVA S. DE P.R. DE R.L.",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "MARANATHA RANCHO LOS CUEVA S. DE P.R. DE R.L.",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [],
+    "countries": []
+   }
   },
   {
-   "op": "delete",
-   "entity_key": "ofac:58739"
+   "op": "upsert",
+   "entity_key": "ofac:59196",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59196",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Raul MORIN FLORES",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Raul MORIN FLORES",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Fresa",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "08 Dec 1977",
+      "from": "1977-12-08",
+      "to": "1977-12-08",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59197",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59197",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Jose Antonio MACHUCA BAILON",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Jose Antonio MACHUCA BAILON",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Vallarta",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "12 Jun 1978",
+      "from": "1978-06-12",
+      "to": "1978-06-12",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59198",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59198",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Fernando Antonio OLAZABA RAZO",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Fernando Antonio OLAZABA RAZO",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Peque",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "10 Mar 1995",
+      "from": "1995-03-10",
+      "to": "1995-03-10",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59199",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59199",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Jose Manuel ROJAS GARCIA",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Jose Manuel ROJAS GARCIA",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "19 Jun 1970",
+      "from": "1970-06-19",
+      "to": "1970-06-19",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59200",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59200",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Jose Ranferi MURILLO PINEDA",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Jose Ranferi MURILLO PINEDA",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Pepino",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Sierra 1",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "03 Mar 1995",
+      "from": "1995-03-03",
+      "to": "1995-03-03",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59201",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59201",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Eduardo ARELLANO SANCHEZ",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Eduardo ARELLANO SANCHEZ",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "10 Feb 1990",
+      "from": "1990-02-10",
+      "to": "1990-02-10",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59202",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59202",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Ranferi Eduardo MURILLO PINEDA",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Ranferi Eduardo MURILLO PINEDA",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Junior",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "22 Jul 1993",
+      "from": "1993-07-22",
+      "to": "1993-07-22",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59204",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59204",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Hector Ivan MACHAIN CHAVARIN",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Hector Ivan MACHAIN CHAVARIN",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "08 Feb 1996",
+      "from": "1996-02-08",
+      "to": "1996-02-08",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59205",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59205",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Virginio CONEJO CHAVEZ",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Virginio CONEJO CHAVEZ",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Don Vicky",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "06 Jan 1961",
+      "from": "1961-01-06",
+      "to": "1961-01-06",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59206",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59206",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Conrrado GARCIA ROJAS",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Conrrado GARCIA ROJAS",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "09 Dec 1979",
+      "from": "1979-12-09",
+      "to": "1979-12-09",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59207",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59207",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Maclovio DOMINGUEZ AGRAZ",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Maclovio DOMINGUEZ AGRAZ",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "31 Jul 1988",
+      "from": "1988-07-31",
+      "to": "1988-07-31",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59208",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59208",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Carlos Vidal MEZA ESPINOSA",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Carlos Vidal MEZA ESPINOSA",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "23 Oct 1984",
+      "from": "1984-10-23",
+      "to": "1984-10-23",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59209",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59209",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Salvador Ulises PARRA MARMOLEJO",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Salvador Ulises PARRA MARMOLEJO",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Chavillo",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "12 Sep 1989",
+      "from": "1989-09-12",
+      "to": "1989-09-12",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59210",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59210",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Jorge Luis ISIORDIA MARQUEZ",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Jorge Luis ISIORDIA MARQUEZ",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Jordi",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Yorsh",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "08 Mar 1976",
+      "from": "1976-03-08",
+      "to": "1976-03-08",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59211",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59211",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Martin LARIOS GARCIA",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Martin LARIOS GARCIA",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Manotas",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "11 Nov 1974",
+      "from": "1974-11-11",
+      "to": "1974-11-11",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59212",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59212",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Edgar Eduardo MARMOLEJO CARMONA",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Edgar Eduardo MARMOLEJO CARMONA",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "12 Aug 1985",
+      "from": "1985-08-12",
+      "to": "1985-08-12",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59213",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59213",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Nicolas RIVERA NAVARRO",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Nicolas RIVERA NAVARRO",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "17 Aug 1972",
+      "from": "1972-08-17",
+      "to": "1972-08-17",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:35939",
+   "change": "amended",
+   "entity": {
+    "entity_key": "ofac:35939",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Severo FLORES MENDOZA",
+    "programmes": [
+     "ILLICIT-DRUGS-EO14059",
+     "SDGT"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Severo FLORES MENDOZA",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Rey Mago",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "09 Nov 1976",
+      "from": "1976-11-09",
+      "to": "1976-11-09",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "MX"
+     },
+     {
+      "role": "nationality",
+      "iso2": "MX"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:RUS3751",
+   "change": "amended",
+   "entity": {
+    "entity_key": "uk:RUS3751",
+    "list_source": "uk",
+    "entity_type": "vessel",
+    "primary_name": "IMO 9344411 (\"GALLE ENERGY\")",
+    "programmes": [
+     "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-10-02",
+    "names": [
+     {
+      "name": "IMO 9344411 (\"GALLE ENERGY\")",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "imo",
+      "number": "IMO9344411",
+      "country": null
+     }
+    ],
+    "countries": [
+     {
+      "role": "registration",
+      "iso2": "LK"
+     }
+    ]
+   }
   }
  ]
 }

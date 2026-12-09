@@ -1,0 +1,222 @@
+{
+  "source": "ofac",
+  "from": "2026-12-08",
+  "to": "2026-12-09",
+  "initial_load": false,
+  "counts": {
+    "added": 33,
+    "removed": 0,
+    "amended": 1
+  },
+  "changes": [
+    {
+      "entity_key": "ofac:58877",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Susana GUTIERREZ AGUIRRE"
+    },
+    {
+      "entity_key": "ofac:58878",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "RANCHO ELIZABETH"
+    },
+    {
+      "entity_key": "ofac:58994",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Edgar Ruben BERRELLEZ PELAYO"
+    },
+    {
+      "entity_key": "ofac:58995",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Alberto CABALLERO BROUSSET"
+    },
+    {
+      "entity_key": "ofac:58996",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Daniel ESPERON OTERO"
+    },
+    {
+      "entity_key": "ofac:58998",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "CUSTODIA REVENUE"
+    },
+    {
+      "entity_key": "ofac:59000",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "HOSPEDAJE MXMAR, S.A. DE C.V."
+    },
+    {
+      "entity_key": "ofac:59001",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "KVY LA CRUZ, S.A. DE C.V."
+    },
+    {
+      "entity_key": "ofac:59002",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "SERVICIOS DLMAR, S.A. DE C.V."
+    },
+    {
+      "entity_key": "ofac:59003",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "VACACIONES VG, S.A. DE C.V."
+    },
+    {
+      "entity_key": "ofac:59190",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Roberto MEDRANO PALOMERA"
+    },
+    {
+      "entity_key": "ofac:59191",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Gabriel CUEVA COVARRUBIAS"
+    },
+    {
+      "entity_key": "ofac:59192",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "CENTRO CAMBIARIO TIO SAM S.A. DE C.V."
+    },
+    {
+      "entity_key": "ofac:59193",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "SIDERCO S.A. DE C.V."
+    },
+    {
+      "entity_key": "ofac:59194",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "GRUPO EMPRESARIAL GORILLA CROWN S.A. DE C.V."
+    },
+    {
+      "entity_key": "ofac:59195",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "MARANATHA RANCHO LOS CUEVA S. DE P.R. DE R.L."
+    },
+    {
+      "entity_key": "ofac:59196",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Raul MORIN FLORES"
+    },
+    {
+      "entity_key": "ofac:59197",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Jose Antonio MACHUCA BAILON"
+    },
+    {
+      "entity_key": "ofac:59198",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Fernando Antonio OLAZABA RAZO"
+    },
+    {
+      "entity_key": "ofac:59199",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Jose Manuel ROJAS GARCIA"
+    },
+    {
+      "entity_key": "ofac:59200",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Jose Ranferi MURILLO PINEDA"
+    },
+    {
+      "entity_key": "ofac:59201",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Eduardo ARELLANO SANCHEZ"
+    },
+    {
+      "entity_key": "ofac:59202",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Ranferi Eduardo MURILLO PINEDA"
+    },
+    {
+      "entity_key": "ofac:59204",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Hector Ivan MACHAIN CHAVARIN"
+    },
+    {
+      "entity_key": "ofac:59205",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Virginio CONEJO CHAVEZ"
+    },
+    {
+      "entity_key": "ofac:59206",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Conrrado GARCIA ROJAS"
+    },
+    {
+      "entity_key": "ofac:59207",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Maclovio DOMINGUEZ AGRAZ"
+    },
+    {
+      "entity_key": "ofac:59208",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Carlos Vidal MEZA ESPINOSA"
+    },
+    {
+      "entity_key": "ofac:59209",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Salvador Ulises PARRA MARMOLEJO"
+    },
+    {
+      "entity_key": "ofac:59210",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Jorge Luis ISIORDIA MARQUEZ"
+    },
+    {
+      "entity_key": "ofac:59211",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Martin LARIOS GARCIA"
+    },
+    {
+      "entity_key": "ofac:59212",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Edgar Eduardo MARMOLEJO CARMONA"
+    },
+    {
+      "entity_key": "ofac:59213",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Nicolas RIVERA NAVARRO"
+    },
+    {
+      "entity_key": "ofac:35939",
+      "change_type": "amended",
+      "changed_fields": [
+        "programmes",
+        "remarks",
+        "names",
+        "addresses"
+      ],
+      "primary_name": "Severo FLORES MENDOZA"
+    }
+  ]
+}

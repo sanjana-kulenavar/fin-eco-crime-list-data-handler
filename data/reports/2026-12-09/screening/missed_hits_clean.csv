@@ -1,0 +1,10 @@
+cust_id,entity_key,source,perturbation,listed_name,customer_name,best_true_score
+C007319,uk:RUS1310,uk,drop_middle,Igor Venediktovich MASLOV,Igor Maslov,
+C008586,nl:nl-dnst-9410439c036439824cf5824b9fed77847aa5e230,nl,drop_middle,Mandy Helena Johanna Spijk,Mandy Spijk,
+C009696,uk:RUS1047,uk,drop_middle,Igor Anatolyevich KOMAROV,Igor Komarov,77.44
+C011023,un:111115,un,drop_middle,MOHAMMAD MOSLIM HAQQANI MUHAMMADI GUL,Mohammad Gul,
+C012519,ofac:48201,ofac,drop_middle,Brett Warrick MAC DONALD,Brett Donald,
+C014060,uk:RUS0713,uk,translit_variant,Yuri PYZHIK,Iouri Pyzhik,81.08
+C016361,nl:nl-dnst-19c56847defc3b609b7f43eb0c69075b09f402a9,nl,typo,Ahmet Polat,Amet Polrt,
+C018577,eu:204894,eu,drop_middle,Pyotr Vladimirovich VAKULENKO,Pyotr Vakulenko,84.57
+C019847,nl:nl-dnst-84aed152d37272725617fbbb993f3eb566107fee,nl,typo,Ridvan Öz,Rdvan Öz,
