@@ -1,0 +1,1595 @@
+{
+  "snapshot_date": "2026-12-10",
+  "sources": {
+    "eu": {
+      "source": "eu",
+      "snapshot_date": "2026-12-10",
+      "status": "ok",
+      "records": 6443,
+      "persons": 4593,
+      "issues_total": 8539,
+      "issues_by_severity": {
+        "high": 930,
+        "medium": 5416,
+        "low": 2193
+      },
+      "open_entities_by_severity": {
+        "high": 916,
+        "medium": 2055,
+        "low": 2042
+      },
+      "issues_by_rule": {
+        "DQ002": {
+          "severity": "medium",
+          "issues": 2121,
+          "entities": 798,
+          "fixed": true
+        },
+        "DQ005": {
+          "severity": "medium",
+          "issues": 703,
+          "entities": 522,
+          "fixed": true
+        },
+        "DQ010": {
+          "severity": "high",
+          "issues": 727,
+          "entities": 727,
+          "fixed": false
+        },
+        "DQ011": {
+          "severity": "medium",
+          "issues": 512,
+          "entities": 512,
+          "fixed": false
+        },
+        "DQ012": {
+          "severity": "low",
+          "issues": 33,
+          "entities": 33,
+          "fixed": true
+        },
+        "DQ014": {
+          "severity": "high",
+          "issues": 3,
+          "entities": 3,
+          "fixed": false
+        },
+        "DQ020": {
+          "severity": "medium",
+          "issues": 1782,
+          "entities": 1679,
+          "fixed": false
+        },
+        "DQ021": {
+          "severity": "low",
+          "issues": 1798,
+          "entities": 1798,
+          "fixed": false
+        },
+        "DQ030": {
+          "severity": "medium",
+          "issues": 294,
+          "entities": 245,
+          "fixed": true
+        },
+        "DQ031": {
+          "severity": "medium",
+          "issues": 3,
+          "entities": 3,
+          "fixed": true
+        },
+        "DQ032": {
+          "severity": "high",
+          "issues": 111,
+          "entities": 105,
+          "fixed": false
+        },
+        "DQ033": {
+          "severity": "low",
+          "issues": 358,
+          "entities": 291,
+          "fixed": false
+        },
+        "DQ040": {
+          "severity": "high",
+          "issues": 26,
+          "entities": 26,
+          "fixed": false
+        },
+        "DQ050": {
+          "severity": "high",
+          "issues": 63,
+          "entities": 63,
+          "fixed": false
+        },
+        "DQ051": {
+          "severity": "medium",
+          "issues": 1,
+          "entities": 1,
+          "fixed": false
+        },
+        "DQ052": {
+          "severity": "low",
+          "issues": 4,
+          "entities": 4,
+          "fixed": false
+        }
+      },
+      "pct_persons_full_dob": 73.0,
+      "pct_persons_with_nationality": 60.9,
+      "pct_entities_with_identifier": 32.4,
+      "pct_nonlatin_with_latin": 100.0,
+      "duplicate_candidates": 26,
+      "dq_score": 73.0,
+      "export_gate_passed": true,
+      "export_gate_reasons": [],
+      "published_date": "2026-12-10",
+      "ingest": {
+        "source": "eu",
+        "status": "ok",
+        "published": "2026-12-10",
+        "declared": null,
+        "elements": 6443,
+        "parsed": 6443,
+        "failures": 0,
+        "entities": 6443,
+        "names": 31572,
+        "birth_dates": 4310,
+        "identifiers": 3176,
+        "countries": 7388,
+        "addresses": 2738
+      },
+      "top_issues": [
+        {
+          "rule_id": "DQ021",
+          "title": "Person has no nationality or citizenship",
+          "severity": "low",
+          "issues": 1798,
+          "entities": 1798,
+          "fixed": false
+        },
+        {
+          "rule_id": "DQ020",
+          "title": "Country code unknown ('00') or country name not mappable to ISO 3166",
+          "severity": "medium",
+          "issues": 1782,
+          "entities": 1679,
+          "fixed": false
+        },
+        {
+          "rule_id": "DQ002",
+          "title": "Name has leading/trailing/double whitespace",
+          "severity": "medium",
+          "issues": 2121,
+          "entities": 798,
+          "fixed": true
+        },
+        {
+          "rule_id": "DQ010",
+          "title": "Person has no date of birth",
+          "severity": "high",
+          "issues": 727,
+          "entities": 727,
+          "fixed": false
+        },
+        {
+          "rule_id": "DQ005",
+          "title": "Duplicate names within an entity after normalisation",
+          "severity": "medium",
+          "issues": 703,
+          "entities": 522,
+          "fixed": true
+        }
+      ]
+    },
+    "un": {
+      "source": "un",
+      "snapshot_date": "2026-12-10",
+      "status": "ok",
+      "records": 1008,
+      "persons": 733,
+      "issues_total": 1116,
+      "issues_by_severity": {
+        "high": 59,
+        "medium": 488,
+        "low": 569
+      },
+      "open_entities_by_severity": {
+        "high": 56,
+        "medium": 264,
+        "low": 207
+      },
+      "issues_by_rule": {
+        "DQ002": {
+          "severity": "medium",
+          "issues": 2,
+          "entities": 2,
+          "fixed": true
+        },
+        "DQ004": {
+          "severity": "low",
+          "issues": 293,
+          "entities": 293,
+          "fixed": true
+        },
+        "DQ005": {
+          "severity": "medium",
+          "issues": 80,
+          "entities": 68,
+          "fixed": true
+        },
+        "DQ010": {
+          "severity": "high",
+          "issues": 53,
+          "entities": 53,
+          "fixed": false
+        },
+        "DQ011": {
+          "severity": "medium",
+          "issues": 262,
+          "entities": 262,
+          "fixed": false
+        },
+        "DQ012": {
+          "severity": "low",
+          "issues": 21,
+          "entities": 21,
+          "fixed": true
+        },
+        "DQ020": {
+          "severity": "medium",
+          "issues": 2,
+          "entities": 2,
+          "fixed": false
+        },
+        "DQ021": {
+          "severity": "low",
+          "issues": 101,
+          "entities": 101,
+          "fixed": false
+        },
+        "DQ030": {
+          "severity": "medium",
+          "issues": 142,
+          "entities": 109,
+          "fixed": true
+        },
+        "DQ032": {
+          "severity": "high",
+          "issues": 4,
+          "entities": 2,
+          "fixed": false
+        },
+        "DQ033": {
+          "severity": "low",
+          "issues": 154,
+          "entities": 120,
+          "fixed": false
+        },
+        "DQ040": {
+          "severity": "high",
+          "issues": 2,
+          "entities": 2,
+          "fixed": false
+        }
+      },
+      "pct_persons_full_dob": 57.0,
+      "pct_persons_with_nationality": 86.2,
+      "pct_entities_with_identifier": 29.4,
+      "pct_nonlatin_with_latin": 100.0,
+      "duplicate_candidates": 2,
+      "dq_score": 84.5,
+      "export_gate_passed": true,
+      "export_gate_reasons": [],
+      "published_date": "2026-12-10",
+      "ingest": {
+        "source": "un",
+        "status": "ok",
+        "published": "2026-12-10",
+        "declared": null,
+        "elements": 1008,
+        "parsed": 1008,
+        "failures": 0,
+        "entities": 1008,
+        "names": 4448,
+        "birth_dates": 891,
+        "identifiers": 503,
+        "countries": 1301,
+        "addresses": 1280
+      },
+      "top_issues": [
+        {
+          "rule_id": "DQ004",
+          "title": "Empty alias element",
+          "severity": "low",
+          "issues": 293,
+          "entities": 293,
+          "fixed": true
+        },
+        {
+          "rule_id": "DQ011",
+          "title": "Person has no full (day-precision) date of birth",
+          "severity": "medium",
+          "issues": 262,
+          "entities": 262,
+          "fixed": false
+        },
+        {
+          "rule_id": "DQ033",
+          "title": "Passport/national ID without issuing country",
+          "severity": "low",
+          "issues": 154,
+          "entities": 120,
+          "fixed": false
+        },
+        {
+          "rule_id": "DQ030",
+          "title": "Identifier number contains whitespace/punctuation noise",
+          "severity": "medium",
+          "issues": 142,
+          "entities": 109,
+          "fixed": true
+        },
+        {
+          "rule_id": "DQ021",
+          "title": "Person has no nationality or citizenship",
+          "severity": "low",
+          "issues": 101,
+          "entities": 101,
+          "fixed": false
+        }
+      ]
+    },
+    "ofac": {
+      "source": "ofac",
+      "snapshot_date": "2026-12-10",
+      "status": "ok",
+      "records": 19635,
+      "persons": 7583,
+      "issues_total": 7328,
+      "issues_by_severity": {
+        "high": 154,
+        "medium": 4835,
+        "low": 2339
+      },
+      "open_entities_by_severity": {
+        "high": 150,
+        "medium": 955,
+        "low": 2137
+      },
+      "issues_by_rule": {
+        "DQ002": {
+          "severity": "medium",
+          "issues": 10,
+          "entities": 10,
+          "fixed": true
+        },
+        "DQ005": {
+          "severity": "medium",
+          "issues": 652,
+          "entities": 605,
+          "fixed": true
+        },
+        "DQ010": {
+          "severity": "high",
+          "issues": 70,
+          "entities": 70,
+          "fixed": false
+        },
+        "DQ011": {
+          "severity": "medium",
+          "issues": 893,
+          "entities": 893,
+          "fixed": false
+        },
+        "DQ012": {
+          "severity": "low",
+          "issues": 108,
+          "entities": 108,
+          "fixed": true
+        },
+        "DQ020": {
+          "severity": "medium",
+          "issues": 72,
+          "entities": 70,
+          "fixed": false
+        },
+        "DQ021": {
+          "severity": "low",
+          "issues": 1402,
+          "entities": 1402,
+          "fixed": false
+        },
+        "DQ030": {
+          "severity": "medium",
+          "issues": 3207,
+          "entities": 3100,
+          "fixed": true
+        },
+        "DQ031": {
+          "severity": "medium",
+          "issues": 1,
+          "entities": 1,
+          "fixed": true
+        },
+        "DQ032": {
+          "severity": "high",
+          "issues": 52,
+          "entities": 48,
+          "fixed": false
+        },
+        "DQ033": {
+          "severity": "low",
+          "issues": 829,
+          "entities": 794,
+          "fixed": false
+        },
+        "DQ040": {
+          "severity": "high",
+          "issues": 32,
+          "entities": 32,
+          "fixed": false
+        }
+      },
+      "pct_persons_full_dob": 87.3,
+      "pct_persons_with_nationality": 81.5,
+      "pct_entities_with_identifier": 62.4,
+      "pct_nonlatin_with_latin": null,
+      "duplicate_candidates": 32,
+      "dq_score": 96.7,
+      "export_gate_passed": true,
+      "export_gate_reasons": [],
+      "published_date": "2026-12-10",
+      "ingest": {
+        "source": "ofac",
+        "status": "ok",
+        "published": "2026-12-10",
+        "declared": 19635,
+        "elements": 19635,
+        "parsed": 19635,
+        "failures": 0,
+        "entities": 19635,
+        "names": 44316,
+        "birth_dates": 8257,
+        "identifiers": 19063,
+        "countries": 13736,
+        "addresses": 22067
+      },
+      "top_issues": [
+        {
+          "rule_id": "DQ030",
+          "title": "Identifier number contains whitespace/punctuation noise",
+          "severity": "medium",
+          "issues": 3207,
+          "entities": 3100,
+          "fixed": true
+        },
+        {
+          "rule_id": "DQ021",
+          "title": "Person has no nationality or citizenship",
+          "severity": "low",
+          "issues": 1402,
+          "entities": 1402,
+          "fixed": false
+        },
+        {
+          "rule_id": "DQ011",
+          "title": "Person has no full (day-precision) date of birth",
+          "severity": "medium",
+          "issues": 893,
+          "entities": 893,
+          "fixed": false
+        },
+        {
+          "rule_id": "DQ033",
+          "title": "Passport/national ID without issuing country",
+          "severity": "low",
+          "issues": 829,
+          "entities": 794,
+          "fixed": false
+        },
+        {
+          "rule_id": "DQ005",
+          "title": "Duplicate names within an entity after normalisation",
+          "severity": "medium",
+          "issues": 652,
+          "entities": 605,
+          "fixed": true
+        }
+      ]
+    },
+    "uk": {
+      "source": "uk",
+      "snapshot_date": "2026-12-10",
+      "status": "ok",
+      "records": 6475,
+      "persons": 4080,
+      "issues_total": 5234,
+      "issues_by_severity": {
+        "high": 747,
+        "medium": 1998,
+        "low": 2489
+      },
+      "open_entities_by_severity": {
+        "high": 742,
+        "medium": 585,
+        "low": 1894
+      },
+      "issues_by_rule": {
+        "DQ001": {
+          "severity": "high",
+          "issues": 2,
+          "entities": 2,
+          "fixed": false
+        },
+        "DQ002": {
+          "severity": "medium",
+          "issues": 12,
+          "entities": 10,
+          "fixed": true
+        },
+        "DQ004": {
+          "severity": "low",
+          "issues": 27,
+          "entities": 26,
+          "fixed": true
+        },
+        "DQ005": {
+          "severity": "medium",
+          "issues": 585,
+          "entities": 409,
+          "fixed": true
+        },
+        "DQ010": {
+          "severity": "high",
+          "issues": 713,
+          "entities": 713,
+          "fixed": false
+        },
+        "DQ011": {
+          "severity": "medium",
+          "issues": 557,
+          "entities": 557,
+          "fixed": false
+        },
+        "DQ012": {
+          "severity": "low",
+          "issues": 73,
+          "entities": 73,
+          "fixed": true
+        },
+        "DQ013": {
+          "severity": "high",
+          "issues": 1,
+          "entities": 1,
+          "fixed": false
+        },
+        "DQ020": {
+          "severity": "medium",
+          "issues": 12,
+          "entities": 11,
+          "fixed": false
+        },
+        "DQ021": {
+          "severity": "low",
+          "issues": 1131,
+          "entities": 1131,
+          "fixed": false
+        },
+        "DQ030": {
+          "severity": "medium",
+          "issues": 798,
+          "entities": 647,
+          "fixed": true
+        },
+        "DQ031": {
+          "severity": "medium",
+          "issues": 17,
+          "entities": 17,
+          "fixed": true
+        },
+        "DQ032": {
+          "severity": "high",
+          "issues": 10,
+          "entities": 10,
+          "fixed": false
+        },
+        "DQ033": {
+          "severity": "low",
+          "issues": 1257,
+          "entities": 857,
+          "fixed": false
+        },
+        "DQ040": {
+          "severity": "high",
+          "issues": 20,
+          "entities": 20,
+          "fixed": false
+        },
+        "DQ050": {
+          "severity": "high",
+          "issues": 1,
+          "entities": 1,
+          "fixed": false
+        },
+        "DQ051": {
+          "severity": "medium",
+          "issues": 17,
+          "entities": 17,
+          "fixed": false
+        },
+        "DQ052": {
+          "severity": "low",
+          "issues": 1,
+          "entities": 1,
+          "fixed": false
+        }
+      },
+      "pct_persons_full_dob": 68.8,
+      "pct_persons_with_nationality": 72.3,
+      "pct_entities_with_identifier": 33.7,
+      "pct_nonlatin_with_latin": 100.0,
+      "duplicate_candidates": 20,
+      "dq_score": 82.9,
+      "export_gate_passed": true,
+      "export_gate_reasons": [],
+      "published_date": "2026-12-09",
+      "ingest": {
+        "source": "uk",
+        "status": "ok",
+        "published": "2026-12-09",
+        "declared": null,
+        "elements": 6475,
+        "parsed": 6475,
+        "failures": 0,
+        "entities": 6475,
+        "names": 19921,
+        "birth_dates": 3816,
+        "identifiers": 2735,
+        "countries": 6389,
+        "addresses": 3898
+      },
+      "top_issues": [
+        {
+          "rule_id": "DQ021",
+          "title": "Person has no nationality or citizenship",
+          "severity": "low",
+          "issues": 1131,
+          "entities": 1131,
+          "fixed": false
+        },
+        {
+          "rule_id": "DQ033",
+          "title": "Passport/national ID without issuing country",
+          "severity": "low",
+          "issues": 1257,
+          "entities": 857,
+          "fixed": false
+        },
+        {
+          "rule_id": "DQ010",
+          "title": "Person has no date of birth",
+          "severity": "high",
+          "issues": 713,
+          "entities": 713,
+          "fixed": false
+        },
+        {
+          "rule_id": "DQ030",
+          "title": "Identifier number contains whitespace/punctuation noise",
+          "severity": "medium",
+          "issues": 798,
+          "entities": 647,
+          "fixed": true
+        },
+        {
+          "rule_id": "DQ011",
+          "title": "Person has no full (day-precision) date of birth",
+          "severity": "medium",
+          "issues": 557,
+          "entities": 557,
+          "fixed": false
+        }
+      ]
+    },
+    "nl": {
+      "source": "nl",
+      "snapshot_date": "2026-12-10",
+      "status": "ok",
+      "records": 109,
+      "persons": 106,
+      "issues_total": 106,
+      "issues_by_severity": {
+        "high": 0,
+        "medium": 0,
+        "low": 106
+      },
+      "open_entities_by_severity": {
+        "high": 0,
+        "medium": 0,
+        "low": 106
+      },
+      "issues_by_rule": {
+        "DQ021": {
+          "severity": "low",
+          "issues": 106,
+          "entities": 106,
+          "fixed": false
+        }
+      },
+      "pct_persons_full_dob": 100.0,
+      "pct_persons_with_nationality": 0.0,
+      "pct_entities_with_identifier": 0.0,
+      "pct_nonlatin_with_latin": null,
+      "duplicate_candidates": 0,
+      "dq_score": 90.3,
+      "export_gate_passed": true,
+      "export_gate_reasons": [],
+      "published_date": "2026-12-10",
+      "ingest": {
+        "source": "nl",
+        "status": "ok",
+        "published": "2026-12-10",
+        "declared": null,
+        "elements": 109,
+        "parsed": 109,
+        "failures": 0,
+        "entities": 109,
+        "names": 112,
+        "birth_dates": 106,
+        "identifiers": 0,
+        "countries": 0,
+        "addresses": 0
+      },
+      "top_issues": [
+        {
+          "rule_id": "DQ021",
+          "title": "Person has no nationality or citizenship",
+          "severity": "low",
+          "issues": 106,
+          "entities": 106,
+          "fixed": false
+        }
+      ]
+    },
+    "internal": {
+      "source": "internal",
+      "snapshot_date": "2026-12-10",
+      "status": "ok",
+      "records": 10,
+      "persons": 4,
+      "issues_total": 7,
+      "issues_by_severity": {
+        "high": 0,
+        "medium": 3,
+        "low": 4
+      },
+      "open_entities_by_severity": {
+        "high": 0,
+        "medium": 1,
+        "low": 4
+      },
+      "issues_by_rule": {
+        "DQ005": {
+          "severity": "medium",
+          "issues": 2,
+          "entities": 2,
+          "fixed": true
+        },
+        "DQ011": {
+          "severity": "medium",
+          "issues": 1,
+          "entities": 1,
+          "fixed": false
+        },
+        "DQ021": {
+          "severity": "low",
+          "issues": 4,
+          "entities": 4,
+          "fixed": false
+        }
+      },
+      "pct_persons_full_dob": 75.0,
+      "pct_persons_with_nationality": 0.0,
+      "pct_entities_with_identifier": 0.0,
+      "pct_nonlatin_with_latin": null,
+      "duplicate_candidates": 0,
+      "dq_score": 93.0,
+      "export_gate_passed": true,
+      "export_gate_reasons": [],
+      "published_date": null,
+      "ingest": {
+        "source": "internal",
+        "status": "ok",
+        "parsed": 10,
+        "requests_implemented": [],
+        "entities": 10,
+        "names": 17,
+        "birth_dates": 4,
+        "identifiers": 0,
+        "countries": 0,
+        "addresses": 0
+      },
+      "top_issues": [
+        {
+          "rule_id": "DQ021",
+          "title": "Person has no nationality or citizenship",
+          "severity": "low",
+          "issues": 4,
+          "entities": 4,
+          "fixed": false
+        },
+        {
+          "rule_id": "DQ005",
+          "title": "Duplicate names within an entity after normalisation",
+          "severity": "medium",
+          "issues": 2,
+          "entities": 2,
+          "fixed": true
+        },
+        {
+          "rule_id": "DQ011",
+          "title": "Person has no full (day-precision) date of birth",
+          "severity": "medium",
+          "issues": 1,
+          "entities": 1,
+          "fixed": false
+        }
+      ]
+    }
+  },
+  "crosslist": {
+    "stats": {
+      "snapshot_dates": {
+        "un": "2026-12-10",
+        "eu": "2026-12-10",
+        "uk": "2026-12-10",
+        "ofac": "2026-12-10"
+      },
+      "un_entities": 1008,
+      "un_eu": 945,
+      "un_uk": 1007,
+      "un_ofac": 703,
+      "un_eu_uk": 945,
+      "linked_by_un_ref": {
+        "eu": 82,
+        "uk": 993,
+        "ofac": 0
+      },
+      "name_dob_overlap": {
+        "eu_uk": 3457,
+        "eu_ofac": 2458,
+        "uk_ofac": 2451
+      }
+    },
+    "transposition_gaps": {
+      "eu": {
+        "count": 63,
+        "median_days_since_un_listing": 5766,
+        "max_days": 9421,
+        "by_un_reference_prefix": {
+          "IR": 19,
+          "GB": 10,
+          "KP": 7,
+          "QD": 7,
+          "LY": 6,
+          "CD": 5,
+          "SD": 4,
+          "TA": 4,
+          "SO": 1
+        },
+        "examples": [
+          "UN-listed SEBASTIEN UWIMBABAZI not found on EU list; 149 days since UN listing",
+          "UN-listed MUHAMMED LUMISA not found on EU list; 149 days since UN listing",
+          "UN-listed IBRAIMA CAMAR\u00c1 not found on EU list; 5319 days since UN listing",
+          "UN-listed CRANHA DANFA not found on EU list; 5258 days since UN listing",
+          "UN-listed IDRISSA DJAL\u00d3 not found on EU list; 5258 days since UN listing",
+          "UN-listed ANT\u00d3NIO INJAI not found on EU list; 5319 days since UN listing",
+          "UN-listed TCHIPA NA BIDON not found on EU list; 5258 days since UN listing",
+          "UN-listed TCHAM NA MAN not found on EU list; 5258 days since UN listing",
+          "UN-listed EST\u00caV\u00c3O NA MENA not found on EU list; 5319 days since UN listing",
+          "UN-listed DABA NAUALNA not found on EU list; 5319 days since UN listing"
+        ]
+      },
+      "uk": {
+        "count": 1,
+        "median_days_since_un_listing": 149,
+        "max_days": 149,
+        "by_un_reference_prefix": {
+          "CD": 1
+        },
+        "examples": [
+          "UN-listed TWIRWANEHO not found on UK list; 149 days since UN listing"
+        ]
+      }
+    }
+  },
+  "deltas": {
+    "eu": {
+      "added": 53,
+      "removed": 57,
+      "amended": 1512,
+      "from": "2026-12-09",
+      "initial_load": false
+    },
+    "un": {
+      "added": 0,
+      "removed": 0,
+      "amended": 21,
+      "from": "2026-12-09",
+      "initial_load": false
+    },
+    "ofac": {
+      "added": 2,
+      "removed": 0,
+      "amended": 1,
+      "from": "2026-12-09",
+      "initial_load": false
+    },
+    "uk": {
+      "added": 0,
+      "removed": 0,
+      "amended": 0,
+      "from": "2026-12-09",
+      "initial_load": false
+    },
+    "nl": {
+      "added": 0,
+      "removed": 0,
+      "amended": 0,
+      "from": "2026-12-09",
+      "initial_load": false
+    },
+    "internal": {
+      "added": 0,
+      "removed": 0,
+      "amended": 0,
+      "from": "2026-12-09",
+      "initial_load": false
+    }
+  },
+  "exports": {
+    "payments_screening": {
+      "record_count": 81611,
+      "sha256": "77ca9c92fd9cf9b0d0c6c1aa03b065eed6d7068190481f6ce5cfff609b337bb9",
+      "dq_gate_passed": true,
+      "blocked_sources": {},
+      "sources": [
+        "eu",
+        "un",
+        "ofac",
+        "uk",
+        "nl",
+        "internal"
+      ]
+    },
+    "customer_screening": {
+      "record_count": 33680,
+      "sha256": "c1385929abdb79d320f691afae551661a2e364cd84692bbb42d07116272acacb",
+      "dq_gate_passed": true,
+      "blocked_sources": {},
+      "sources": [
+        "eu",
+        "un",
+        "ofac",
+        "uk",
+        "nl",
+        "internal"
+      ]
+    },
+    "delta_feed": {
+      "record_count": 1646,
+      "sha256": "f2db9257152f45e9fb9c76ed94bfc872f73e1ac5cc00c3f80ceb3471b1b23976",
+      "dq_gate_passed": true,
+      "blocked_sources": {},
+      "sources": [
+        "eu",
+        "un",
+        "ofac",
+        "uk",
+        "nl",
+        "internal"
+      ]
+    }
+  },
+  "screening": {
+    "synthetic_data": {
+      "seed": 42,
+      "n_customers": 20000,
+      "n_hits": 300,
+      "customers_sha256": "6db5d68a3ea063f30323998b1809e1008eef39b7bda443b1fb7b4d24c85dcc1a",
+      "truth_sha256": "83dbc676572cc58f3795eecc62ac75001cf6b709d4be94e99e2055248bf0dfea"
+    },
+    "runs": {
+      "raw": {
+        "n_customers": 20000,
+        "n_planted_hits": 300,
+        "default_threshold": 85,
+        "at_default_threshold": {
+          "threshold": 85,
+          "alerts": 6489,
+          "alerted_customers": 1220,
+          "true_hits_found": 291,
+          "recall": 0.97,
+          "precision": 0.2385,
+          "false_positive_alerts": 3684,
+          "false_positive_customers": 926,
+          "fp_per_1k_customers": 46.3
+        },
+        "operating_point_95_recall": {
+          "threshold": 90,
+          "alerts": 2018,
+          "alerted_customers": 499,
+          "true_hits_found": 286,
+          "recall": 0.9533,
+          "precision": 0.5731,
+          "false_positive_alerts": 390,
+          "false_positive_customers": 209,
+          "fp_per_1k_customers": 10.45
+        },
+        "recall_by_perturbation": {
+          "alias_used": {
+            "planted": 45,
+            "found": 45,
+            "recall": 1.0
+          },
+          "drop_middle": {
+            "planted": 45,
+            "found": 39,
+            "recall": 0.8667
+          },
+          "exact": {
+            "planted": 60,
+            "found": 60,
+            "recall": 1.0
+          },
+          "token_swap": {
+            "planted": 45,
+            "found": 45,
+            "recall": 1.0
+          },
+          "translit_variant": {
+            "planted": 45,
+            "found": 44,
+            "recall": 0.9778
+          },
+          "typo": {
+            "planted": 60,
+            "found": 58,
+            "recall": 0.9667
+          }
+        },
+        "sweep": [
+          {
+            "threshold": 75,
+            "alerts": 22026,
+            "alerted_customers": 3389,
+            "true_hits_found": 293,
+            "recall": 0.9767,
+            "precision": 0.0865,
+            "false_positive_alerts": 16341,
+            "false_positive_customers": 3091,
+            "fp_per_1k_customers": 154.55
+          },
+          {
+            "threshold": 76,
+            "alerts": 20088,
+            "alerted_customers": 3231,
+            "true_hits_found": 293,
+            "recall": 0.9767,
+            "precision": 0.0907,
+            "false_positive_alerts": 14924,
+            "false_positive_customers": 2933,
+            "fp_per_1k_customers": 146.65
+          },
+          {
+            "threshold": 77,
+            "alerts": 18815,
+            "alerted_customers": 3105,
+            "true_hits_found": 293,
+            "recall": 0.9767,
+            "precision": 0.0944,
+            "false_positive_alerts": 14022,
+            "false_positive_customers": 2807,
+            "fp_per_1k_customers": 140.35
+          },
+          {
+            "threshold": 78,
+            "alerts": 17004,
+            "alerted_customers": 2836,
+            "true_hits_found": 293,
+            "recall": 0.9767,
+            "precision": 0.1033,
+            "false_positive_alerts": 12521,
+            "false_positive_customers": 2538,
+            "fp_per_1k_customers": 126.9
+          },
+          {
+            "threshold": 79,
+            "alerts": 15536,
+            "alerted_customers": 2626,
+            "true_hits_found": 293,
+            "recall": 0.9767,
+            "precision": 0.1116,
+            "false_positive_alerts": 11270,
+            "false_positive_customers": 2328,
+            "fp_per_1k_customers": 116.4
+          },
+          {
+            "threshold": 80,
+            "alerts": 13991,
+            "alerted_customers": 2351,
+            "true_hits_found": 293,
+            "recall": 0.9767,
+            "precision": 0.1246,
+            "false_positive_alerts": 9922,
+            "false_positive_customers": 2054,
+            "fp_per_1k_customers": 102.7
+          },
+          {
+            "threshold": 81,
+            "alerts": 12598,
+            "alerted_customers": 2122,
+            "true_hits_found": 293,
+            "recall": 0.9767,
+            "precision": 0.1381,
+            "false_positive_alerts": 8737,
+            "false_positive_customers": 1825,
+            "fp_per_1k_customers": 91.25
+          },
+          {
+            "threshold": 82,
+            "alerts": 11529,
+            "alerted_customers": 1962,
+            "true_hits_found": 293,
+            "recall": 0.9767,
+            "precision": 0.1493,
+            "false_positive_alerts": 7842,
+            "false_positive_customers": 1665,
+            "fp_per_1k_customers": 83.25
+          },
+          {
+            "threshold": 83,
+            "alerts": 9470,
+            "alerted_customers": 1695,
+            "true_hits_found": 293,
+            "recall": 0.9767,
+            "precision": 0.1729,
+            "false_positive_alerts": 6141,
+            "false_positive_customers": 1399,
+            "fp_per_1k_customers": 69.95
+          },
+          {
+            "threshold": 84,
+            "alerts": 7831,
+            "alerted_customers": 1445,
+            "true_hits_found": 292,
+            "recall": 0.9733,
+            "precision": 0.2021,
+            "false_positive_alerts": 4773,
+            "false_positive_customers": 1150,
+            "fp_per_1k_customers": 57.5
+          },
+          {
+            "threshold": 85,
+            "alerts": 6489,
+            "alerted_customers": 1220,
+            "true_hits_found": 291,
+            "recall": 0.97,
+            "precision": 0.2385,
+            "false_positive_alerts": 3684,
+            "false_positive_customers": 926,
+            "fp_per_1k_customers": 46.3
+          },
+          {
+            "threshold": 86,
+            "alerts": 5088,
+            "alerted_customers": 1013,
+            "true_hits_found": 291,
+            "recall": 0.97,
+            "precision": 0.2873,
+            "false_positive_alerts": 2559,
+            "false_positive_customers": 719,
+            "fp_per_1k_customers": 35.95
+          },
+          {
+            "threshold": 87,
+            "alerts": 4034,
+            "alerted_customers": 858,
+            "true_hits_found": 291,
+            "recall": 0.97,
+            "precision": 0.3392,
+            "false_positive_alerts": 1738,
+            "false_positive_customers": 564,
+            "fp_per_1k_customers": 28.2
+          },
+          {
+            "threshold": 88,
+            "alerts": 3197,
+            "alerted_customers": 729,
+            "true_hits_found": 289,
+            "recall": 0.9633,
+            "precision": 0.3964,
+            "false_positive_alerts": 1130,
+            "false_positive_customers": 436,
+            "fp_per_1k_customers": 21.8
+          },
+          {
+            "threshold": 89,
+            "alerts": 2573,
+            "alerted_customers": 606,
+            "true_hits_found": 287,
+            "recall": 0.9567,
+            "precision": 0.4736,
+            "false_positive_alerts": 723,
+            "false_positive_customers": 315,
+            "fp_per_1k_customers": 15.75
+          },
+          {
+            "threshold": 90,
+            "alerts": 2018,
+            "alerted_customers": 499,
+            "true_hits_found": 286,
+            "recall": 0.9533,
+            "precision": 0.5731,
+            "false_positive_alerts": 390,
+            "false_positive_customers": 209,
+            "fp_per_1k_customers": 10.45
+          },
+          {
+            "threshold": 91,
+            "alerts": 1514,
+            "alerted_customers": 407,
+            "true_hits_found": 283,
+            "recall": 0.9433,
+            "precision": 0.6953,
+            "false_positive_alerts": 197,
+            "false_positive_customers": 120,
+            "fp_per_1k_customers": 6.0
+          },
+          {
+            "threshold": 92,
+            "alerts": 1262,
+            "alerted_customers": 357,
+            "true_hits_found": 279,
+            "recall": 0.93,
+            "precision": 0.7815,
+            "false_positive_alerts": 115,
+            "false_positive_customers": 74,
+            "fp_per_1k_customers": 3.7
+          },
+          {
+            "threshold": 93,
+            "alerts": 991,
+            "alerted_customers": 318,
+            "true_hits_found": 275,
+            "recall": 0.9167,
+            "precision": 0.8648,
+            "false_positive_alerts": 70,
+            "false_positive_customers": 41,
+            "fp_per_1k_customers": 2.05
+          },
+          {
+            "threshold": 94,
+            "alerts": 703,
+            "alerted_customers": 293,
+            "true_hits_found": 271,
+            "recall": 0.9033,
+            "precision": 0.9249,
+            "false_positive_alerts": 23,
+            "false_positive_customers": 22,
+            "fp_per_1k_customers": 1.1
+          },
+          {
+            "threshold": 95,
+            "alerts": 620,
+            "alerted_customers": 275,
+            "true_hits_found": 265,
+            "recall": 0.8833,
+            "precision": 0.9636,
+            "false_positive_alerts": 10,
+            "false_positive_customers": 10,
+            "fp_per_1k_customers": 0.5
+          }
+        ],
+        "runtime_seconds": 6.2,
+        "list_names_indexed": 96529
+      },
+      "clean": {
+        "n_customers": 20000,
+        "n_planted_hits": 300,
+        "default_threshold": 85,
+        "at_default_threshold": {
+          "threshold": 85,
+          "alerts": 8205,
+          "alerted_customers": 1455,
+          "true_hits_found": 292,
+          "recall": 0.9733,
+          "precision": 0.2007,
+          "false_positive_alerts": 5296,
+          "false_positive_customers": 1160,
+          "fp_per_1k_customers": 58.0
+        },
+        "operating_point_95_recall": {
+          "threshold": 90,
+          "alerts": 2117,
+          "alerted_customers": 565,
+          "true_hits_found": 286,
+          "recall": 0.9533,
+          "precision": 0.5062,
+          "false_positive_alerts": 623,
+          "false_positive_customers": 275,
+          "fp_per_1k_customers": 13.75
+        },
+        "recall_by_perturbation": {
+          "alias_used": {
+            "planted": 45,
+            "found": 45,
+            "recall": 1.0
+          },
+          "drop_middle": {
+            "planted": 45,
+            "found": 40,
+            "recall": 0.8889
+          },
+          "exact": {
+            "planted": 60,
+            "found": 60,
+            "recall": 1.0
+          },
+          "token_swap": {
+            "planted": 45,
+            "found": 45,
+            "recall": 1.0
+          },
+          "translit_variant": {
+            "planted": 45,
+            "found": 44,
+            "recall": 0.9778
+          },
+          "typo": {
+            "planted": 60,
+            "found": 58,
+            "recall": 0.9667
+          }
+        },
+        "sweep": [
+          {
+            "threshold": 75,
+            "alerts": 30894,
+            "alerted_customers": 3960,
+            "true_hits_found": 293,
+            "recall": 0.9767,
+            "precision": 0.074,
+            "false_positive_alerts": 24672,
+            "false_positive_customers": 3662,
+            "fp_per_1k_customers": 183.1
+          },
+          {
+            "threshold": 76,
+            "alerts": 28234,
+            "alerted_customers": 3759,
+            "true_hits_found": 293,
+            "recall": 0.9767,
+            "precision": 0.0779,
+            "false_positive_alerts": 22572,
+            "false_positive_customers": 3461,
+            "fp_per_1k_customers": 173.05
+          },
+          {
+            "threshold": 77,
+            "alerts": 26686,
+            "alerted_customers": 3628,
+            "true_hits_found": 293,
+            "recall": 0.9767,
+            "precision": 0.0808,
+            "false_positive_alerts": 21414,
+            "false_positive_customers": 3330,
+            "fp_per_1k_customers": 166.5
+          },
+          {
+            "threshold": 78,
+            "alerts": 24486,
+            "alerted_customers": 3354,
+            "true_hits_found": 293,
+            "recall": 0.9767,
+            "precision": 0.0874,
+            "false_positive_alerts": 19552,
+            "false_positive_customers": 3056,
+            "fp_per_1k_customers": 152.8
+          },
+          {
+            "threshold": 79,
+            "alerts": 22731,
+            "alerted_customers": 3134,
+            "true_hits_found": 293,
+            "recall": 0.9767,
+            "precision": 0.0935,
+            "false_positive_alerts": 18075,
+            "false_positive_customers": 2836,
+            "fp_per_1k_customers": 141.8
+          },
+          {
+            "threshold": 80,
+            "alerts": 20977,
+            "alerted_customers": 2824,
+            "true_hits_found": 293,
+            "recall": 0.9767,
+            "precision": 0.1038,
+            "false_positive_alerts": 16545,
+            "false_positive_customers": 2526,
+            "fp_per_1k_customers": 126.3
+          },
+          {
+            "threshold": 81,
+            "alerts": 19233,
+            "alerted_customers": 2547,
+            "true_hits_found": 293,
+            "recall": 0.9767,
+            "precision": 0.115,
+            "false_positive_alerts": 15040,
+            "false_positive_customers": 2249,
+            "fp_per_1k_customers": 112.45
+          },
+          {
+            "threshold": 82,
+            "alerts": 17899,
+            "alerted_customers": 2352,
+            "true_hits_found": 293,
+            "recall": 0.9767,
+            "precision": 0.1246,
+            "false_positive_alerts": 13915,
+            "false_positive_customers": 2054,
+            "fp_per_1k_customers": 102.7
+          },
+          {
+            "threshold": 83,
+            "alerts": 13601,
+            "alerted_customers": 2026,
+            "true_hits_found": 293,
+            "recall": 0.9767,
+            "precision": 0.1446,
+            "false_positive_alerts": 10103,
+            "false_positive_customers": 1730,
+            "fp_per_1k_customers": 86.5
+          },
+          {
+            "threshold": 84,
+            "alerts": 10475,
+            "alerted_customers": 1725,
+            "true_hits_found": 292,
+            "recall": 0.9733,
+            "precision": 0.1693,
+            "false_positive_alerts": 7294,
+            "false_positive_customers": 1430,
+            "fp_per_1k_customers": 71.5
+          },
+          {
+            "threshold": 85,
+            "alerts": 8205,
+            "alerted_customers": 1455,
+            "true_hits_found": 292,
+            "recall": 0.9733,
+            "precision": 0.2007,
+            "false_positive_alerts": 5296,
+            "false_positive_customers": 1160,
+            "fp_per_1k_customers": 58.0
+          },
+          {
+            "threshold": 86,
+            "alerts": 6362,
+            "alerted_customers": 1197,
+            "true_hits_found": 292,
+            "recall": 0.9733,
+            "precision": 0.2439,
+            "false_positive_alerts": 3736,
+            "false_positive_customers": 902,
+            "fp_per_1k_customers": 45.1
+          },
+          {
+            "threshold": 87,
+            "alerts": 4863,
+            "alerted_customers": 1002,
+            "true_hits_found": 292,
+            "recall": 0.9733,
+            "precision": 0.2914,
+            "false_positive_alerts": 2497,
+            "false_positive_customers": 707,
+            "fp_per_1k_customers": 35.35
+          },
+          {
+            "threshold": 88,
+            "alerts": 3847,
+            "alerted_customers": 842,
+            "true_hits_found": 290,
+            "recall": 0.9667,
+            "precision": 0.3444,
+            "false_positive_alerts": 1719,
+            "false_positive_customers": 548,
+            "fp_per_1k_customers": 27.4
+          },
+          {
+            "threshold": 89,
+            "alerts": 2988,
+            "alerted_customers": 700,
+            "true_hits_found": 288,
+            "recall": 0.96,
+            "precision": 0.4114,
+            "false_positive_alerts": 1146,
+            "false_positive_customers": 407,
+            "fp_per_1k_customers": 20.35
+          },
+          {
+            "threshold": 90,
+            "alerts": 2117,
+            "alerted_customers": 565,
+            "true_hits_found": 286,
+            "recall": 0.9533,
+            "precision": 0.5062,
+            "false_positive_alerts": 623,
+            "false_positive_customers": 275,
+            "fp_per_1k_customers": 13.75
+          },
+          {
+            "threshold": 91,
+            "alerts": 1311,
+            "alerted_customers": 465,
+            "true_hits_found": 283,
+            "recall": 0.9433,
+            "precision": 0.6086,
+            "false_positive_alerts": 319,
+            "false_positive_customers": 178,
+            "fp_per_1k_customers": 8.9
+          },
+          {
+            "threshold": 92,
+            "alerts": 950,
+            "alerted_customers": 393,
+            "true_hits_found": 280,
+            "recall": 0.9333,
+            "precision": 0.7125,
+            "false_positive_alerts": 173,
+            "false_positive_customers": 109,
+            "fp_per_1k_customers": 5.45
+          },
+          {
+            "threshold": 93,
+            "alerts": 786,
+            "alerted_customers": 335,
+            "true_hits_found": 276,
+            "recall": 0.92,
+            "precision": 0.8239,
+            "false_positive_alerts": 102,
+            "false_positive_customers": 57,
+            "fp_per_1k_customers": 2.85
+          },
+          {
+            "threshold": 94,
+            "alerts": 693,
+            "alerted_customers": 306,
+            "true_hits_found": 271,
+            "recall": 0.9033,
+            "precision": 0.8856,
+            "false_positive_alerts": 59,
+            "false_positive_customers": 35,
+            "fp_per_1k_customers": 1.75
+          },
+          {
+            "threshold": 95,
+            "alerts": 629,
+            "alerted_customers": 280,
+            "true_hits_found": 264,
+            "recall": 0.88,
+            "precision": 0.9429,
+            "false_positive_alerts": 25,
+            "false_positive_customers": 16,
+            "fp_per_1k_customers": 0.8
+          }
+        ],
+        "runtime_seconds": 7.2,
+        "list_names_indexed": 101248
+      }
+    }
+  }
+}

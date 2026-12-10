@@ -1,0 +1,34 @@
+{
+  "source": "ofac",
+  "from": "2026-12-09",
+  "to": "2026-12-10",
+  "initial_load": false,
+  "counts": {
+    "added": 2,
+    "removed": 0,
+    "amended": 1
+  },
+  "changes": [
+    {
+      "entity_key": "ofac:59360",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Sa'ad bin Atef AL-AWLAKI"
+    },
+    {
+      "entity_key": "ofac:59361",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Ibrahim Ahmed Mahmoud AL-QOSI"
+    },
+    {
+      "entity_key": "ofac:49967",
+      "change_type": "amended",
+      "changed_fields": [
+        "birth_dates",
+        "identifiers"
+      ],
+      "primary_name": "Hamidah NABAGALA"
+    }
+  ]
+}
