@@ -126,4 +126,7 @@ def test_requests_applied_in_clean_tables(con, requests_dir):
         fetch_one(con, "SELECT count(*) FROM names_clean WHERE full_name = 'Never Applied'")[0] == 0
     )
     log = query_frame(con, "SELECT rule_id FROM fix_log ORDER BY 1")["rule_id"].to_list()
-    assert log == [f"REQ:{r1.request_id}", f"REQ:{r2.request_id}"]
+    assert log == [
+        f"REQ:{r1.request_id}:alias_enrichment",
+        f"REQ:{r2.request_id}:data_correction",
+    ]

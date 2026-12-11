@@ -53,7 +53,7 @@ TOTAL                             2270     50    98%
 
 15 files skipped due to complete coverage.
 Required test coverage of 80% reached. Total coverage: 97.80%
-142 passed in 8.47s
+143 passed in 8.47s
 exit=0
 ```
 
@@ -318,7 +318,7 @@ matches_exit=1 (1 = none found)
 All checks passed!
 62 files already formatted
 Required test coverage of 80% reached. Total coverage: 97.80%
-142 passed in 18.07s
+143 passed in 18.07s
 offline demo OK -> data/demo/reports/2026-11-22/summary.json
 ```
 
@@ -439,7 +439,7 @@ All checks passed!
 uv run ruff format --check .
 62 files already formatted
 Required test coverage of 80% reached. Total coverage: 97.80%
-142 passed in 15.03s
+143 passed in 15.03s
 offline demo OK -> clone/data/demo/reports/2026-11-22/summary.json
 fresh_clone_exit=0
 

@@ -121,6 +121,55 @@ def compute_delta(con: duckdb.DuckDBPyConnection, source: str, to_date: date) ->
             for k in amended
         ]
     )
+    # Approved manual changes are applied to the *clean* tables by ``build_clean``.
+    # They do not change the raw ``record_hash``, so without this block an alias
+    # enrichment or DOB correction would reach the full export but not the daily
+    # change feed. Surface them as amendments so the delta feed carries the updated
+    # payload.
+    req_rows = con.execute(
+        "SELECT entity_key, rule_id, before, after FROM fix_log "
+        "WHERE source = ? AND snapshot_date = ? AND rule_id LIKE 'REQ:%' "
+        "ORDER BY entity_key, rule_id",
+        [source, to_date],
+    ).fetchall()
+    prev_reqs: set[tuple] = set()
+    if from_date is not None:
+        prev_reqs = set(
+            con.execute(
+                "SELECT entity_key, rule_id, coalesce(before, ''), coalesce(after, '') "
+                "FROM fix_log WHERE source = ? AND snapshot_date = ? AND rule_id LIKE 'REQ:%'",
+                [source, from_date],
+            ).fetchall()
+        )
+    fields_by_key: dict[str, set[str]] = {}
+    for key, rule_id, before, after in req_rows:
+        if (key, rule_id, before or "", after or "") in prev_reqs:
+            continue  # already carried in an earlier delta
+        if "alias" in rule_id:
+            field = "names"
+        elif "dob" in rule_id:
+            field = "birth_dates"
+        else:
+            field = "identifiers"
+        fields_by_key.setdefault(key, set()).add(field)
+    amended_by_key = {c["entity_key"]: c for c in changes if c["change_type"] == "amended"}
+    raw_keys = {c["entity_key"] for c in changes if c["change_type"] in ("added", "removed")}
+    for key, fields in fields_by_key.items():
+        if key in raw_keys:
+            continue  # already represented as a raw add/remove
+        if key in amended_by_key:
+            amended_by_key[key]["changed_fields"] = sorted(
+                set(amended_by_key[key]["changed_fields"]) | fields
+            )
+        else:
+            changes.append(
+                {
+                    "entity_key": key,
+                    "change_type": "amended",
+                    "changed_fields": sorted(fields),
+                    "primary_name": names.get(key),
+                }
+            )
     return _result(source, from_date, to_date, changes, initial=False)
 
 

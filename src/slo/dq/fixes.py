@@ -115,7 +115,7 @@ def clean_names(
                     is_org=entity_types.get(key) != "person",
                 )
             )
-            log.add(key, f"REQ:{req.request_id}", None, alias)
+            log.add(key, f"REQ:{req.request_id}:{req.request_type}", None, alias)
     rows += extra
 
     # DQ005: de-duplicate by normalised key within a script (a Latin rendering of a
@@ -169,7 +169,10 @@ def clean_birth_dates(
                 }
             )
             log.add(
-                key, f"REQ:{req.request_id}", ";".join(r["raw"] for r in rows), req.payload["value"]
+                key,
+                f"REQ:{req.request_id}:{req.request_type}",
+                ";".join(r["raw"] for r in rows),
+                req.payload["value"],
             )
             continue
         singles = sorted(

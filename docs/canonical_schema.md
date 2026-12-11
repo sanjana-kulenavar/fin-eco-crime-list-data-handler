@@ -112,7 +112,7 @@ Free-text address; only the country is normalised.
 |---|---|
 | `runs` | one row per source per run: raw path, sha256, bytes, publisher date, declared and parsed counts, status, error |
 | `dq_issues` | one row per finding: rule id, severity, entity, field, value, message, `auto_fixable`, `fixed` |
-| `fix_log` | every automatic fix or request applied: rule id (or `REQ:<id>`), before, after, timestamp |
+| `fix_log` | every automatic fix or request applied: rule id (or `REQ:<id>:<request_type>`), before, after, timestamp |
 | `deltas` | added / removed / amended entities between consecutive snapshots, with `changed_fields` |
 | `crosslinks` | each UN entity with its EU / UK / OFAC counterpart and how it was linked (`un_ref` or `name_dob`) |
 

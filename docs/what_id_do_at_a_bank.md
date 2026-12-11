@@ -34,9 +34,11 @@ institutions once the EU has transposed them, so the UN→EU gap measured here i
 rather than a compliance failure by itself.
 
 **Tuning governance.** The screening experiment shows why list changes and threshold changes have to be assessed
-together. In the 2026-11-22 run, cleaning the lists barely moved recall at a fixed threshold but added alerts. After re-tuning to the same
-95% recall target, the cleaned lists produced slightly fewer false positives. In a bank that comparison would be done
-as documented below-the-line testing on real (historical) alerts, with model-risk sign-off before a threshold moves.
+together. In the latest (2026-11-26) run, cleaning the lists barely moved recall at a fixed threshold (96.7% → 96.3%)
+but raised false-positive customers from 46.4 to 58.05 per 1,000. Re-tuned to the same ≥95% recall target, both modes
+needed threshold 91, where the raw lists produced **fewer** false positives (6.0 vs 8.8 per 1,000) — the opposite of
+what an earlier draft claimed. In a bank that comparison would be done as documented below-the-line testing on real
+(historical) alerts, with model-risk sign-off before a threshold moves.
 
 **Next scope.** PEP lists and adverse media need different data-quality rules (positions and their end dates,
 relatives and close associates, source reliability), and ownership data (the EU/UK 50% rules, OFAC's 50% rule) needs

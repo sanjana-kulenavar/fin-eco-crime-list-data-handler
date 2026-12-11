@@ -1,5 +1,5 @@
 import json
-from datetime import date
+from datetime import date, datetime
 
 from slo.delta import compute_delta, store_delta
 from slo.models import RawDob, RawName
@@ -68,3 +68,33 @@ def test_entity_field_change(con):
     change = compute_delta(con, "tst", D2)["changes"][0]
     assert change["change_type"] == "amended"
     assert change["changed_fields"] == ["programmes", "birth_dates"]
+
+
+def test_approved_alias_reaches_delta(con):
+    # Raw data is identical on both dates; only an approved alias is added to the
+    # clean tables. The daily change feed must still carry an amendment.
+    load(con, "tst", [person("1", "Ali Hassan")], d=D1)
+    load(con, "tst", [person("1", "Ali Hassan")], d=D2)
+    con.execute(
+        "INSERT INTO fix_log (source, snapshot_date, entity_key, rule_id, before, after, applied_at) "
+        "VALUES (?, ?, ?, ?, ?, ?, ?)",
+        [
+            "tst",
+            D2,
+            "tst:1",
+            "REQ:R001:alias_enrichment",
+            None,
+            "Aly Hasan",
+            datetime(2026, 11, 22),
+        ],
+    )
+    delta = compute_delta(con, "tst", D2)
+    assert delta["counts"] == {"added": 0, "removed": 0, "amended": 1}
+    assert delta["changes"] == [
+        {
+            "entity_key": "tst:1",
+            "change_type": "amended",
+            "changed_fields": ["names"],
+            "primary_name": "Ali Hassan",
+        }
+    ]
