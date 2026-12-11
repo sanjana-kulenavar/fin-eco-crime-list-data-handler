@@ -1,2052 +1,1296 @@
 {
- "snapshot_date": "2026-12-10",
+ "snapshot_date": "2026-12-11",
  "operations": [
   {
    "op": "upsert",
-   "entity_key": "eu:240191",
-   "change": "added",
+   "entity_key": "eu:13",
+   "change": "amended",
    "entity": {
-    "entity_key": "eu:240191",
+    "entity_key": "eu:13",
     "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "400 Mawozo",
+    "entity_type": "person",
+    "primary_name": "Saddam Hussein Al-Tikriti",
     "programmes": [
-     "HR"
+     "IRQ"
     ],
-    "listed_on": "2026-11-16",
+    "listed_on": "2003-07-08",
     "names": [
      {
-      "name": "400 Mawozo",
+      "name": "Saddam Hussein Al-Tikriti",
       "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Abu Ali",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Abou Ali",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Saddam Husayn al-Tikriti",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Saddam Hussein al-Takriti",
+      "type": "alias",
       "strength": "strong",
       "script": "latin"
      }
     ],
-    "dobs": [],
+    "dobs": [
+     {
+      "raw": "1937-04-28",
+      "from": "1937-04-28",
+      "to": "1937-04-28",
+      "precision": "day"
+     }
+    ],
     "identifiers": [],
-    "countries": []
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "IQ"
+     },
+     {
+      "role": "citizenship",
+      "iso2": "IQ"
+     }
+    ]
    }
   },
   {
    "op": "upsert",
-   "entity_key": "eu:240194",
-   "change": "added",
+   "entity_key": "uk:AQD0086",
+   "change": "amended",
    "entity": {
-    "entity_key": "eu:240194",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "5 Segond",
+    "entity_key": "uk:AQD0086",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "'ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR AL-QADULI",
     "programmes": [
-     "HR"
+     "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019"
     ],
-    "listed_on": "2026-11-16",
+    "listed_on": "2014-09-23",
     "names": [
      {
-      "name": "5 Segond",
+      "name": "'ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR AL-QADULI",
       "type": "primary",
       "strength": "strong",
       "script": "latin"
+     },
+     {
+      "name": "al-Rahman Muhammad Mustafa Shaykhlari 'Abd",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "ABU ALAA AL-AFRI",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "ABU ALA'A AL-ANBARI",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "ABDALLAH RASHID AL-BAGHDADI",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Ra'ad Ahmad Aliazra",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "ABU SUHAYB AL-IRAQI",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "ABU ALA AL-DURR AL-ISLAM",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "'ABD AL-RAHMAN MUHAMMAD MUSTAFA AL-QADULI",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "ABU MUS'AB AL-SHAMI",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "SAYYID DAKHIL",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "ABU EMAN",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Rahman Muhammad al-Bayati Abdul",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "HAJJI EMAN",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Iman Hajji",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "HAJI IMAM",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "ABU HASAN QARDASH",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "HAJJI TAHA",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Muhammad Khalil Mustafa al-Bayati Tahir",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "ABU UBAYDA",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Muhammad Khalil Mustafa Umar",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "ABU ZAYNAB",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "عبد الرحمن محمد مصطفى عبد القادر قدو أل شيخلار",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "arabic"
+     },
+     {
+      "name": "Ala Abu",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Hasan Abu",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Iman Abu",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Muhammad Abu",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Zayna Abu",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Abu-Shuayb",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "ABU ALA'A",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
      }
     ],
-    "dobs": [],
+    "dobs": [
+     {
+      "raw": "dd/mm/1957",
+      "from": "1957-01-01",
+      "to": "1957-12-31",
+      "precision": "year"
+     },
+     {
+      "raw": "dd/mm/1959",
+      "from": "1959-01-01",
+      "to": "1959-12-31",
+      "precision": "year"
+     }
+    ],
     "identifiers": [],
-    "countries": []
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "IQ"
+     },
+     {
+      "role": "nationality",
+      "iso2": "IQ"
+     }
+    ]
    }
   },
   {
    "op": "upsert",
-   "entity_key": "eu:240197",
-   "change": "added",
+   "entity_key": "uk:AQD0128",
+   "change": "amended",
    "entity": {
-    "entity_key": "eu:240197",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Alacritas Shipping FZE",
+    "entity_key": "uk:AQD0128",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "AKRAM TURKI HISHAN AL-MAZIDIH",
     "programmes": [
-     "UKR"
+     "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019"
     ],
-    "listed_on": "2026-06-15",
+    "listed_on": "2010-03-11",
     "names": [
      {
-      "name": "Alacritas Shipping FZE",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "0044101",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240201",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240201",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Association League for Assistance to Defence Enterprises",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Association League for Assistance to Defence Enterprises",
+      "name": "AKRAM TURKI HISHAN AL-MAZIDIH",
       "type": "primary",
       "strength": "strong",
       "script": "latin"
      },
      {
-      "name": "Ассоциация Лига Содействия Оборонным Предприятиям",
+      "name": "Abu Akram",
       "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240205",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240205",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "CJSC Gefest and T",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "CJSC Gefest and T",
-      "type": "primary",
-      "strength": "strong",
+      "strength": "weak",
       "script": "latin"
      },
      {
-      "name": "CJSC GEFEST I T",
+      "name": "Akram Turki Al-Hishan",
       "type": "alias",
       "strength": "strong",
       "script": "latin"
      },
      {
-      "name": "ЗАО Гефест и Т",
+      "name": "Abu Jarrah",
       "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "1025001628630",
-      "country": null
-     },
-     {
-      "type": "tax_id",
-      "number": "5013013165",
-      "country": null
-     },
-     {
-      "type": "tax_id",
-      "number": "504001001",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240213",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240213",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Dreamer Shipmanagement LLC-FZ",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Dreamer Shipmanagement LLC-FZ",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "0032244",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240217",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240217",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "East Gemi İşletmeciliği AS",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "East Gemi İşletmeciliği AS",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "0026325",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240221",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240221",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "EMT Gemi İşletmeciliği AS",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "EMT Gemi İşletmeciliği AS",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "0115002",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240236",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240236",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "FGAU VIT ERA",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "FGAU VIT ERA",
-      "type": "primary",
-      "strength": "strong",
+      "strength": "weak",
       "script": "latin"
      },
      {
-      "name": "ФГАУ ВИТ ЭРА",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "ERA Military Innovation Technopolis",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Военный Инновационный Техноролис ЭРА",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "VIT ERA FSAI",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Техноролис ЭРА",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "1032502119715",
-      "country": null
-     },
-     {
-      "type": "tax_id",
-      "number": "230101001",
-      "country": null
-     },
-     {
-      "type": "tax_id",
-      "number": "2539025440",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240247",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240247",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "ESEA Venture Shipping Management LLC",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "ESEA Venture Shipping Management LLC",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "6472902",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240251",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240251",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "ФГУП 18 ЦНИИ МО РФ",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "ФГУП 18 ЦНИИ МО РФ",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Federal State Unitary Enterprise 18th Central Research Institute of the Ministry of Defence of the Russian Federation",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "FSUE 18th Central Research Institute of the Ministry of Defence of the Russian Federation",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "FGUP 18 TsNII MO RF",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "FSUE 18 Central Research Institute",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Федеральное Государственное Унитарное Предприятие 18 Центральный Научно-Исследовательский Институт Министерства Обороны Российской Федерации",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "1037700091736",
-      "country": null
-     },
-     {
-      "type": "tax_id",
-      "number": "772001001",
-      "country": null
-     },
-     {
-      "type": "tax_id",
-      "number": "7720090314",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240262",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240262",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Фонд Перспективных Исследований",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Фонд Перспективных Исследований",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Foundation for Advanced Research",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Foundation for Advanced Studies",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Advanced Research Foundation for the Financing of Advanced Military and Dual-Use Technologies",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "1127799026596",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240269",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240269",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Gaza Now",
-    "programmes": [
-     "HAM"
-    ],
-    "listed_on": "2026-11-16",
-    "names": [
-     {
-      "name": "Gaza Now",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "غزة الآن",
-      "type": "alias",
+      "name": "أكرم تركي هاشم المزيده",
+      "type": "non_latin",
       "strength": "strong",
       "script": "arabic"
      }
     ],
-    "dobs": [],
+    "dobs": [
+     {
+      "raw": "1974 to 1975",
+      "from": "1974-01-01",
+      "to": "1975-12-31",
+      "precision": "range"
+     },
+     {
+      "raw": "dd/mm/1979",
+      "from": "1979-01-01",
+      "to": "1979-12-31",
+      "precision": "year"
+     }
+    ],
+    "identifiers": [
+     {
+      "type": "national_id",
+      "number": "0075258",
+      "country": null
+     }
+    ],
+    "countries": [
+     {
+      "role": "nationality",
+      "iso2": "SY"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:AQD0153",
+   "change": "amended",
+   "entity": {
+    "entity_key": "uk:AQD0153",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "AZZAM ABDULLAH ZUREIK AL-MAULID AL-SUBHI",
+    "programmes": [
+     "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2014-09-23",
+    "names": [
+     {
+      "name": "AZZAM ABDULLAH ZUREIK AL-MAULID AL-SUBHI",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Azam A.R. Alsbhua",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Azam Abdallah Razeeq al Mouled Alsbhua",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Abu Abdalla al-Harbi",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Abu Suliman al-Harbi",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Mansur al-Harbi",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Abu Muslem al-Maky",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Azzam al-Subhi",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "12/04/1976",
+      "from": "1976-04-12",
+      "to": "1976-04-12",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [
+     {
+      "type": "national_id",
+      "number": "1024026187",
+      "country": null
+     },
+     {
+      "type": "passport",
+      "number": "C389664",
+      "country": null
+     }
+    ],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "SA"
+     },
+     {
+      "role": "nationality",
+      "iso2": "SA"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:AQD0169",
+   "change": "amended",
+   "entity": {
+    "entity_key": "uk:AQD0169",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "FARED SAAL",
+    "programmes": [
+     "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2017-06-16",
+    "names": [
+     {
+      "name": "FARED SAAL",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Abu Luqmaan Al Almani",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Abu Lugmaan",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "18/02/1989",
+      "from": "1989-02-18",
+      "to": "1989-02-18",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [
+     {
+      "type": "national_id",
+      "number": "5802098444",
+      "country": null
+     }
+    ],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "DE"
+     },
+     {
+      "role": "nationality",
+      "iso2": "DE"
+     },
+     {
+      "role": "nationality",
+      "iso2": "DZ"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:AQD0170",
+   "change": "amended",
+   "entity": {
+    "entity_key": "uk:AQD0170",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "FARHAD KANABI AHMAD",
+    "programmes": [
+     "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2005-12-06",
+    "names": [
+     {
+      "name": "FARHAD KANABI AHMAD",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Kaua Omar Achmed",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Kawa Omar Ahmed",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Kawa Hamawandi",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "فرهاد كنابي أحمد",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "arabic"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "01/07/1971",
+      "from": "1971-07-01",
+      "to": "1971-07-01",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [
+     {
+      "type": "passport",
+      "number": "A0139243",
+      "country": null
+     }
+    ],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "IQ"
+     },
+     {
+      "role": "nationality",
+      "iso2": "IQ"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:AQD0178",
+   "change": "amended",
+   "entity": {
+    "entity_key": "uk:AQD0178",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "GHAZY FEZZA HISHAN AL-MAZIDIH",
+    "programmes": [
+     "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2010-03-11",
+    "names": [
+     {
+      "name": "GHAZY FEZZA HISHAN AL-MAZIDIH",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Abu Faysal",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Fezzaa Hishan Ghazy",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Abu Ghazzy",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Mushari Abd Aziz Saleh Shlash",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "غازي فيزا هاشم المزيده",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "arabic"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "1974 to 1975",
+      "from": "1974-01-01",
+      "to": "1975-12-31",
+      "precision": "range"
+     }
+    ],
     "identifiers": [],
-    "countries": []
+    "countries": [
+     {
+      "role": "nationality",
+      "iso2": "SY"
+     }
+    ]
    }
   },
   {
    "op": "upsert",
-   "entity_key": "eu:240272",
-   "change": "added",
+   "entity_key": "uk:AQD0192",
+   "change": "amended",
    "entity": {
-    "entity_key": "eu:240272",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Global Ship Solutions LLC",
+    "entity_key": "uk:AQD0192",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "HANI AL-SAYYID AL-SEBAI YUSIF",
     "programmes": [
-     "UKR"
+     "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019"
     ],
-    "listed_on": "2026-06-15",
+    "listed_on": "2005-09-29",
     "names": [
      {
-      "name": "Global Ship Solutions LLC",
+      "name": "HANI AL-SAYYID AL-SEBAI YUSIF",
       "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Abu Akram",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Abu Tusnin",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Hany Youseff",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Hany Elsayed Youssef",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Hani Yusef",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Hani El Sayyed Elsebai Yusef",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "هاني السيد السباعي يوسف",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "arabic"
+     },
+     {
+      "name": "Hani al-Sayyid Al Siba'i",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Hani al-Sayyid Al-Sabai",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Hani Yousef Al-Sebai",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Hani al-Sayyid El Sabaay",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Hani al-Sayyid El Sebai",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "El-Sababt",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Youssef Hani",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Abu Karim",
+      "type": "alias",
       "strength": "strong",
       "script": "latin"
      }
     ],
-    "dobs": [],
-    "identifiers": [
+    "dobs": [
      {
-      "type": "imo",
-      "number": "0025707",
-      "country": null
+      "raw": "01/03/1961",
+      "from": "1961-03-01",
+      "to": "1961-03-01",
+      "precision": "day"
+     },
+     {
+      "raw": "16/06/1960",
+      "from": "1960-06-16",
+      "to": "1960-06-16",
+      "precision": "day"
      }
     ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240276",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240276",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Glory Shipping HK Limited",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Glory Shipping HK Limited",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "0082952",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240280",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240280",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Gran Ravine",
-    "programmes": [
-     "HR"
-    ],
-    "listed_on": "2026-11-16",
-    "names": [
-     {
-      "name": "Gran Ravine",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
     "identifiers": [],
-    "countries": []
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "EG"
+     },
+     {
+      "role": "nationality",
+      "iso2": "EG"
+     }
+    ]
    }
   },
   {
    "op": "upsert",
-   "entity_key": "eu:240283",
-   "change": "added",
+   "entity_key": "uk:AQD0241",
+   "change": "amended",
    "entity": {
-    "entity_key": "eu:240283",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Акционерное общество АБС ЗЭИМ Автоматизация",
+    "entity_key": "uk:AQD0241",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "MOHAMED LAKHAL",
     "programmes": [
-     "UKR"
+     "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019"
     ],
-    "listed_on": "2026-07-17",
+    "listed_on": "2002-04-24",
     "names": [
      {
-      "name": "Акционерное общество АБС ЗЭИМ Автоматизация",
+      "name": "MOHAMED LAKHAL",
       "type": "primary",
       "strength": "strong",
-      "script": "cyrillic"
+      "script": "latin"
      },
      {
-      "name": "JSC ABS ZEIM Automation",
+      "name": "Mohamed Abu Abda",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Mohamed Aouani",
       "type": "alias",
       "strength": "strong",
       "script": "latin"
      },
      {
-      "name": "Joint Stock Company ABS ZEIM Automation",
+      "name": "Mohamed Ben Belgacem Awani",
       "type": "alias",
       "strength": "strong",
       "script": "latin"
+     },
+     {
+      "name": "Al-As'ad Ben Hani",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Lased Ben Heni",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Abu Obeida",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "محمد لكحل",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "arabic"
      }
     ],
-    "dobs": [],
+    "dobs": [
+     {
+      "raw": "05/02/1969",
+      "from": "1969-02-05",
+      "to": "1969-02-05",
+      "precision": "day"
+     },
+     {
+      "raw": "05/02/1970",
+      "from": "1970-02-05",
+      "to": "1970-02-05",
+      "precision": "day"
+     }
+    ],
     "identifiers": [
      {
-      "type": "tax_id",
-      "number": "1022101130314",
-      "country": "RU"
-     },
-     {
-      "type": "tax_id",
-      "number": "2128006240",
+      "type": "national_id",
+      "number": "W374031",
       "country": null
      }
     ],
-    "countries": []
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "LY"
+     },
+     {
+      "role": "birth",
+      "iso2": "TN"
+     },
+     {
+      "role": "nationality",
+      "iso2": "TN"
+     }
+    ]
    }
   },
   {
    "op": "upsert",
-   "entity_key": "eu:240298",
-   "change": "added",
+   "entity_key": "uk:AQD0243",
+   "change": "amended",
    "entity": {
-    "entity_key": "eu:240298",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "JSC Elekond",
+    "entity_key": "uk:AQD0243",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "MOHAMMAD TAHIR HAMMID HUSSEIN",
     "programmes": [
-     "UKR"
+     "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019"
     ],
-    "listed_on": "2026-06-15",
+    "listed_on": "2003-11-12",
     "names": [
      {
-      "name": "JSC Elekond",
+      "name": "MOHAMMAD TAHIR HAMMID HUSSEIN",
       "type": "primary",
       "strength": "strong",
       "script": "latin"
      },
      {
-      "name": "JSC Elecond",
+      "name": "Abdelhamid AL KURDI",
       "type": "alias",
       "strength": "strong",
       "script": "latin"
      },
      {
-      "name": "АО Элеконд",
-      "type": "alias",
+      "name": "حسين محمد طاهر حامد",
+      "type": "non_latin",
       "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Joint Stock Company Elekond",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
+      "script": "arabic"
      }
     ],
-    "dobs": [],
-    "identifiers": [
+    "dobs": [
      {
-      "type": "tax_id",
-      "number": "1827003592",
-      "country": null
+      "raw": "01/11/1974",
+      "from": "1974-11-01",
+      "to": "1974-11-01",
+      "precision": "day"
      },
      {
-      "type": "tax_id",
-      "number": "183801001",
-      "country": null
+      "raw": "01/11/1975",
+      "from": "1975-11-01",
+      "to": "1975-11-01",
+      "precision": "day"
      }
     ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240306",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240306",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Joint Stock Company Sokol Asset",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-07-17",
-    "names": [
-     {
-      "name": "Joint Stock Company Sokol Asset",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Акционерное общество Сокол Эссет",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "JSC Sokol Essets",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "JSC Sokol Asset",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "1237700271423",
-      "country": null
-     },
-     {
-      "type": "tax_id",
-      "number": "9710112971",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240314",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240314",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "АО ЭОКБ Сигнал им. А.И. Глухарева",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "АО ЭОКБ Сигнал им. А.И. Глухарева",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Акционерное Общество Энгельсское Опытно-Конструкторское Бюро Сигнал им. А.И. Глухарева",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "JSC EOKB Signal named after A.I. Glukharev",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Joint-Stock Company Engels Experimental Design Bureau Signal named after A.I. Glukharev",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "tax_id",
-      "number": "6449013609",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240321",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240321",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "JSC NPO LAVOCHKINA",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "JSC NPO LAVOCHKINA",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "АО НПО ЛАВОЧКИНА",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Акционерное Общество Научно-Производственное Объединение им. С.А.Лавочкина",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "JSC Lavochkin Research and Production Association",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Joint Stock Company Research and Production Association Named After S.A. Lavochkina",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Ассоциация Лавочкина",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "NPO Lavochkin",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Lavochkin Association",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "1175029009363",
-      "country": null
-     },
-     {
-      "type": "tax_id",
-      "number": "5047196566",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240333",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240333",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "АО НПП Звукотехника",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "АО НПП Звукотехника",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Акционерное Общество Научно-Производственное Предприятие Звукотехника",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "JSC NPP Zvukotechnika",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "JSC NPP Zvukotekhnika",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "JSC Research and Production Enterprise Zvukotekhnika",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "tax_id",
-      "number": "3307011706",
-      "country": null
-     },
-     {
-      "type": "tax_id",
-      "number": "333401001",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240342",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240342",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "АО НИИ ТП",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "АО НИИ ТП",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "JSC Research Institute of Precision Instruments NII TP",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
     "identifiers": [],
-    "countries": []
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "IQ"
+     },
+     {
+      "role": "nationality",
+      "iso2": "IQ"
+     }
+    ]
    }
   },
   {
    "op": "upsert",
-   "entity_key": "eu:240356",
-   "change": "added",
+   "entity_key": "uk:AQD0260",
+   "change": "amended",
    "entity": {
-    "entity_key": "eu:240356",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Акционерное Общество Научно-Исследовательский Институт Технических Систем Синвент",
+    "entity_key": "uk:AQD0260",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "MUHAMMAD JAMAL ABD-AL RAHIM AHMAD AL-KASHIF",
     "programmes": [
-     "UKR"
+     "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019"
     ],
-    "listed_on": "2026-06-15",
+    "listed_on": "2013-10-21",
     "names": [
      {
-      "name": "Акционерное Общество Научно-Исследовательский Институт Технических Систем Синвент",
+      "name": "MUHAMMAD JAMAL ABD-AL RAHIM AHMAD AL-KASHIF",
       "type": "primary",
       "strength": "strong",
-      "script": "cyrillic"
+      "script": "latin"
      },
      {
-      "name": "JSC Research Institute of Transport Systems Sinvent",
+      "name": "Muhammad Jamal Abdu",
       "type": "alias",
       "strength": "strong",
       "script": "latin"
      },
      {
-      "name": "JSC Scientific Research Institute of Technical Systems Synvent",
+      "name": "Muhammad Jamal Abdo Al-Kashif",
       "type": "alias",
       "strength": "strong",
       "script": "latin"
      },
      {
-      "name": "АО НИИТС Синвент",
+      "name": "Abu Jamal",
       "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
+      "strength": "weak",
+      "script": "latin"
      },
      {
-      "name": "JSC Research Institute of Technical Systems Sinvent",
+      "name": "Muhammad Jamal",
       "type": "alias",
       "strength": "strong",
       "script": "latin"
      },
      {
-      "name": "NIITS Sinvent",
+      "name": "Riyadh",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "محمد جمال عبدالرحيم أحمد الكاشف",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "arabic"
+     },
+     {
+      "name": "Muhammad Jamal Ahmad Abdu",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Muhammad Jamal Abduh",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Abu Ahmad",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Muhammad Jamal Abu Ahmad",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Mohammad Jamal Abdo Ahmed",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Muhammad Jamal Abdo Al Kashef",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Muhammad Jamal Abd-Al Rahim Al-Kashif",
       "type": "alias",
       "strength": "strong",
       "script": "latin"
      }
     ],
-    "dobs": [],
+    "dobs": [
+     {
+      "raw": "01/01/1964",
+      "from": "1964-01-01",
+      "to": "1964-01-01",
+      "precision": "day"
+     },
+     {
+      "raw": "01/02/1964",
+      "from": "1964-02-01",
+      "to": "1964-02-01",
+      "precision": "day"
+     }
+    ],
     "identifiers": [
      {
-      "type": "tax_id",
-      "number": "7806016672",
+      "type": "passport",
+      "number": "388181",
       "country": null
      },
      {
-      "type": "tax_id",
-      "number": "781001001",
+      "type": "passport",
+      "number": "6487",
       "country": null
      }
     ],
-    "countries": []
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "EG"
+     },
+     {
+      "role": "nationality",
+      "iso2": "EG"
+     }
+    ]
    }
   },
   {
    "op": "upsert",
-   "entity_key": "eu:240366",
-   "change": "added",
+   "entity_key": "uk:AQD0289",
+   "change": "amended",
    "entity": {
-    "entity_key": "eu:240366",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "JSC Serpukovsky Plant Metallist",
+    "entity_key": "uk:AQD0289",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "Radi Abd El Samie Abou El Yazid EL AYASHI",
     "programmes": [
-     "UKR"
+     "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019"
     ],
-    "listed_on": "2026-06-15",
+    "listed_on": "2003-11-12",
     "names": [
      {
-      "name": "JSC Serpukovsky Plant Metallist",
+      "name": "Radi Abd El Samie Abou El Yazid EL AYASHI",
       "type": "primary",
       "strength": "strong",
       "script": "latin"
      },
      {
-      "name": "JSC Serpukhovsky Zavod Metallist",
+      "name": "Mera'i",
       "type": "alias",
-      "strength": "strong",
+      "strength": "weak",
       "script": "latin"
      },
      {
-      "name": "АО Серпуховский Завод Металлист",
-      "type": "alias",
+      "name": "راضي عبد السميع أبواليزيد العياشي",
+      "type": "non_latin",
       "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "JSC Serpukhov Plant Metallist",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
+      "script": "arabic"
      }
     ],
-    "dobs": [],
-    "identifiers": [
+    "dobs": [
      {
-      "type": "company_reg",
-      "number": "1025005598155",
-      "country": null
-     },
-     {
-      "type": "tax_id",
-      "number": "504301001",
-      "country": null
-     },
-     {
-      "type": "tax_id",
-      "number": "5043012881",
-      "country": null
+      "raw": "02/01/1972",
+      "from": "1972-01-02",
+      "to": "1972-01-02",
+      "precision": "day"
      }
     ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240375",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240375",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Krazé Baryè",
-    "programmes": [
-     "HR"
-    ],
-    "listed_on": "2026-11-16",
-    "names": [
-     {
-      "name": "Krazé Baryè",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
     "identifiers": [],
-    "countries": []
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "EG"
+     },
+     {
+      "role": "nationality",
+      "iso2": "EG"
+     }
+    ]
    }
   },
   {
    "op": "upsert",
-   "entity_key": "eu:240378",
-   "change": "added",
+   "entity_key": "uk:AQD0319",
+   "change": "amended",
    "entity": {
-    "entity_key": "eu:240378",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "ООО АСФПВ",
+    "entity_key": "uk:AQD0319",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "TARAD MOHAMMAD ALNORI ALFARES ALJARBA",
     "programmes": [
-     "UKR"
+     "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019"
     ],
-    "listed_on": "2026-06-15",
+    "listed_on": "2015-09-29",
     "names": [
      {
-      "name": "ООО АСФПВ",
+      "name": "TARAD MOHAMMAD ALNORI ALFARES ALJARBA",
       "type": "primary",
       "strength": "strong",
-      "script": "cyrillic"
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "20/11/1979",
+      "from": "1979-11-20",
+      "to": "1979-11-20",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [
+     {
+      "type": "national_id",
+      "number": "1121628414",
+      "country": null
      },
      {
-      "name": "LLC ASFPV",
+      "type": "passport",
+      "number": "E704088",
+      "country": null
+     }
+    ],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "IQ"
+     },
+     {
+      "role": "nationality",
+      "iso2": "SA"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:AQD0375",
+   "change": "amended",
+   "entity": {
+    "entity_key": "uk:AQD0375",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "Ashraf al-Qizani",
+    "programmes": [
+     "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2021-12-29",
+    "names": [
+     {
+      "name": "Ashraf al-Qizani",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Obeida El Kefi ABU",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Ashraf al-Gizani",
       "type": "alias",
       "strength": "strong",
       "script": "latin"
      },
      {
-      "name": "Limited Liability Company ASFPV",
+      "name": "Abu 'Ubaydah al-Kafi",
       "type": "alias",
       "strength": "strong",
       "script": "latin"
      },
      {
-      "name": "Общество с Ограниченной Ответственностью АСФПВ",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "tax_id",
-      "number": "7804705606",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240385",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240385",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Limited Liability Company Dilmas",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Limited Liability Company Dilmas",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "ООО ДИЛМАС",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "5545171",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240390",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240390",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Limited Liability Company GAZPROMNEFT SHIPPING",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Limited Liability Company GAZPROMNEFT SHIPPING",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "5438351",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240394",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240394",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "LLC Izhevsk Aircraft Plant",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "LLC Izhevsk Aircraft Plant",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Limited Liability Company Izhevsk Aviation Plant",
+      "name": "Achraf Ben Fathi Ben Mabrouk Guizani",
       "type": "alias",
       "strength": "strong",
       "script": "latin"
      },
      {
-      "name": "LLC Izhevsk Aviation Plant",
+      "name": "Achref Ben Fethi Ben Mabrouk Guizani",
       "type": "alias",
       "strength": "strong",
       "script": "latin"
      },
      {
-      "name": "ООО ИАЗ",
-      "type": "alias",
+      "name": "أشرف القيزاني",
+      "type": "non_latin",
       "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Общество с ограниченной ответственностью Ижевский Авиационный Завод",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "LLC IAZ",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
+      "script": "arabic"
      }
     ],
-    "dobs": [],
+    "dobs": [
+     {
+      "raw": "05/10/1991",
+      "from": "1991-10-05",
+      "to": "1991-10-05",
+      "precision": "day"
+     }
+    ],
     "identifiers": [
      {
-      "type": "company_reg",
-      "number": "1231800002609",
+      "type": "national_id",
+      "number": "13601334",
       "country": null
      },
      {
-      "type": "tax_id",
-      "number": "1841109463",
+      "type": "passport",
+      "number": "R942354",
       "country": null
      }
     ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240404",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240404",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Общество с Ограниченной Ответственностью КОНТУР СПБ",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
+    "countries": [
      {
-      "name": "Общество с Ограниченной Ответственностью КОНТУР СПБ",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
+      "role": "birth",
+      "iso2": "TN"
      },
      {
-      "name": "Limited Liability Company KONTUR SPB",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
+      "role": "nationality",
+      "iso2": "TN"
      }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "1991146",
-      "country": "RU"
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240409",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240409",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Limited Liability Company KORD COMPANY",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Limited Liability Company KORD COMPANY",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "5705072",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240413",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240413",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Limited Liability Company Kord-Bunker",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Limited Liability Company Kord-Bunker",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "5793484",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240417",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240417",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Limited Liability Company Lukoil-Western Siberia",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Limited Liability Company Lukoil-Western Siberia",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "5147094",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240425",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240425",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Limited Liability Company MORSKOY STANDARD",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Limited Liability Company MORSKOY STANDARD",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "5371527",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240429",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240429",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "LLC TKH-Invest",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "LLC TKH-Invest",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Общество с ограниченной ответственностью ТКХ-Инвест",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "Limited Liability Company TKH-Invest",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "5137746019989",
-      "country": null
-     },
-     {
-      "type": "tax_id",
-      "number": "7736666723",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240436",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240436",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "ООО Инжиниринг Групп",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "ООО Инжиниринг Групп",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "OOO Izovak Engineering",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "Inzhiniring Grupp OOO",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "LLC Engineering Group",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "1207700340759",
-      "country": null
-     },
-     {
-      "type": "tax_id",
-      "number": "770401001",
-      "country": null
-     },
-     {
-      "type": "tax_id",
-      "number": "7708387990",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240445",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240445",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "ООО ИОНОС",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "ООО ИОНОС",
-      "type": "primary",
-      "strength": "strong",
-      "script": "cyrillic"
-     },
-     {
-      "name": "LLC IONOS",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "1146196001621",
-      "country": null
-     },
-     {
-      "type": "tax_id",
-      "number": "610101001",
-      "country": null
-     },
-     {
-      "type": "tax_id",
-      "number": "6168719068",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240452",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240452",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "LLC Morskoy Standart-Bunker",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "LLC Morskoy Standart-Bunker",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "5901309",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240456",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240456",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Moonstone Maritime Corporation",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Moonstone Maritime Corporation",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240459",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240459",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Nord Axis Ltd",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Nord Axis Ltd",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "company_reg",
-      "number": "14748199",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240463",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240463",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "OOO Si Inzhenering",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "OOO Si Inzhenering",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "OOO Sea Engineering Limited",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "5103516",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240469",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240469",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Orchid Shipmanagement LLC-FZ",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Orchid Shipmanagement LLC-FZ",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "0013015",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240473",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240473",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Rustakt LLC",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Rustakt LLC",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "ООО РУСТАКТ",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cyrillic"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "tax_id",
-      "number": "9703074147",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240478",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240478",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Trans KA Tankers Management Company Limited",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Trans KA Tankers Management Company Limited",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "1509747",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240482",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240482",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Transbunker-Novo Company Limited",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Transbunker-Novo Company Limited",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "5183861",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240486",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240486",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Valkur LLC",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Valkur LLC",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "5700831",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240494",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240494",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Volga Oil Shipping Company",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Volga Oil Shipping Company",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [
-     {
-      "type": "imo",
-      "number": "5658026",
-      "country": null
-     }
-    ],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240498",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240498",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Xinxiang Richful Lubricant Additive Company",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Xinxiang Richful Lubricant Additive Company",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     },
-     {
-      "name": "瑞丰新材",
-      "type": "alias",
-      "strength": "strong",
-      "script": "cjk"
-     },
-     {
-      "name": "Xinxiang Ruifeng New Materials Co., Ltd",
-      "type": "alias",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [],
-    "countries": []
-   }
-  },
-  {
-   "op": "upsert",
-   "entity_key": "eu:240513",
-   "change": "added",
-   "entity": {
-    "entity_key": "eu:240513",
-    "list_source": "eu",
-    "entity_type": "organisation",
-    "primary_name": "Shenzhen Minghuaxin",
-    "programmes": [
-     "UKR"
-    ],
-    "listed_on": "2026-06-15",
-    "names": [
-     {
-      "name": "Shenzhen Minghuaxin",
-      "type": "primary",
-      "strength": "strong",
-      "script": "latin"
-     }
-    ],
-    "dobs": [],
-    "identifiers": [],
-    "countries": []
+    ]
    }
   }
  ]

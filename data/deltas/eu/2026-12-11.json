@@ -1,0 +1,21 @@
+{
+  "source": "eu",
+  "from": "2026-12-10",
+  "to": "2026-12-11",
+  "initial_load": false,
+  "counts": {
+    "added": 0,
+    "removed": 0,
+    "amended": 1
+  },
+  "changes": [
+    {
+      "entity_key": "eu:13",
+      "change_type": "amended",
+      "changed_fields": [
+        "names"
+      ],
+      "primary_name": "Saddam Hussein Al-Tikriti"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "source": "uk",
+  "from": "2026-12-10",
+  "to": "2026-12-11",
+  "initial_load": false,
+  "counts": {
+    "added": 0,
+    "removed": 0,
+    "amended": 13
+  },
+  "changes": [
+    {
+      "entity_key": "uk:AQD0086",
+      "change_type": "amended",
+      "changed_fields": [
+        "primary_name",
+        "remarks",
+        "names",
+        "addresses"
+      ],
+      "primary_name": "'ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR AL-QADULI"
+    },
+    {
+      "entity_key": "uk:AQD0128",
+      "change_type": "amended",
+      "changed_fields": [
+        "countries"
+      ],
+      "primary_name": "AKRAM TURKI HISHAN AL-MAZIDIH"
+    },
+    {
+      "entity_key": "uk:AQD0153",
+      "change_type": "amended",
+      "changed_fields": [
+        "remarks"
+      ],
+      "primary_name": "AZZAM ABDULLAH ZUREIK AL-MAULID AL-SUBHI"
+    },
+    {
+      "entity_key": "uk:AQD0169",
+      "change_type": "amended",
+      "changed_fields": [
+        "remarks",
+        "addresses"
+      ],
+      "primary_name": "FARED SAAL"
+    },
+    {
+      "entity_key": "uk:AQD0170",
+      "change_type": "amended",
+      "changed_fields": [
+        "addresses"
+      ],
+      "primary_name": "FARHAD KANABI AHMAD"
+    },
+    {
+      "entity_key": "uk:AQD0178",
+      "change_type": "amended",
+      "changed_fields": [
+        "countries"
+      ],
+      "primary_name": "GHAZY FEZZA HISHAN AL-MAZIDIH"
+    },
+    {
+      "entity_key": "uk:AQD0192",
+      "change_type": "amended",
+      "changed_fields": [],
+      "primary_name": "HANI AL-SAYYID AL-SEBAI YUSIF"
+    },
+    {
+      "entity_key": "uk:AQD0241",
+      "change_type": "amended",
+      "changed_fields": [
+        "remarks",
+        "addresses"
+      ],
+      "primary_name": "MOHAMED LAKHAL"
+    },
+    {
+      "entity_key": "uk:AQD0243",
+      "change_type": "amended",
+      "changed_fields": [
+        "birth_dates",
+        "addresses"
+      ],
+      "primary_name": "MOHAMMAD TAHIR HAMMID HUSSEIN"
+    },
+    {
+      "entity_key": "uk:AQD0260",
+      "change_type": "amended",
+      "changed_fields": [
+        "remarks"
+      ],
+      "primary_name": "MUHAMMAD JAMAL ABD-AL RAHIM AHMAD AL-KASHIF"
+    },
+    {
+      "entity_key": "uk:AQD0289",
+      "change_type": "amended",
+      "changed_fields": [
+        "remarks"
+      ],
+      "primary_name": "Radi Abd El Samie Abou El Yazid EL AYASHI"
+    },
+    {
+      "entity_key": "uk:AQD0319",
+      "change_type": "amended",
+      "changed_fields": [
+        "remarks"
+      ],
+      "primary_name": "TARAD MOHAMMAD ALNORI ALFARES ALJARBA"
+    },
+    {
+      "entity_key": "uk:AQD0375",
+      "change_type": "amended",
+      "changed_fields": [
+        "remarks",
+        "names",
+        "identifiers"
+      ],
+      "primary_name": "Ashraf al-Qizani"
+    }
+  ]
+}
