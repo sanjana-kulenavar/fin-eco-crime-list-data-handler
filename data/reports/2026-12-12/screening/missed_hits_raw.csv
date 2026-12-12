@@ -1,0 +1,10 @@
+cust_id,entity_key,source,perturbation,listed_name,customer_name,best_true_score
+C002200,eu:557,eu,drop_middle,"Bin Marwan, Bilal",Bin Bilal,84.44
+C002583,nl:nl-dnst-c14764dc5ff47d4dc3453bbd68d618615c433703,nl,typo,Mountassir Akoudad,Msuntassir Akoudd,
+C004769,uk:RUS1346,uk,drop_middle,Anton Valerevich KUPRIN,Anton Kuprin,
+C007319,uk:RUS1310,uk,drop_middle,Igor Venediktovich MASLOV,Igor Maslov,
+C007388,un:6908884,un,typo,MANSUR AL-SA’ADI,Manur A-lsa’adi,
+C011023,un:111641,un,drop_middle,ZAKI EZAT ZAKI AHMED,Zaki Ahmed,
+C018688,un:113219,un,drop_middle,MOHAMMED SALAHALDIN ABD EL HALIM ZIDANE,Mohammed Zidane,
+C019125,nl:nl-dnst-3533c0bc20fff296a4e164e3f9ef467267aadc14,nl,drop_middle,Salih Yahya Gazali Yilmaz,Salih Yilmaz,83.5
+C019649,nl:nl-dnst-cc85c31fbe1cc0e9fe9bb6aee191dfb7826b8f62,nl,translit_variant,Mohamed Slamy,Muhammad Slamy,
