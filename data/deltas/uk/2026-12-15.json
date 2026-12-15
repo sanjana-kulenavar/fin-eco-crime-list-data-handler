@@ -1,0 +1,19 @@
+{
+  "source": "uk",
+  "from": "2026-12-13",
+  "to": "2026-12-15",
+  "initial_load": false,
+  "counts": {
+    "added": 1,
+    "removed": 0,
+    "amended": 0
+  },
+  "changes": [
+    {
+      "entity_key": "uk:CYB0130",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Centre for Radio-Electronic Intelligence by Means of Communication (TsRRSS)"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+cust_id,entity_key,source,perturbation,listed_name,customer_name,best_true_score
+C002583,nl:nl-dnst-c14764dc5ff47d4dc3453bbd68d618615c433703,nl,typo,Mountassir Akoudad,Msuntassir Akoudd,
+C003753,ofac:56995,ofac,drop_middle,Oleg Vyacheslavovich KUCHEROV,Oleg Kucherov,
+C009696,uk:GHR0106,uk,drop_middle,Saw Min Min Oo,Saw Oo,
+C011023,un:6908535,un,drop_middle,MOHAMMED ABDEL-HALIM HEMAIDA SALEH,Mohammed Saleh,
+C012870,uk:INU0409,uk,typo,EMKA Company,Eka Company,
+C013395,un:6908394,un,drop_middle,OMAR SABAWI IBRAHIM HASAN AL-TIKRITI,Omar Al-tikriti,
+C018688,un:113219,un,drop_middle,MOHAMMED SALAHALDIN ABD EL HALIM ZIDANE,Mohammed Zidane,
+C019125,nl:nl-dnst-3533c0bc20fff296a4e164e3f9ef467267aadc14,nl,drop_middle,Salih Yahya Gazali Yilmaz,Salih Yilmaz,83.5

@@ -1,4 +1,103 @@
 {
- "snapshot_date": "2026-12-13",
- "operations": []
+ "snapshot_date": "2026-12-15",
+ "operations": [
+  {
+   "op": "upsert",
+   "entity_key": "uk:CYB0130",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:CYB0130",
+    "list_source": "uk",
+    "entity_type": "organisation",
+    "primary_name": "Centre for Radio-Electronic Intelligence by Means of Communication (TsRRSS)",
+    "programmes": [
+     "The Cyber (Sanctions) (EU Exit) Regulations 2020"
+    ],
+    "listed_on": "2026-12-14",
+    "names": [
+     {
+      "name": "Centre for Radio-Electronic Intelligence by Means of Communication (TsRRSS)",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "FSB CENTRE 16",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Unit 71330",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Venomous Bear",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Центр радиоэлектронной разведки на средствах связи (ЦPPCC)",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "cyrillic"
+     },
+     {
+      "name": "16th Centre of the FSB",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Berserk Bear",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Dragonfly",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Energetic Bear",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Ghost Blizzard",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Snake",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Static Tundra",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Turla",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [],
+    "countries": []
+   }
+  }
+ ]
 }
