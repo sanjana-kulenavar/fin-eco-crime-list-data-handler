@@ -1,0 +1,61 @@
+{
+  "source": "ofac",
+  "from": "2026-12-15",
+  "to": "2026-12-16",
+  "initial_load": false,
+  "counts": {
+    "added": 8,
+    "removed": 0,
+    "amended": 0
+  },
+  "changes": [
+    {
+      "entity_key": "ofac:59321",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "LEAP SOMNANG SECURITY CO., LTD."
+    },
+    {
+      "entity_key": "ofac:59323",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Ban SOPHAT"
+    },
+    {
+      "entity_key": "ofac:59327",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Phat KIMLEAP"
+    },
+    {
+      "entity_key": "ofac:59331",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "SECURITY RESPONSE CAMBODIA CO., LTD."
+    },
+    {
+      "entity_key": "ofac:59336",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "BEST CAMBODIA SECURITY SERVICE CO., LTD."
+    },
+    {
+      "entity_key": "ofac:59362",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "ZD SECURITY CO., LTD."
+    },
+    {
+      "entity_key": "ofac:59363",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "DARA SECURITY SERVICE CO., LTD."
+    },
+    {
+      "entity_key": "ofac:59396",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "LAOS MOBILE COMMUNICATIONS SOLE CO LTD"
+    }
+  ]
+}

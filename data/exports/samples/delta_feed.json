@@ -1,94 +1,371 @@
 {
- "snapshot_date": "2026-12-15",
+ "snapshot_date": "2026-12-16",
  "operations": [
   {
    "op": "upsert",
-   "entity_key": "uk:CYB0130",
+   "entity_key": "ofac:59321",
    "change": "added",
    "entity": {
-    "entity_key": "uk:CYB0130",
-    "list_source": "uk",
+    "entity_key": "ofac:59321",
+    "list_source": "ofac",
     "entity_type": "organisation",
-    "primary_name": "Centre for Radio-Electronic Intelligence by Means of Communication (TsRRSS)",
+    "primary_name": "LEAP SOMNANG SECURITY CO., LTD.",
     "programmes": [
-     "The Cyber (Sanctions) (EU Exit) Regulations 2020"
+     "CYBER4"
     ],
-    "listed_on": "2026-12-14",
+    "listed_on": null,
     "names": [
      {
-      "name": "Centre for Radio-Electronic Intelligence by Means of Communication (TsRRSS)",
+      "name": "LEAP SOMNANG SECURITY CO., LTD.",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "00017567",
+      "country": "KH"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59323",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59323",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Ban SOPHAT",
+    "programmes": [
+     "CYBER4"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Ban SOPHAT",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "03 Apr 1978",
+      "from": "1978-04-03",
+      "to": "1978-04-03",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [
+     {
+      "type": "national_id",
+      "number": "010855954",
+      "country": "KH"
+     },
+     {
+      "type": "passport",
+      "number": "N02977631",
+      "country": "KH"
+     }
+    ],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "KH"
+     },
+     {
+      "role": "nationality",
+      "iso2": "KH"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59327",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59327",
+    "list_source": "ofac",
+    "entity_type": "person",
+    "primary_name": "Phat KIMLEAP",
+    "programmes": [
+     "CYBER4"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "Phat KIMLEAP",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "04 Nov 1993",
+      "from": "1993-11-04",
+      "to": "1993-11-04",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [
+     {
+      "type": "national_id",
+      "number": "011303657",
+      "country": "KH"
+     },
+     {
+      "type": "passport",
+      "number": "N02192729",
+      "country": "KH"
+     }
+    ],
+    "countries": [
+     {
+      "role": "nationality",
+      "iso2": "KH"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59331",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59331",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "SECURITY RESPONSE CAMBODIA CO., LTD.",
+    "programmes": [
+     "CYBER4"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "SECURITY RESPONSE CAMBODIA CO., LTD.",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "00064265",
+      "country": "KH"
+     },
+     {
+      "type": "tax_id",
+      "number": "K002902204041",
+      "country": "KH"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59336",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59336",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "BEST CAMBODIA SECURITY SERVICE CO., LTD.",
+    "programmes": [
+     "CYBER4"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "BEST CAMBODIA SECURITY SERVICE CO., LTD.",
       "type": "primary",
       "strength": "strong",
       "script": "latin"
      },
      {
-      "name": "FSB CENTRE 16",
+      "name": "BCS",
       "type": "alias",
-      "strength": null,
+      "strength": "weak",
       "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "00015731",
+      "country": "KH"
      },
      {
-      "name": "Unit 71330",
-      "type": "alias",
-      "strength": null,
-      "script": "latin"
-     },
+      "type": "tax_id",
+      "number": "K005100057357",
+      "country": "KH"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59362",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59362",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "ZD SECURITY CO., LTD.",
+    "programmes": [
+     "CYBER4"
+    ],
+    "listed_on": null,
+    "names": [
      {
-      "name": "Venomous Bear",
-      "type": "alias",
-      "strength": null,
-      "script": "latin"
-     },
-     {
-      "name": "Центр радиоэлектронной разведки на средствах связи (ЦPPCC)",
-      "type": "non_latin",
+      "name": "ZD SECURITY CO., LTD.",
+      "type": "primary",
       "strength": "strong",
-      "script": "cyrillic"
+      "script": "latin"
      },
      {
-      "name": "16th Centre of the FSB",
+      "name": "BIC SECURITY",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "00039788",
+      "country": "KH"
+     },
+     {
+      "type": "tax_id",
+      "number": "K002901904152",
+      "country": "KH"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59363",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59363",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "DARA SECURITY SERVICE CO., LTD.",
+    "programmes": [
+     "CYBER4"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "DARA SECURITY SERVICE CO., LTD.",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "00044158",
+      "country": "KH"
+     },
+     {
+      "type": "tax_id",
+      "number": "B116901905899",
+      "country": "KH"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "ofac:59396",
+   "change": "added",
+   "entity": {
+    "entity_key": "ofac:59396",
+    "list_source": "ofac",
+    "entity_type": "organisation",
+    "primary_name": "LAOS MOBILE COMMUNICATIONS SOLE CO LTD",
+    "programmes": [
+     "CYBER4"
+    ],
+    "listed_on": null,
+    "names": [
+     {
+      "name": "LAOS MOBILE COMMUNICATIONS SOLE CO LTD",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [
+     {
+      "type": "company_reg",
+      "number": "0100027433",
+      "country": "LA"
+     },
+     {
+      "type": "tax_id",
+      "number": "347121065000",
+      "country": "LA"
+     }
+    ],
+    "countries": []
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:SSU0014",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:SSU0014",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "Johnson OLONY",
+    "programmes": [
+     "The South Sudan (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-15",
+    "names": [
+     {
+      "name": "Johnson OLONY",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Johnson OLONEY",
       "type": "alias",
       "strength": null,
       "script": "latin"
      },
      {
-      "name": "Berserk Bear",
+      "name": "Johnson Thabo OLONY",
       "type": "alias",
       "strength": null,
       "script": "latin"
      },
      {
-      "name": "Dragonfly",
-      "type": "alias",
-      "strength": null,
-      "script": "latin"
-     },
-     {
-      "name": "Energetic Bear",
-      "type": "alias",
-      "strength": null,
-      "script": "latin"
-     },
-     {
-      "name": "Ghost Blizzard",
-      "type": "alias",
-      "strength": null,
-      "script": "latin"
-     },
-     {
-      "name": "Snake",
-      "type": "alias",
-      "strength": null,
-      "script": "latin"
-     },
-     {
-      "name": "Static Tundra",
-      "type": "alias",
-      "strength": null,
-      "script": "latin"
-     },
-     {
-      "name": "Turla",
+      "name": "Johnson ULONY",
       "type": "alias",
       "strength": null,
       "script": "latin"
@@ -96,7 +373,135 @@
     ],
     "dobs": [],
     "identifiers": [],
-    "countries": []
+    "countries": [
+     {
+      "role": "nationality",
+      "iso2": "SS"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:SSU0015",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:SSU0015",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "Paul Nang MAJOK",
+    "programmes": [
+     "The South Sudan (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-15",
+    "names": [
+     {
+      "name": "Paul Nang MAJOK",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "General Paul Nang MAJOK",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Paul NANG",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "nationality",
+      "iso2": "SS"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:SSU0016",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:SSU0016",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "Oyet Nathaniel PIERINO",
+    "programmes": [
+     "The South Sudan (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-15",
+    "names": [
+     {
+      "name": "Oyet Nathaniel PIERINO",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Nathaniel OYET",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     },
+     {
+      "name": "Nathaniel Oyet PERI",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "nationality",
+      "iso2": "SS"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:SSU0017",
+   "change": "added",
+   "entity": {
+    "entity_key": "uk:SSU0017",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "Thomas CIRILLO",
+    "programmes": [
+     "The South Sudan (Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2026-12-15",
+    "names": [
+     {
+      "name": "Thomas CIRILLO",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Thomas Cirillo SWAKA",
+      "type": "alias",
+      "strength": null,
+      "script": "latin"
+     }
+    ],
+    "dobs": [],
+    "identifiers": [],
+    "countries": [
+     {
+      "role": "nationality",
+      "iso2": "SS"
+     }
+    ]
    }
   }
  ]

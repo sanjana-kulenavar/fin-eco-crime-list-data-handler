@@ -1,0 +1,37 @@
+{
+  "source": "uk",
+  "from": "2026-12-15",
+  "to": "2026-12-16",
+  "initial_load": false,
+  "counts": {
+    "added": 4,
+    "removed": 0,
+    "amended": 0
+  },
+  "changes": [
+    {
+      "entity_key": "uk:SSU0014",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Johnson OLONY"
+    },
+    {
+      "entity_key": "uk:SSU0015",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Paul Nang MAJOK"
+    },
+    {
+      "entity_key": "uk:SSU0016",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Oyet Nathaniel PIERINO"
+    },
+    {
+      "entity_key": "uk:SSU0017",
+      "change_type": "added",
+      "changed_fields": [],
+      "primary_name": "Thomas CIRILLO"
+    }
+  ]
+}
