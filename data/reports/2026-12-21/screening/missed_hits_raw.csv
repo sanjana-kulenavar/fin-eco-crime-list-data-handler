@@ -1,0 +1,12 @@
+cust_id,entity_key,source,perturbation,listed_name,customer_name,best_true_score
+C003120,ofac:56648,ofac,drop_middle,Carlos Evelio MALPICA TORREALBA,Carlos Torrealba,77.27
+C003270,ofac:45702,ofac,drop_middle,Vadim Sergeevich DOBROV,Vadim Dobrov,76.57
+C008843,uk:GHR0084,uk,drop_middle,Andrey Konstantinovich LUGOVOY,Andrey Lugovoy,
+C009335,eu:185219,eu,drop_middle,Oleg Vladimirovich TROFIMOV,Oleg Trofimov,77.06
+C009696,uk:RUS0108,uk,drop_middle,Petr Grigorievich Jarosh,Petr Jarosh,76.69
+C010477,uk:AQD0289,uk,drop_middle,Radi Abd El Samie Abou El Yazid EL AYASHI,Radi Ayashi,
+C013023,un:111176,un,drop_middle,MOHAMMAD SARWAR SIDDIQMAL MOHAMMAD MASOOD,Mohammad Masood,
+C013395,un:6908600,un,drop_middle,MUHAMMAD BAHRUM NAIM ANGGIH TAMTOMO,Muhammad Tamtomo,
+C014031,uk:IRN0117,uk,drop_middle,Ali Al-Qasi Mehr,Ali Mehr,
+C016588,nl:nl-dnst-cc85c31fbe1cc0e9fe9bb6aee191dfb7826b8f62,nl,translit_variant,Mohamed Slamy,Muhammad Slamy,
+C016670,eu:170189,eu,typo,Nelli PARUTENCO,Nlli Prutenco,
