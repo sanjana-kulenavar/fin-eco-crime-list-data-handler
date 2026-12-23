@@ -1,0 +1,21 @@
+{
+  "source": "un",
+  "from": "2026-12-22",
+  "to": "2026-12-23",
+  "initial_load": false,
+  "counts": {
+    "added": 0,
+    "removed": 0,
+    "amended": 1
+  },
+  "changes": [
+    {
+      "entity_key": "un:6908028",
+      "change_type": "amended",
+      "changed_fields": [
+        "remarks"
+      ],
+      "primary_name": "M23"
+    }
+  ]
+}
