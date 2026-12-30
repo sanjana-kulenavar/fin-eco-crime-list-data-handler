@@ -1,7 +1,7 @@
 {
   "system": "delta_feed",
-  "snapshot_date": "2026-12-29",
-  "file": "2026-12-29.json",
+  "snapshot_date": "2026-12-30",
+  "file": "2026-12-30.json",
   "sources": [
     "eu",
     "un",
@@ -11,9 +11,9 @@
     "internal"
   ],
   "blocked_sources": {},
-  "record_count": 0,
-  "sha256": "8e63df61508cb09afbb8b265626ec643f7e8f895349ef6fc5b82896403b0983c",
-  "generated_at": "2026-12-29T15:18:55Z",
+  "record_count": 2,
+  "sha256": "50422dbcaa751e2f1aa92d60008110ce03315195428f8b99ace17c5a92a26228",
+  "generated_at": "2026-12-30T14:37:29Z",
   "dq_gate_passed": true,
   "variant": "clean"
 }

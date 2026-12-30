@@ -1,0 +1,23 @@
+{
+  "source": "uk",
+  "from": "2026-12-29",
+  "to": "2026-12-30",
+  "initial_load": false,
+  "counts": {
+    "added": 0,
+    "removed": 0,
+    "amended": 1
+  },
+  "changes": [
+    {
+      "entity_key": "uk:AQD0363",
+      "change_type": "amended",
+      "changed_fields": [
+        "remarks",
+        "names",
+        "addresses"
+      ],
+      "primary_name": "Jamal Hussein Hassan Zeiniye"
+    }
+  ]
+}

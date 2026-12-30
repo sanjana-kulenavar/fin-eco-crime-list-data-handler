@@ -1,4 +1,231 @@
 {
- "snapshot_date": "2026-12-29",
- "operations": []
+ "snapshot_date": "2026-12-30",
+ "operations": [
+  {
+   "op": "upsert",
+   "entity_key": "un:6908833",
+   "change": "amended",
+   "entity": {
+    "entity_key": "un:6908833",
+    "list_source": "un",
+    "entity_type": "person",
+    "primary_name": "JAMAL HUSSEIN HASSAN ZEINIYE",
+    "programmes": [
+     "Al-Qaida"
+    ],
+    "listed_on": "2020-10-08",
+    "names": [
+     {
+      "name": "JAMAL HUSSEIN HASSAN ZEINIYE",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Jamal Husayn Zayniyah",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Abu Malek El Talleh",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Abu Hussein",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "abu-Malik al-Ansari",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Abu-Malik al-Shami",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Abu-Malik al-Talli",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "جمال حسين حسن زينيه",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "arabic"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "1972-01-01",
+      "from": "1972-01-01",
+      "to": "1972-01-01",
+      "precision": "day"
+     },
+     {
+      "raw": "1972-08-17",
+      "from": "1972-08-17",
+      "to": "1972-08-17",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [
+     {
+      "type": "national_id",
+      "number": "13080011550",
+      "country": null
+     },
+     {
+      "type": "national_id",
+      "number": "5877002",
+      "country": "SY"
+     },
+     {
+      "type": "passport",
+      "number": "3987189",
+      "country": "SY"
+     }
+    ],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "LY"
+     },
+     {
+      "role": "birth",
+      "iso2": "SY"
+     },
+     {
+      "role": "nationality",
+      "iso2": "SY"
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "entity_key": "uk:AQD0363",
+   "change": "amended",
+   "entity": {
+    "entity_key": "uk:AQD0363",
+    "list_source": "uk",
+    "entity_type": "person",
+    "primary_name": "Jamal Hussein Hassan Zeiniye",
+    "programmes": [
+     "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019"
+    ],
+    "listed_on": "2020-10-08",
+    "names": [
+     {
+      "name": "Jamal Hussein Hassan Zeiniye",
+      "type": "primary",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "Abu-Malik al- Talli",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "abu-Malik al-Ansari",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Abu-Malik al-Shami",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Abu Hussein",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Abu Malek El Talleh",
+      "type": "alias",
+      "strength": "weak",
+      "script": "latin"
+     },
+     {
+      "name": "Jamal Husayn Zayniyah",
+      "type": "alias",
+      "strength": "strong",
+      "script": "latin"
+     },
+     {
+      "name": "جمال حسين حسن زينيه",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "arabic"
+     },
+     {
+      "name": "أبو مالك التلي",
+      "type": "non_latin",
+      "strength": "strong",
+      "script": "arabic"
+     }
+    ],
+    "dobs": [
+     {
+      "raw": "01/01/1972",
+      "from": "1972-01-01",
+      "to": "1972-01-01",
+      "precision": "day"
+     },
+     {
+      "raw": "17/08/1972",
+      "from": "1972-08-17",
+      "to": "1972-08-17",
+      "precision": "day"
+     }
+    ],
+    "identifiers": [
+     {
+      "type": "national_id",
+      "number": "13080011550",
+      "country": null
+     },
+     {
+      "type": "national_id",
+      "number": "5877002",
+      "country": null
+     },
+     {
+      "type": "passport",
+      "number": "3987189",
+      "country": null
+     }
+    ],
+    "countries": [
+     {
+      "role": "birth",
+      "iso2": "LY"
+     },
+     {
+      "role": "birth",
+      "iso2": "SY"
+     },
+     {
+      "role": "nationality",
+      "iso2": "SY"
+     }
+    ]
+   }
+  }
+ ]
 }
