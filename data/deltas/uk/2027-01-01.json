@@ -1,0 +1,12 @@
+{
+  "source": "uk",
+  "from": "2026-12-31",
+  "to": "2027-01-01",
+  "initial_load": false,
+  "counts": {
+    "added": 0,
+    "removed": 0,
+    "amended": 0
+  },
+  "changes": []
+}
