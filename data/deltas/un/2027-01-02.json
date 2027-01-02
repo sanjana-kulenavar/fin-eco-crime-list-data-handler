@@ -1,0 +1,12 @@
+{
+  "source": "un",
+  "from": "2027-01-01",
+  "to": "2027-01-02",
+  "initial_load": false,
+  "counts": {
+    "added": 0,
+    "removed": 0,
+    "amended": 0
+  },
+  "changes": []
+}

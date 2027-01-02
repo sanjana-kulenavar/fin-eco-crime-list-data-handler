@@ -1,7 +1,7 @@
 {
   "system": "customer_screening",
-  "snapshot_date": "2027-01-01",
-  "file": "2027-01-01.jsonl",
+  "snapshot_date": "2027-01-02",
+  "file": "2027-01-02.jsonl",
   "sources": [
     "eu",
     "un",
@@ -13,7 +13,7 @@
   "blocked_sources": {},
   "record_count": 35249,
   "sha256": "6da5d64f134e12fa2460e7c76b0bea158059f4202c79f6e4114cc57f7804a98a",
-  "generated_at": "2027-01-01T15:14:37Z",
+  "generated_at": "2027-01-02T13:58:03Z",
   "dq_gate_passed": true,
   "variant": "clean"
 }

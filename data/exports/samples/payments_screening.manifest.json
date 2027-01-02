@@ -1,7 +1,7 @@
 {
   "system": "payments_screening",
-  "snapshot_date": "2027-01-01",
-  "file": "2027-01-01.csv",
+  "snapshot_date": "2027-01-02",
+  "file": "2027-01-02.csv",
   "sources": [
     "eu",
     "un",
@@ -13,7 +13,7 @@
   "blocked_sources": {},
   "record_count": 83219,
   "sha256": "21dda8b6df22a77d2db5879149408653d6982eb88408e1348bc93c29e1319959",
-  "generated_at": "2027-01-01T15:14:36Z",
+  "generated_at": "2027-01-02T13:58:03Z",
   "dq_gate_passed": true,
   "variant": "clean"
 }
